@@ -1,0 +1,42 @@
+[2025-12-06 17:16:35] [INFO] 🔑 Intentando login para cuenta: DEMO002
+[2025-12-06 17:16:35] [INFO] 🔑 Login: web → DEMO002
+[2025-12-06 17:16:35] [INFO] 🔐 Validando contraseña para DEMO002...
+[2025-12-06 17:16:35] [SUCCESS] ✅ Login exitoso: DEMO002
+[2025-12-06 17:16:35] [SUCCESS] ✅ Login exitoso para cuenta: DEMO002
+[2025-12-06 17:41:14] [INFO] 🔑 Intentando login para cuenta: DEMO001
+[2025-12-06 17:41:14] [INFO] 🔑 Login: web → DEMO001
+[2025-12-06 17:41:14] [INFO] 🔐 Validando contraseña para DEMO001...
+[2025-12-06 17:41:14] [SUCCESS] ✅ Login exitoso: DEMO001
+[2025-12-06 17:41:14] [SUCCESS] ✅ Login exitoso para cuenta: DEMO001
+[2025-12-06 17:47:39] [INFO] 🔑 Intentando login para cuenta: DEMO002
+[2025-12-06 17:47:39] [INFO] 🔑 Login: web → DEMO002
+[2025-12-06 17:47:39] [INFO] 🔐 Validando contraseña para DEMO002...
+[2025-12-06 17:47:39] [SUCCESS] ✅ Login exitoso: DEMO002
+[2025-12-06 17:47:39] [SUCCESS] ✅ Login exitoso para cuenta: DEMO002
+[2025-12-06 17:48:51] [INFO] 💰 Depósito: $1000.0 a DEMO001
+[2025-12-06 17:48:54] [ERROR] ❌ Error en depósito: receiving: timeout
+[2025-12-06 17:49:11] [INFO] 💰 Depósito: $1000.0 a DEMO001
+[2025-12-06 17:49:14] [ERROR] ❌ Error en depósito: receiving: timeout
+[2025-12-06 17:49:29] [INFO] 🔄 Transferencia: $500.0 de DEMO002 a DEMO001
+[2025-12-06 17:49:32] [ERROR] ❌ Error en transferencia: receiving: timeout
+[2025-12-06 17:49:51] [INFO] 🔄 Transferencia: $100.0 de DEMO001 a DEMO002
+[2025-12-06 17:49:54] [ERROR] ❌ Error en transferencia: receiving: timeout
+[2025-12-06 17:50:31] [INFO] 💰 Depósito: $100.0 a DEMO002
+[2025-12-06 17:50:34] [ERROR] ❌ Error en depósito: receiving: timeout
+[2025-12-06 17:53:02] [INFO] 🔄 Transferencia: $100.0 de DEMO001 a DEMO002
+[2025-12-06 17:53:05] [ERROR] ❌ Error en transferencia: receiving: timeout
+[2025-12-06 17:54:56] [INFO] 💰 Depósito: $500.0 a DEMO002
+[2025-12-06 17:54:59] [ERROR] ❌ Error en depósito: receiving: timeout
+[2025-12-06 17:56:38] [INFO] 🔄 Transferencia: $800.0 de DEMO002 a DEMO001
+[2025-12-06 17:56:41] [ERROR] ❌ Error en transferencia: receiving: timeout
+[2025-12-06 17:57:11] [INFO] 🔄 Transferencia: $100.0 de DEMO001 a DEMO002
+[2025-12-06 17:57:14] [ERROR] ❌ Error en transferencia: receiving: timeout
+[2025-12-06 17:58:22] [INFO] 💸 Retiro: $2000.0 de DEMO001
+[2025-12-06 17:58:25] [ERROR] ❌ Error en retiro: receiving: timeout
+[2025-12-06 17:59:19] [INFO] 💸 Retiro: $100.0 de DEMO002
+[2025-12-06 17:59:22] [ERROR] ❌ Error en retiro: receiving: timeout
+[2025-12-06 17:59:51] [INFO] 💰 Depósito: $100.0 a DEMO001
+[2025-12-06 17:59:54] [ERROR] ❌ Error en depósito: receiving: timeout
+[2025-12-06 18:00:31] [INFO] 🔄 Transferencia: $100.0 de DEMO001 a DEMO002
+[2025-12-06 18:00:34] [ERROR] ❌ Error en transferencia: receiving: timeout
+[2025-12-06 18:01:04] [SUCCESS] ✅ Logout: DEMO002

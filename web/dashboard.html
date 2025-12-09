@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🏦 Banco Distribuido - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="logo">
+                <i class="fas fa-university"></i>
+                <h1>Banco Distribuido</h1>
+            </div>
+            <div class="user-info">
+                <div class="user-welcome">
+                    <i class="fas fa-user-circle"></i>
+                    <div>
+                        <strong id="welcomeUser">Cargando...</strong>
+                        <small id="welcomeAccount">Cuenta: ---</small>
+                    </div>
+                </div>
+                <div class="user-balance">
+                    <i class="fas fa-wallet"></i>
+                    <div>
+                        <small>Saldo disponible</small>
+                        <strong id="currentBalance">$0.00</strong>
+                    </div>
+                </div>
+                <button class="btn-logout" onclick="logout()">
+                    <i class="fas fa-sign-out-alt"></i> Salir
+                </button>
+            </div>
+        </header>
+
+        <div class="dashboard">
+            <!-- Panel izquierdo: Operaciones -->
+            <div class="sidebar">
+                <div class="card">
+                    <h3><i class="fas fa-exchange-alt"></i> Operaciones</h3>
+                    <div class="operation-buttons">
+                        <button class="op-btn" onclick="showOperation('deposit')">
+                            <i class="fas fa-arrow-down"></i>
+                            <span>Depositar</span>
+                        </button>
+                        <button class="op-btn" onclick="showOperation('withdraw')">
+                            <i class="fas fa-arrow-up"></i>
+                            <span>Retirar</span>
+                        </button>
+                        <button class="op-btn" onclick="showOperation('transfer')">
+                            <i class="fas fa-exchange-alt"></i>
+                            <span>Transferir</span>
+                        </button>
+                        <button class="op-btn" onclick="showOperation('balance')">
+                            <i class="fas fa-chart-line"></i>
+                            <span>Ver Saldo</span>
+                        </button>
+                        <button class="op-btn" onclick="showOperation('history')">
+                            <i class="fas fa-history"></i>
+                            <span>Historial</span>
+                        </button>
+                        <button class="op-btn" onclick="showOperation('new-account')">
+                            <i class="fas fa-plus-circle"></i>
+                            <span>Nueva Cuenta</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3><i class="fas fa-cog"></i> Configuración</h3>
+                    <div class="config-options">
+                        <button class="config-btn" onclick="refreshData()">
+                            <i class="fas fa-sync-alt"></i> Actualizar datos
+                        </button>
+                        <button class="config-btn" onclick="showSystemStatus()">
+                            <i class="fas fa-server"></i> Estado del sistema
+                        </button>
+                        <button class="config-btn" onclick="showHelp()">
+                            <i class="fas fa-question-circle"></i> Ayuda
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Panel principal: Contenido dinámico -->
+            <div class="main-content">
+                <div class="welcome-card" id="welcomeCard">
+                    <h2><i class="fas fa-hand-wave"></i> ¡Bienvenido al Banco Distribuido!</h2>
+                    <p>Selecciona una operación del menú lateral para comenzar.</p>
+
+                    <div class="quick-stats">
+                        <div class="stat-card">
+                            <i class="fas fa-shield-alt"></i>
+                            <h4>Sistema Replicado</h4>
+                            <p>Datos replicados en 3 servidores</p>
+                        </div>
+                        <div class="stat-card">
+                            <i class="fas fa-heartbeat"></i>
+                            <h4>Tolerancia a Fallas</h4>
+                            <p>Monitoreo continuo de servidores</p>
+                        </div>
+                        <div class="stat-card">
+                            <i class="fas fa-database"></i>
+                            <h4>Backups Automáticos</h4>
+                            <p>Respaldos diarios programados</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contenedor para operaciones dinámicas -->
+                <div id="operationContainer" style="display: none;">
+                    <!-- Aquí se cargarán las operaciones dinámicamente -->
+                </div>
+
+                <!-- Panel derecho: Información del sistema -->
+                <div class="right-sidebar">
+                    <div class="card">
+                        <h3><i class="fas fa-server"></i> Estado del Sistema</h3>
+                        <div class="servers-status" id="serversStatus">
+                            <p>Cargando estado del sistema...</p>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <h3><i class="fas fa-users"></i> Sesiones Activas</h3>
+                        <div class="active-sessions" id="activeSessions">
+                            <p>Cargando sesiones...</p>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <h3><i class="fas fa-history"></i> Últimas Operaciones</h3>
+                        <div class="recent-operations" id="recentOperations">
+                            <div class="op-log">
+                                <i class="fas fa-info-circle"></i>
+                                <div>
+                                    <strong>Sistema iniciado</strong>
+                                    <small>Hace unos segundos</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer class="footer">
+            <p>Sistema Bancario Distribuido - Práctica de Sistemas Operativos</p>
+            <p>Interfaz Web - Replicación Automática - Tolerancia a Fallas</p>
+        </footer>
+    </div>
+
+    <!-- Modal para operaciones -->
+    <div id="operationModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal()">&times;</span>
+            <div id="modalContent">
+                <!-- Contenido dinámico del modal -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Notificaciones -->
+    <div id="notificationContainer"></div>
+
+    <script src="script.js"></script>
+    <script src="dashboard.js"></script>
+</body>
+
+</html>

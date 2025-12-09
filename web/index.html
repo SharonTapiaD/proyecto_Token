@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🏦 Banco Distribuido - Login</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .login-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+        }
+        
+        .login-card {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            width: 100%;
+            max-width: 450px;
+            text-align: center;
+        }
+        
+        .login-logo {
+            margin-bottom: 30px;
+        }
+        
+        .login-logo i {
+            font-size: 4rem;
+            color: #3498db;
+            margin-bottom: 15px;
+        }
+        
+        .login-logo h1 {
+            color: #2c3e50;
+            font-size: 2rem;
+            margin-bottom: 5px;
+        }
+        
+        .login-logo p {
+            color: #7f8c8d;
+            font-size: 0.9rem;
+        }
+        
+        .form-group {
+            margin-bottom: 25px;
+            text-align: left;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            color: #2c3e50;
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .form-group input {
+            width: 100%;
+            padding: 15px;
+            border: 2px solid #ddd;
+            border-radius: 10px;
+            font-size: 1rem;
+            transition: all 0.3s;
+        }
+        
+        .form-group input:focus {
+            border-color: #3498db;
+            outline: none;
+            box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.2);
+        }
+        
+        .btn-login {
+            width: 100%;
+            padding: 15px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 10px;
+        }
+        
+        .btn-login:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(102, 126, 234, 0.4);
+        }
+        
+        .btn-login:active {
+            transform: translateY(0);
+        }
+        
+        .demo-accounts {
+            margin-top: 30px;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            text-align: left;
+        }
+        
+        .demo-accounts h3 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+            font-size: 1rem;
+        }
+        
+        .demo-list {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            font-size: 0.9rem;
+        }
+        
+        .demo-item {
+            padding: 8px;
+            background: white;
+            border-radius: 5px;
+            border-left: 4px solid #3498db;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        
+        .demo-item:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            border-left-color: #764ba2;
+        }
+        
+        .demo-item strong {
+            color: #2c3e50;
+        }
+        
+        .demo-item span {
+            color: #7f8c8d;
+        }
+        
+        .error-message {
+            color: #e74c3c;
+            background: #fdf2f2;
+            padding: 12px;
+            border-radius: 8px;
+            margin-top: 15px;
+            display: none;
+            text-align: left;
+            border-left: 4px solid #e74c3c;
+        }
+        
+        .error-message.show {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .success-message {
+            color: #27ae60;
+            background: #d4edda;
+            padding: 12px;
+            border-radius: 8px;
+            margin-top: 15px;
+            display: none;
+            text-align: left;
+            border-left: 4px solid #27ae60;
+        }
+        
+        .success-message.show {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .footer-login {
+            margin-top: 30px;
+            color: #7f8c8d;
+            font-size: 0.85rem;
+            line-height: 1.4;
+        }
+        
+        /* Animaciones */
+        @keyframes shake {
+            0%, 100% { transform: translateX(0); }
+            10%, 30%, 50%, 70%, 90% { transform: translateX(-5px); }
+            20%, 40%, 60%, 80% { transform: translateX(5px); }
+        }
+        
+        .shake {
+            animation: shake 0.5s ease;
+        }
+        
+        /* Loading spinner */
+        .spinner {
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            border: 3px solid rgba(255,255,255,.3);
+            border-radius: 50%;
+            border-top-color: white;
+            animation: spin 1s ease-in-out infinite;
+        }
+        
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+        
+        /* Estilos para móviles */
+        @media (max-width: 768px) {
+            .login-card {
+                padding: 25px;
+            }
+            
+            .demo-list {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+    <script>
+        // Auto-enfocar y demo automática
+        document.addEventListener('DOMContentLoaded', function() {
+            // Enfocar campo de usuario
+            document.getElementById('username').focus();
+            
+            // Demo automática si hay parámetro
+            const urlParams = new URLSearchParams(window.location.search);
+            const demoUser = urlParams.get('demo');
+            if (demoUser) {
+                document.getElementById('username').value = demoUser;
+                document.getElementById('password').value = demoUser === 'ADMIN' ? 'admin123' : '1234';
+                
+                // Mostrar mensaje de demo
+                setTimeout(() => {
+                    const demoMsg = document.createElement('div');
+                    demoMsg.className = 'success-message show';
+                    demoMsg.innerHTML = `
+                        <i class="fas fa-info-circle"></i>
+                        <span>Modo demostración: Cuenta ${demoUser} autocompletada</span>
+                    `;
+                    document.getElementById('loginForm').prepend(demoMsg);
+                    
+                    // Auto-remover mensaje
+                    setTimeout(() => demoMsg.remove(), 3000);
+                }, 500);
+            }
+            
+            // Agregar event listeners para demo items
+            document.querySelectorAll('.demo-item').forEach(item => {
+                item.addEventListener('click', function() {
+                    const text = this.textContent;
+                    const username = text.match(/Usuario:\s*(\S+)/)[1];
+                    const passwordMatch = text.match(/Contraseña:\s*(\S+)/);
+                    const password = passwordMatch ? passwordMatch[1] : '1234';
+                    
+                    document.getElementById('username').value = username;
+                    document.getElementById('password').value = password;
+                    
+                    // Enfocar botón de login
+                    setTimeout(() => document.getElementById('loginButton').focus(), 100);
+                    
+                    // Feedback visual
+                    this.style.background = '#e3f2fd';
+                    setTimeout(() => {
+                        this.style.background = 'white';
+                    }, 500);
+                });
+            });
+        });
+    </script>
+</head>
+<body>
+    <div class="login-container">
+        <div class="login-card">
+            <div class="login-logo">
+                <i class="fas fa-university"></i>
+                <h1>Banco Distribuido</h1>
+                <p>Sistema Bancario con Replicación y Tolerancia a Fallas</p>
+                
+            </div>
+            
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="username">
+                        <i class="fas fa-user"></i> Número de Cuenta
+                    </label>
+                    <input type="text" id="username" 
+                           placeholder="Ej: DEMO001, DEMO002, etc."
+                           required
+                           autocomplete="off"
+                           autocapitalize="characters">
+                </div>
+                
+                <div class="form-group">
+                    <label for="password">
+                        <i class="fas fa-lock"></i> Contraseña
+                    </label>
+                    <input type="password" id="password" 
+                           placeholder="Ingresa tu contraseña"
+                           required
+                           autocomplete="off">
+                </div>
+                
+                <!-- Mensaje de error -->
+                <div id="errorMessage" class="error-message">
+                    <i class="fas fa-exclamation-circle"></i>
+                    <span id="errorText">Usuario o contraseña incorrectos</span>
+                </div>
+                
+                <!-- Mensaje de éxito (para redirección) -->
+                <div id="successMessage" class="success-message">
+                    <i class="fas fa-check-circle"></i>
+                    <span id="successText">¡Credenciales correctas! Redirigiendo...</span>
+                </div>
+                
+                <button type="submit" class="btn-login" id="loginButton">
+                    <i class="fas fa-sign-in-alt"></i> Iniciar Sesión
+                </button>
+                
+                <div style="margin-top: 15px; font-size: 0.85rem; color: #7f8c8d;">
+                    <i class="fas fa-lightbulb"></i> Pista: Las cuentas demo usan "1234"
+                </div>
+            </form>
+            
+            <div class="demo-accounts">
+                <h3><i class="fas fa-info-circle"></i> Cuentas de Demostración (haz clic para autocompletar):</h3>
+                <div class="demo-list">
+                    <div class="demo-item">
+                        <strong>Usuario:</strong> DEMO001<br>
+                        <span>Contraseña: 1234</span>
+                        <div style="font-size: 0.8rem; color: #27ae60; margin-top: 3px;">
+                        </div>
+                    </div>
+                    <div class="demo-item">
+                        <strong>Usuario:</strong> DEMO002<br>
+                        <span>Contraseña: 1234</span>
+                        <div style="font-size: 0.8rem; color: #27ae60; margin-top: 3px;">
+                        </div>
+                    </div>
+                    <div class="demo-item">
+                        <strong>Usuario:</strong> DEMO003<br>
+                        <span>Contraseña: 1234</span>
+                        <div style="font-size: 0.8rem; color: #27ae60; margin-top: 3px;">
+                        </div>
+                    </div>
+                    <div class="demo-item">
+                        <strong>Usuario:</strong> ADMIN<br>
+                        <span>Contraseña: admin123</span>
+                        <div style="font-size: 0.8rem; color: #e74c3c; margin-top: 3px;">
+                        </div>
+                    </div>
+                </div>
+                
+                <div style="margin-top: 15px; padding: 10px; background: #fff3cd; border-radius: 5px; font-size: 0.8rem;">
+                    <i class="fas fa-exclamation-triangle" style="color: #f39c12;"></i>
+                    <strong>Nota:</strong> Este es un sistema de demostración. Las contraseñas son públicas.
+                </div>
+            </div>
+            
+            <div class="footer-login">
+                <p><i class="fas fa-server"></i> Sistema Bancario Distribuido - Práctica de Sistemas Operativos</p>
+                <p><i class="fas fa-code"></i> Desarrollado con Python, MongoDB y Pyro5</p>
+                <p><i class="fas fa-shield-alt"></i> Características: Replicación, Tolerancia a fallas, Login seguro</p>
+                <p style="margin-top: 10px; font-size: 0.75rem; color: #95a5a6;">
+                    <i class="fas fa-desktop"></i> Para probar en otra pestaña: 
+                    <a href="?demo=DEMO001" style="color: #3498db; text-decoration: none;">DEMO001</a> | 
+                    <a href="?demo=DEMO002" style="color: #3498db; text-decoration: none;">DEMO002</a> | 
+                    <a href="?demo=DEMO003" style="color: #3498db; text-decoration: none;">DEMO003</a> | 
+                    <a href="?demo=ADMIN" style="color: #3498db; text-decoration: none;">ADMIN</a>
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

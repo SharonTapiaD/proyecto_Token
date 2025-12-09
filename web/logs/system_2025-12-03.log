@@ -1,0 +1,52 @@
+[2025-12-03 09:56:29] [INFO] 🔑 Login: web → DEMO001
+[2025-12-03 09:56:29] [SUCCESS] ✅ Login exitoso: DEMO001
+[2025-12-03 09:56:29] [INFO] 🔑 Login: web → DEMO002
+[2025-12-03 09:56:29] [SUCCESS] ✅ Login exitoso: DEMO002
+[2025-12-03 09:57:59] [SUCCESS] ✅ Logout: DEMO002
+[2025-12-03 10:01:42] [INFO] 🔑 Login: web → DEMO001
+[2025-12-03 10:01:46] [INFO] 🔑 Login: web → DEMO001
+[2025-12-03 10:03:33] [INFO] 🔑 Login: web → DEMO001
+[2025-12-03 10:03:36] [INFO] 🔑 Login: web → DEMO001
+[2025-12-03 10:03:37] [INFO] 🔑 Login: web → DEMO001
+[2025-12-03 10:03:38] [INFO] 🔑 Login: web → DEMO001
+[2025-12-03 19:49:22] [INFO] 🔑 Intentando login para cuenta: DEMO001
+[2025-12-03 19:49:22] [INFO] 🔑 Login: web → DEMO001
+[2025-12-03 19:49:22] [INFO] 🔐 Validando contraseña para DEMO001...
+[2025-12-03 19:49:22] [WARNING] ❌ Contraseña incorrecta para DEMO001
+[2025-12-03 19:49:22] [WARNING] ❌ Login fallido para cuenta: DEMO001 - Contraseña incorrecta
+[2025-12-03 19:49:25] [INFO] 🔑 Intentando login para cuenta: DEMO001
+[2025-12-03 19:49:25] [INFO] 🔑 Login: web → DEMO001
+[2025-12-03 19:49:25] [INFO] 🔐 Validando contraseña para DEMO001...
+[2025-12-03 19:49:25] [SUCCESS] ✅ Login exitoso: DEMO001
+[2025-12-03 19:49:25] [SUCCESS] ✅ Login exitoso para cuenta: DEMO001
+[2025-12-03 19:50:07] [INFO] 🔑 Intentando login para cuenta: DEMO02
+[2025-12-03 19:50:07] [INFO] 🔑 Login: web → DEMO02
+[2025-12-03 19:50:07] [INFO] 🔐 Validando contraseña para DEMO02...
+[2025-12-03 19:50:07] [WARNING] ⚠️ Método get_account_info no disponible, usando método alternativo
+[2025-12-03 19:50:07] [WARNING] ❌ Login fallido para cuenta: DEMO02 - Cuenta no encontrada
+[2025-12-03 19:50:12] [INFO] 🔑 Intentando login para cuenta: DEMO003
+[2025-12-03 19:50:12] [INFO] 🔑 Login: web → DEMO003
+[2025-12-03 19:50:12] [INFO] 🔐 Validando contraseña para DEMO003...
+[2025-12-03 19:50:12] [WARNING] ❌ Contraseña incorrecta para DEMO003
+[2025-12-03 19:50:12] [WARNING] ❌ Login fallido para cuenta: DEMO003 - Contraseña incorrecta
+[2025-12-03 19:50:14] [INFO] 🔑 Intentando login para cuenta: DEMO003
+[2025-12-03 19:50:14] [INFO] 🔑 Login: web → DEMO003
+[2025-12-03 19:50:14] [INFO] 🔐 Validando contraseña para DEMO003...
+[2025-12-03 19:50:14] [SUCCESS] ✅ Login exitoso: DEMO003
+[2025-12-03 19:50:14] [SUCCESS] ✅ Login exitoso para cuenta: DEMO003
+[2025-12-03 19:51:16] [INFO] 🔑 Intentando login para cuenta: DEMO002
+[2025-12-03 19:51:16] [INFO] 🔑 Login: web → DEMO002
+[2025-12-03 19:51:16] [INFO] 🔐 Validando contraseña para DEMO002...
+[2025-12-03 19:51:16] [SUCCESS] ✅ Login exitoso: DEMO002
+[2025-12-03 19:51:16] [SUCCESS] ✅ Login exitoso para cuenta: DEMO002
+[2025-12-03 19:51:34] [INFO] 🔄 Transferencia: $200.0 de DEMO001 a DEMO003
+[2025-12-03 19:51:34] [SUCCESS] ✅ Transferencia exitosa!
+[2025-12-03 19:51:34] [INFO]    De DEMO001: $14000.0
+[2025-12-03 19:51:34] [INFO]    Para DEMO003: $2700.0
+[2025-12-03 19:51:34] [INFO] 🔄 Replicado a 0 servidores
+[2025-12-03 19:51:34] [INFO] 🔄 Replicado a 0 servidores
+[2025-12-03 19:51:56] [INFO] 💸 Retiro: $700.0 de DEMO003
+[2025-12-03 19:51:56] [SUCCESS] ✅ Retiro exitoso: $700.0 de DEMO003
+[2025-12-03 19:51:56] [INFO] 🔄 Replicado a 0 servidores
+[2025-12-03 19:52:04] [SUCCESS] ✅ Logout: DEMO001
+[2025-12-03 19:52:22] [SUCCESS] ✅ Logout: DEMO002

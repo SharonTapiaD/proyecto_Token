@@ -1,0 +1,306 @@
+[2025-12-06 17:04:25] [INFO] 🚀 Preparando servidor Server1...
+[2025-12-06 17:04:25] [INFO] 🚀 Iniciando Server1 en 192.168.100.109:5001
+[2025-12-06 17:04:25] [SUCCESS] ✅ Server1 conectado a MongoDB - Base de datos: bank1
+[2025-12-06 17:04:25] [SUCCESS] ✅ Índices creados en Server1
+[2025-12-06 17:04:25] [INFO] Server1: Backup automático programado para las 02:00 AM
+[2025-12-06 17:04:25] [SUCCESS] ✅ Server1 iniciado exitosamente en 192.168.100.109:5001
+[2025-12-06 17:04:25] [SUCCESS] ✅ Server1 registrado con URI: PYRO:bankserver_server1@192.168.100.109:5001
+[2025-12-06 17:04:25] [INFO] 📌 ID del objeto: bankserver_server1
+[2025-12-06 17:04:36] [WARNING] ⚠️ Name server no disponible: Failed to locate the nameserver
+[2025-12-06 17:04:36] [INFO] 💡 Ejecuta: pyro5-ns (en otra terminal) para habilitar name server
+[2025-12-06 17:04:36] [SUCCESS] 🟢 Server1 listo y esperando conexiones en 192.168.100.109:5001
+[2025-12-06 17:04:36] [INFO] 📌 Presiona Ctrl+C para detener el servidor
+[2025-12-06 17:04:36] [INFO] 🚀 Iniciando Middleware Bancario SIMPLIFICADO...
+[2025-12-06 17:04:36] [INFO] 🔍 Verificando conectividad de servidores...
+[2025-12-06 17:04:36] [SUCCESS]   ✅ Server1 disponible
+[2025-12-06 17:04:39] [ERROR]   ❌ Server2 no disponible: cannot connect to ('192.168.100.110', 5002): timed out
+[2025-12-06 17:04:42] [ERROR]   ❌ Server3 no disponible: cannot connect to ('192.168.100.111', 5003): timed out
+[2025-12-06 17:04:42] [SUCCESS] 🎯 Servidor primario: Server1
+[2025-12-06 17:04:42] [SUCCESS] ✅ Middleware iniciado exitosamente
+[2025-12-06 17:04:53] [INFO] 🌐 Conectando middleware...
+[2025-12-06 17:04:53] [INFO] 🚀 Iniciando Middleware Bancario SIMPLIFICADO...
+[2025-12-06 17:04:53] [INFO] 🔍 Verificando conectividad de servidores...
+[2025-12-06 17:04:53] [SUCCESS]   ✅ Server1 disponible
+[2025-12-06 17:04:56] [ERROR]   ❌ Server2 no disponible: cannot connect to ('192.168.100.110', 5002): timed out
+[2025-12-06 17:04:59] [ERROR]   ❌ Server3 no disponible: cannot connect to ('192.168.100.111', 5003): timed out
+[2025-12-06 17:04:59] [SUCCESS] 🎯 Servidor primario: Server1
+[2025-12-06 17:04:59] [SUCCESS] ✅ Middleware iniciado exitosamente
+[2025-12-06 17:04:59] [SUCCESS] ✅ Middleware conectado
+[2025-12-06 17:14:02] [INFO] 🚀 Preparando servidor Server1...
+[2025-12-06 17:14:02] [INFO] 🚀 Iniciando Server1 en 192.168.100.109:5001
+[2025-12-06 17:14:02] [SUCCESS] ✅ Server1 conectado a MongoDB - Base de datos: bank1
+[2025-12-06 17:14:02] [SUCCESS] ✅ Índices creados en Server1
+[2025-12-06 17:14:02] [INFO] Server1: Backup automático programado para las 02:00 AM
+[2025-12-06 17:14:02] [SUCCESS] ✅ Server1 iniciado exitosamente en 192.168.100.109:5001
+[2025-12-06 17:14:02] [SUCCESS] ✅ Server1 registrado con URI: PYRO:bankserver_server1@192.168.100.109:5001
+[2025-12-06 17:14:02] [INFO] 📌 ID del objeto: bankserver_server1
+[2025-12-06 17:14:11] [INFO] 🚀 Iniciando Middleware Bancario SIMPLIFICADO...
+[2025-12-06 17:14:11] [INFO] 🔍 Verificando conectividad de servidores...
+[2025-12-06 17:14:14] [WARNING] ⚠️ Name server no disponible: Failed to locate the nameserver
+[2025-12-06 17:14:14] [INFO] 💡 Ejecuta: pyro5-ns (en otra terminal) para habilitar name server
+[2025-12-06 17:14:14] [SUCCESS] 🟢 Server1 listo y esperando conexiones en 192.168.100.109:5001
+[2025-12-06 17:14:14] [INFO] 📌 Presiona Ctrl+C para detener el servidor
+[2025-12-06 17:14:14] [SUCCESS]   ✅ Server1 disponible
+[2025-12-06 17:14:17] [ERROR]   ❌ Server2 no disponible: cannot connect to ('192.168.100.110', 5002): timed out
+[2025-12-06 17:14:20] [ERROR]   ❌ Server3 no disponible: cannot connect to ('192.168.100.111', 5003): timed out
+[2025-12-06 17:14:20] [SUCCESS] 🎯 Servidor primario: Server1
+[2025-12-06 17:14:20] [SUCCESS] ✅ Middleware iniciado exitosamente
+[2025-12-06 17:14:22] [INFO] 🌐 Conectando middleware...
+[2025-12-06 17:14:22] [INFO] 🚀 Iniciando Middleware Bancario SIMPLIFICADO...
+[2025-12-06 17:14:22] [INFO] 🔍 Verificando conectividad de servidores...
+[2025-12-06 17:14:22] [SUCCESS]   ✅ Server1 disponible
+[2025-12-06 17:14:25] [ERROR]   ❌ Server2 no disponible: cannot connect to ('192.168.100.110', 5002): timed out
+[2025-12-06 17:14:28] [ERROR]   ❌ Server3 no disponible: cannot connect to ('192.168.100.111', 5003): timed out
+[2025-12-06 17:14:28] [SUCCESS] 🎯 Servidor primario: Server1
+[2025-12-06 17:14:28] [SUCCESS] ✅ Middleware iniciado exitosamente
+[2025-12-06 17:14:28] [SUCCESS] ✅ Middleware conectado
+[2025-12-06 17:16:35] [INFO] ℹ️ Server1: Información obtenida para cuenta DEMO002
+[2025-12-06 17:17:37] [INFO] 💰 Server1: Saldo obtenido para DEMO002: $7500.00
+[2025-12-06 17:37:34] [INFO] 🚀 Preparando servidor Server1...
+[2025-12-06 17:37:34] [INFO] 🚀 Iniciando Server1 en 192.168.100.109:5001
+[2025-12-06 17:37:34] [SUCCESS] ✅ Server1 conectado a MongoDB - Base de datos: bank1
+[2025-12-06 17:37:34] [SUCCESS] ✅ Índices creados en Server1
+[2025-12-06 17:37:34] [INFO] Server1: Backup automático programado para las 02:00 AM
+[2025-12-06 17:37:34] [SUCCESS] ✅ Server1 iniciado exitosamente en 192.168.100.109:5001
+[2025-12-06 17:37:34] [SUCCESS] ✅ Server1 registrado con URI: PYRO:bankserver_server1@192.168.100.109:5001
+[2025-12-06 17:37:34] [INFO] 📌 ID del objeto: bankserver_server1
+[2025-12-06 17:37:42] [INFO] 🚀 Iniciando Middleware Bancario SIMPLIFICADO...
+[2025-12-06 17:37:42] [INFO] 🔍 Verificando conectividad de servidores...
+[2025-12-06 17:37:45] [WARNING] ⚠️ Name server no disponible: Failed to locate the nameserver
+[2025-12-06 17:37:45] [INFO] 💡 Ejecuta: pyro5-ns (en otra terminal) para habilitar name server
+[2025-12-06 17:37:45] [SUCCESS] 🟢 Server1 listo y esperando conexiones en 192.168.100.109:5001
+[2025-12-06 17:37:45] [INFO] 📌 Presiona Ctrl+C para detener el servidor
+[2025-12-06 17:37:45] [SUCCESS]   ✅ Server1 disponible
+[2025-12-06 17:37:48] [ERROR]   ❌ Server2 no disponible: cannot connect to ('192.168.100.110', 5002): timed out
+[2025-12-06 17:37:51] [ERROR]   ❌ Server3 no disponible: cannot connect to ('192.168.100.111', 5003): timed out
+[2025-12-06 17:37:51] [SUCCESS] 🎯 Servidor primario: Server1
+[2025-12-06 17:37:51] [SUCCESS] ✅ Middleware iniciado exitosamente
+[2025-12-06 17:37:58] [INFO] 🌐 Conectando middleware...
+[2025-12-06 17:37:58] [INFO] 🚀 Iniciando Middleware Bancario SIMPLIFICADO...
+[2025-12-06 17:37:58] [INFO] 🔍 Verificando conectividad de servidores...
+[2025-12-06 17:37:58] [SUCCESS]   ✅ Server1 disponible
+[2025-12-06 17:38:01] [ERROR]   ❌ Server2 no disponible: cannot connect to ('192.168.100.110', 5002): timed out
+[2025-12-06 17:38:04] [ERROR]   ❌ Server3 no disponible: cannot connect to ('192.168.100.111', 5003): timed out
+[2025-12-06 17:38:04] [SUCCESS] 🎯 Servidor primario: Server1
+[2025-12-06 17:38:04] [SUCCESS] ✅ Middleware iniciado exitosamente
+[2025-12-06 17:38:04] [SUCCESS] ✅ Middleware conectado
+[2025-12-06 17:41:14] [INFO] ℹ️ Server1: Información obtenida para cuenta DEMO001
+[2025-12-06 17:41:16] [INFO] 💰 Server1: Saldo obtenido para DEMO001: $14000.00
+[2025-12-06 17:47:39] [INFO] ℹ️ Server1: Información obtenida para cuenta DEMO002
+[2025-12-06 17:48:41] [INFO] 💰 Server1: Saldo obtenido para DEMO002: $7500.00
+[2025-12-06 17:48:51] [INFO] 💰 Server1: Iniciando depósito de $1,000.00 a cuenta DEMO001
+[2025-12-06 17:48:51] [SUCCESS] ✅ Server1: Depósito completado: $1,000.00 a cuenta DEMO001
+[2025-12-06 17:48:51] [INFO]    📊 Saldo anterior: $14,000.00 → Nuevo saldo: $15,000.00
+[2025-12-06 17:48:51] [INFO] 📄 Server1: Transacción registrada: DEPOSIT de $1,000.00 en DEMO001
+[2025-12-06 17:48:54] [WARNING] ⚠️ No se pudo conectar a Server2: cannot connect to ('192.168.100.110', 5002): timed out
+[2025-12-06 17:48:57] [WARNING] ⚠️ No se pudo conectar a Server3: cannot connect to ('192.168.100.111', 5003): timed out
+[2025-12-06 17:48:57] [INFO] 🔄 Server1: Replicando cuenta DEMO001 ($15000.00, v10) a 0 peers...
+[2025-12-06 17:48:57] [INFO] 📊 Server1: Replicación completada - Éxitos: 0, Fallos: 0
+[2025-12-06 17:49:11] [INFO] 💰 Server1: Iniciando depósito de $1,000.00 a cuenta DEMO001
+[2025-12-06 17:49:11] [SUCCESS] ✅ Server1: Depósito completado: $1,000.00 a cuenta DEMO001
+[2025-12-06 17:49:11] [INFO]    📊 Saldo anterior: $15,000.00 → Nuevo saldo: $16,000.00
+[2025-12-06 17:49:11] [INFO] 📄 Server1: Transacción registrada: DEPOSIT de $1,000.00 en DEMO001
+[2025-12-06 17:49:14] [WARNING] ⚠️ No se pudo conectar a Server2: cannot connect to ('192.168.100.110', 5002): timed out
+[2025-12-06 17:49:17] [WARNING] ⚠️ No se pudo conectar a Server3: cannot connect to ('192.168.100.111', 5003): timed out
+[2025-12-06 17:49:17] [INFO] 🔄 Server1: Replicando cuenta DEMO001 ($16000.00, v11) a 0 peers...
+[2025-12-06 17:49:17] [INFO] 📊 Server1: Replicación completada - Éxitos: 0, Fallos: 0
+[2025-12-06 17:49:29] [INFO] 💰 Server1: Saldo obtenido para DEMO002: $7500.00
+[2025-12-06 17:49:29] [INFO] 💰 Server1: Saldo obtenido para DEMO001: $16000.00
+[2025-12-06 17:49:29] [INFO] 🔄 Server1: INICIANDO TRANSFERENCIA: $500.00 de DEMO002 a DEMO001
+[2025-12-06 17:49:29] [INFO]    📊 Saldos actuales:
+[2025-12-06 17:49:29] [INFO]       DEMO002: $7,500.00 (v7)
+[2025-12-06 17:49:29] [INFO]       DEMO001: $16,000.00 (v11)
+[2025-12-06 17:49:29] [SUCCESS] ✅ Server1: TRANSFERENCIA COMPLETADA EXITOSAMENTE!
+[2025-12-06 17:49:29] [INFO]    📤 DEMO002: $7,500.00 → $7,000.00
+[2025-12-06 17:49:29] [INFO]    📥 DEMO001: $16,000.00 → $16,500.00
+[2025-12-06 17:49:29] [INFO]    💰 Monto transferido: $500.00
+[2025-12-06 17:49:29] [INFO] 📄 Server1: Transacción registrada: TRANSFER_OUT de $500.00 en DEMO002
+[2025-12-06 17:49:29] [INFO] 📄 Server1: Transacción registrada: TRANSFER_IN de $500.00 en DEMO001
+[2025-12-06 17:49:32] [WARNING] ⚠️ No se pudo conectar a Server2: cannot connect to ('192.168.100.110', 5002): timed out
+[2025-12-06 17:49:35] [WARNING] ⚠️ No se pudo conectar a Server3: cannot connect to ('192.168.100.111', 5003): timed out
+[2025-12-06 17:49:35] [INFO] 🔄 Server1: Replicando cuenta DEMO002 ($7000.00, v8) a 0 peers...
+[2025-12-06 17:49:35] [INFO] 📊 Server1: Replicación completada - Éxitos: 0, Fallos: 0
+[2025-12-06 17:49:38] [WARNING] ⚠️ No se pudo conectar a Server2: cannot connect to ('192.168.100.110', 5002): timed out
+[2025-12-06 17:49:41] [WARNING] ⚠️ No se pudo conectar a Server3: cannot connect to ('192.168.100.111', 5003): timed out
+[2025-12-06 17:49:41] [INFO] 🔄 Server1: Replicando cuenta DEMO001 ($16500.00, v12) a 0 peers...
+[2025-12-06 17:49:41] [INFO] 📊 Server1: Replicación completada - Éxitos: 0, Fallos: 0
+[2025-12-06 17:49:51] [INFO] 💰 Server1: Saldo obtenido para DEMO001: $16500.00
+[2025-12-06 17:49:51] [INFO] 💰 Server1: Saldo obtenido para DEMO002: $7000.00
+[2025-12-06 17:49:51] [INFO] 🔄 Server1: INICIANDO TRANSFERENCIA: $100.00 de DEMO001 a DEMO002
+[2025-12-06 17:49:51] [INFO]    📊 Saldos actuales:
+[2025-12-06 17:49:51] [INFO]       DEMO001: $16,500.00 (v12)
+[2025-12-06 17:49:51] [INFO]       DEMO002: $7,000.00 (v8)
+[2025-12-06 17:49:51] [SUCCESS] ✅ Server1: TRANSFERENCIA COMPLETADA EXITOSAMENTE!
+[2025-12-06 17:49:51] [INFO]    📤 DEMO001: $16,500.00 → $16,400.00
+[2025-12-06 17:49:51] [INFO]    📥 DEMO002: $7,000.00 → $7,100.00
+[2025-12-06 17:49:51] [INFO]    💰 Monto transferido: $100.00
+[2025-12-06 17:49:51] [INFO] 📄 Server1: Transacción registrada: TRANSFER_OUT de $100.00 en DEMO001
+[2025-12-06 17:49:51] [INFO] 📄 Server1: Transacción registrada: TRANSFER_IN de $100.00 en DEMO002
+[2025-12-06 17:49:54] [WARNING] ⚠️ No se pudo conectar a Server2: cannot connect to ('192.168.100.110', 5002): timed out
+[2025-12-06 17:49:57] [WARNING] ⚠️ No se pudo conectar a Server3: cannot connect to ('192.168.100.111', 5003): timed out
+[2025-12-06 17:49:57] [INFO] 🔄 Server1: Replicando cuenta DEMO001 ($16400.00, v13) a 0 peers...
+[2025-12-06 17:49:57] [INFO] 📊 Server1: Replicación completada - Éxitos: 0, Fallos: 0
+[2025-12-06 17:50:00] [WARNING] ⚠️ No se pudo conectar a Server2: cannot connect to ('192.168.100.110', 5002): timed out
+[2025-12-06 17:50:03] [WARNING] ⚠️ No se pudo conectar a Server3: cannot connect to ('192.168.100.111', 5003): timed out
+[2025-12-06 17:50:03] [INFO] 🔄 Server1: Replicando cuenta DEMO002 ($7100.00, v9) a 0 peers...
+[2025-12-06 17:50:03] [INFO] 📊 Server1: Replicación completada - Éxitos: 0, Fallos: 0
+[2025-12-06 17:50:31] [INFO] 💰 Server1: Iniciando depósito de $100.00 a cuenta DEMO002
+[2025-12-06 17:50:31] [SUCCESS] ✅ Server1: Depósito completado: $100.00 a cuenta DEMO002
+[2025-12-06 17:50:31] [INFO]    📊 Saldo anterior: $7,100.00 → Nuevo saldo: $7,200.00
+[2025-12-06 17:50:31] [INFO] 📄 Server1: Transacción registrada: DEPOSIT de $100.00 en DEMO002
+[2025-12-06 17:50:34] [WARNING] ⚠️ No se pudo conectar a Server2: cannot connect to ('192.168.100.110', 5002): timed out
+[2025-12-06 17:50:37] [WARNING] ⚠️ No se pudo conectar a Server3: cannot connect to ('192.168.100.111', 5003): timed out
+[2025-12-06 17:50:37] [INFO] 🔄 Server1: Replicando cuenta DEMO002 ($7200.00, v10) a 0 peers...
+[2025-12-06 17:50:37] [INFO] 📊 Server1: Replicación completada - Éxitos: 0, Fallos: 0
+[2025-12-06 17:53:02] [INFO] 💰 Server1: Saldo obtenido para DEMO001: $16400.00
+[2025-12-06 17:53:02] [INFO] 💰 Server1: Saldo obtenido para DEMO002: $7200.00
+[2025-12-06 17:53:02] [INFO] 🔄 Server1: INICIANDO TRANSFERENCIA: $100.00 de DEMO001 a DEMO002
+[2025-12-06 17:53:02] [INFO]    📊 Saldos actuales:
+[2025-12-06 17:53:02] [INFO]       DEMO001: $16,400.00 (v13)
+[2025-12-06 17:53:02] [INFO]       DEMO002: $7,200.00 (v10)
+[2025-12-06 17:53:02] [SUCCESS] ✅ Server1: TRANSFERENCIA COMPLETADA EXITOSAMENTE!
+[2025-12-06 17:53:02] [INFO]    📤 DEMO001: $16,400.00 → $16,300.00
+[2025-12-06 17:53:02] [INFO]    📥 DEMO002: $7,200.00 → $7,300.00
+[2025-12-06 17:53:02] [INFO]    💰 Monto transferido: $100.00
+[2025-12-06 17:53:02] [INFO] 📄 Server1: Transacción registrada: TRANSFER_OUT de $100.00 en DEMO001
+[2025-12-06 17:53:02] [INFO] 📄 Server1: Transacción registrada: TRANSFER_IN de $100.00 en DEMO002
+[2025-12-06 17:53:05] [WARNING] ⚠️ No se pudo conectar a Server2: cannot connect to ('192.168.100.110', 5002): timed out
+[2025-12-06 17:53:08] [WARNING] ⚠️ No se pudo conectar a Server3: cannot connect to ('192.168.100.111', 5003): timed out
+[2025-12-06 17:53:08] [INFO] 🔄 Server1: Replicando cuenta DEMO001 ($16300.00, v14) a 0 peers...
+[2025-12-06 17:53:08] [INFO] 📊 Server1: Replicación completada - Éxitos: 0, Fallos: 0
+[2025-12-06 17:53:11] [WARNING] ⚠️ No se pudo conectar a Server2: cannot connect to ('192.168.100.110', 5002): timed out
+[2025-12-06 17:53:14] [WARNING] ⚠️ No se pudo conectar a Server3: cannot connect to ('192.168.100.111', 5003): timed out
+[2025-12-06 17:53:14] [INFO] 🔄 Server1: Replicando cuenta DEMO002 ($7300.00, v11) a 0 peers...
+[2025-12-06 17:53:14] [INFO] 📊 Server1: Replicación completada - Éxitos: 0, Fallos: 0
+[2025-12-06 17:54:37] [INFO] 🚀 Preparando servidor Server2...
+[2025-12-06 17:54:37] [INFO] 🚀 Iniciando Server2 en 192.168.100.109:5002
+[2025-12-06 17:54:37] [SUCCESS] ✅ Server2 conectado a MongoDB - Base de datos: bank2
+[2025-12-06 17:54:37] [SUCCESS] ✅ Índices creados en Server2
+[2025-12-06 17:54:37] [INFO] Server2: Backup automático programado para las 02:00 AM
+[2025-12-06 17:54:37] [SUCCESS] ✅ Server2 iniciado exitosamente en 192.168.100.109:5002
+[2025-12-06 17:54:37] [SUCCESS] ✅ Server2 registrado con URI: PYRO:bankserver_server2@192.168.100.109:5002
+[2025-12-06 17:54:37] [INFO] 📌 ID del objeto: bankserver_server2
+[2025-12-06 17:54:45] [INFO] 🚀 Preparando servidor Server3...
+[2025-12-06 17:54:45] [INFO] 🚀 Iniciando Server3 en 192.168.100.109:5003
+[2025-12-06 17:54:45] [SUCCESS] ✅ Server3 conectado a MongoDB - Base de datos: bank3
+[2025-12-06 17:54:45] [SUCCESS] ✅ Índices creados en Server3
+[2025-12-06 17:54:45] [INFO] Server3: Backup automático programado para las 02:00 AM
+[2025-12-06 17:54:45] [SUCCESS] ✅ Server3 iniciado exitosamente en 192.168.100.109:5003
+[2025-12-06 17:54:45] [SUCCESS] ✅ Server3 registrado con URI: PYRO:bankserver_server3@192.168.100.109:5003
+[2025-12-06 17:54:45] [INFO] 📌 ID del objeto: bankserver_server3
+[2025-12-06 17:54:48] [WARNING] ⚠️ Name server no disponible: Failed to locate the nameserver
+[2025-12-06 17:54:48] [INFO] 💡 Ejecuta: pyro5-ns (en otra terminal) para habilitar name server
+[2025-12-06 17:54:48] [SUCCESS] 🟢 Server2 listo y esperando conexiones en 192.168.100.109:5002
+[2025-12-06 17:54:48] [INFO] 📌 Presiona Ctrl+C para detener el servidor
+[2025-12-06 17:54:56] [INFO] 💰 Server1: Iniciando depósito de $500.00 a cuenta DEMO002
+[2025-12-06 17:54:56] [SUCCESS] ✅ Server1: Depósito completado: $500.00 a cuenta DEMO002
+[2025-12-06 17:54:56] [INFO]    📊 Saldo anterior: $7,300.00 → Nuevo saldo: $7,800.00
+[2025-12-06 17:54:56] [INFO] 📄 Server1: Transacción registrada: DEPOSIT de $500.00 en DEMO002
+[2025-12-06 17:54:56] [WARNING] ⚠️ Name server no disponible: Failed to locate the nameserver
+[2025-12-06 17:54:56] [INFO] 💡 Ejecuta: pyro5-ns (en otra terminal) para habilitar name server
+[2025-12-06 17:54:56] [SUCCESS] 🟢 Server3 listo y esperando conexiones en 192.168.100.109:5003
+[2025-12-06 17:54:56] [INFO] 📌 Presiona Ctrl+C para detener el servidor
+[2025-12-06 17:54:59] [WARNING] ⚠️ No se pudo conectar a Server2: cannot connect to ('192.168.100.110', 5002): timed out
+[2025-12-06 17:55:02] [WARNING] ⚠️ No se pudo conectar a Server3: cannot connect to ('192.168.100.111', 5003): timed out
+[2025-12-06 17:55:02] [INFO] 🔄 Server1: Replicando cuenta DEMO002 ($7800.00, v12) a 0 peers...
+[2025-12-06 17:55:02] [INFO] 📊 Server1: Replicación completada - Éxitos: 0, Fallos: 0
+[2025-12-06 17:56:02] [INFO] 💰 Server1: Saldo obtenido para DEMO002: $7800.00
+[2025-12-06 17:56:13] [INFO] 💰 Server1: Saldo obtenido para DEMO001: $16300.00
+[2025-12-06 17:56:38] [INFO] 💰 Server1: Saldo obtenido para DEMO002: $7800.00
+[2025-12-06 17:56:38] [INFO] 💰 Server1: Saldo obtenido para DEMO001: $16300.00
+[2025-12-06 17:56:38] [INFO] 🔄 Server1: INICIANDO TRANSFERENCIA: $800.00 de DEMO002 a DEMO001
+[2025-12-06 17:56:38] [INFO]    📊 Saldos actuales:
+[2025-12-06 17:56:38] [INFO]       DEMO002: $7,800.00 (v12)
+[2025-12-06 17:56:38] [INFO]       DEMO001: $16,300.00 (v14)
+[2025-12-06 17:56:38] [SUCCESS] ✅ Server1: TRANSFERENCIA COMPLETADA EXITOSAMENTE!
+[2025-12-06 17:56:38] [INFO]    📤 DEMO002: $7,800.00 → $7,000.00
+[2025-12-06 17:56:38] [INFO]    📥 DEMO001: $16,300.00 → $17,100.00
+[2025-12-06 17:56:38] [INFO]    💰 Monto transferido: $800.00
+[2025-12-06 17:56:38] [INFO] 📄 Server1: Transacción registrada: TRANSFER_OUT de $800.00 en DEMO002
+[2025-12-06 17:56:38] [INFO] 📄 Server1: Transacción registrada: TRANSFER_IN de $800.00 en DEMO001
+[2025-12-06 17:56:41] [WARNING] ⚠️ No se pudo conectar a Server2: cannot connect to ('192.168.100.110', 5002): timed out
+[2025-12-06 17:56:44] [WARNING] ⚠️ No se pudo conectar a Server3: cannot connect to ('192.168.100.111', 5003): timed out
+[2025-12-06 17:56:44] [INFO] 🔄 Server1: Replicando cuenta DEMO002 ($7000.00, v13) a 0 peers...
+[2025-12-06 17:56:44] [INFO] 📊 Server1: Replicación completada - Éxitos: 0, Fallos: 0
+[2025-12-06 17:56:47] [INFO] 💰 Server1: Saldo obtenido para DEMO002: $7000.00
+[2025-12-06 17:56:47] [WARNING] ⚠️ No se pudo conectar a Server2: cannot connect to ('192.168.100.110', 5002): timed out
+[2025-12-06 17:56:50] [WARNING] ⚠️ No se pudo conectar a Server3: cannot connect to ('192.168.100.111', 5003): timed out
+[2025-12-06 17:56:50] [INFO] 🔄 Server1: Replicando cuenta DEMO001 ($17100.00, v15) a 0 peers...
+[2025-12-06 17:56:50] [INFO] 📊 Server1: Replicación completada - Éxitos: 0, Fallos: 0
+[2025-12-06 17:57:01] [INFO] 💰 Server1: Saldo obtenido para DEMO001: $17100.00
+[2025-12-06 17:57:11] [INFO] 💰 Server1: Saldo obtenido para DEMO001: $17100.00
+[2025-12-06 17:57:11] [INFO] 💰 Server1: Saldo obtenido para DEMO001: $17100.00
+[2025-12-06 17:57:11] [INFO] 💰 Server1: Saldo obtenido para DEMO002: $7000.00
+[2025-12-06 17:57:11] [INFO] 🔄 Server1: INICIANDO TRANSFERENCIA: $100.00 de DEMO001 a DEMO002
+[2025-12-06 17:57:11] [INFO]    📊 Saldos actuales:
+[2025-12-06 17:57:11] [INFO]       DEMO001: $17,100.00 (v15)
+[2025-12-06 17:57:11] [INFO]       DEMO002: $7,000.00 (v13)
+[2025-12-06 17:57:11] [SUCCESS] ✅ Server1: TRANSFERENCIA COMPLETADA EXITOSAMENTE!
+[2025-12-06 17:57:12] [INFO]    📤 DEMO001: $17,100.00 → $17,000.00
+[2025-12-06 17:57:12] [INFO]    📥 DEMO002: $7,000.00 → $7,100.00
+[2025-12-06 17:57:12] [INFO]    💰 Monto transferido: $100.00
+[2025-12-06 17:57:12] [INFO] 📄 Server1: Transacción registrada: TRANSFER_OUT de $100.00 en DEMO001
+[2025-12-06 17:57:12] [INFO] 📄 Server1: Transacción registrada: TRANSFER_IN de $100.00 en DEMO002
+[2025-12-06 17:57:15] [WARNING] ⚠️ No se pudo conectar a Server2: cannot connect to ('192.168.100.110', 5002): timed out
+[2025-12-06 17:57:18] [WARNING] ⚠️ No se pudo conectar a Server3: cannot connect to ('192.168.100.111', 5003): timed out
+[2025-12-06 17:57:18] [INFO] 🔄 Server1: Replicando cuenta DEMO001 ($17000.00, v16) a 0 peers...
+[2025-12-06 17:57:18] [INFO] 📊 Server1: Replicación completada - Éxitos: 0, Fallos: 0
+[2025-12-06 17:57:21] [WARNING] ⚠️ No se pudo conectar a Server2: cannot connect to ('192.168.100.110', 5002): timed out
+[2025-12-06 17:57:21] [INFO] 💰 Server1: Saldo obtenido para DEMO001: $17000.00
+[2025-12-06 17:57:22] [INFO] 💰 Server1: Saldo obtenido para DEMO001: $17000.00
+[2025-12-06 17:57:24] [WARNING] ⚠️ No se pudo conectar a Server3: cannot connect to ('192.168.100.111', 5003): timed out
+[2025-12-06 17:57:24] [INFO] 🔄 Server1: Replicando cuenta DEMO002 ($7100.00, v14) a 0 peers...
+[2025-12-06 17:57:24] [INFO] 📊 Server1: Replicación completada - Éxitos: 0, Fallos: 0
+[2025-12-06 17:57:28] [INFO] 💰 Server1: Saldo obtenido para DEMO002: $7100.00
+[2025-12-06 17:58:22] [INFO] 💸 Server1: Iniciando retiro de $2,000.00 de cuenta DEMO001
+[2025-12-06 17:58:22] [SUCCESS] ✅ Server1: Retiro completado: $2,000.00 de cuenta DEMO001
+[2025-12-06 17:58:22] [INFO]    📊 Saldo anterior: $17,000.00 → Nuevo saldo: $15,000.00
+[2025-12-06 17:58:22] [INFO] 📄 Server1: Transacción registrada: WITHDRAWAL de $2,000.00 en DEMO001
+[2025-12-06 17:58:25] [WARNING] ⚠️ No se pudo conectar a Server2: cannot connect to ('192.168.100.110', 5002): timed out
+[2025-12-06 17:58:28] [WARNING] ⚠️ No se pudo conectar a Server3: cannot connect to ('192.168.100.111', 5003): timed out
+[2025-12-06 17:58:28] [INFO] 🔄 Server1: Replicando cuenta DEMO001 ($15000.00, v17) a 0 peers...
+[2025-12-06 17:58:28] [INFO] 📊 Server1: Replicación completada - Éxitos: 0, Fallos: 0
+[2025-12-06 17:58:32] [INFO] 💰 Server1: Saldo obtenido para DEMO001: $15000.00
+[2025-12-06 17:58:45] [INFO] 💰 Server1: Saldo obtenido para DEMO002: $7100.00
+[2025-12-06 17:59:19] [INFO] 💸 Server1: Iniciando retiro de $100.00 de cuenta DEMO002
+[2025-12-06 17:59:19] [SUCCESS] ✅ Server1: Retiro completado: $100.00 de cuenta DEMO002
+[2025-12-06 17:59:19] [INFO]    📊 Saldo anterior: $7,100.00 → Nuevo saldo: $7,000.00
+[2025-12-06 17:59:19] [INFO] 📄 Server1: Transacción registrada: WITHDRAWAL de $100.00 en DEMO002
+[2025-12-06 17:59:22] [WARNING] ⚠️ No se pudo conectar a Server2: cannot connect to ('192.168.100.110', 5002): timed out
+[2025-12-06 17:59:25] [WARNING] ⚠️ No se pudo conectar a Server3: cannot connect to ('192.168.100.111', 5003): timed out
+[2025-12-06 17:59:25] [INFO] 🔄 Server1: Replicando cuenta DEMO002 ($7000.00, v15) a 0 peers...
+[2025-12-06 17:59:25] [INFO] 📊 Server1: Replicación completada - Éxitos: 0, Fallos: 0
+[2025-12-06 17:59:29] [INFO] 💰 Server1: Saldo obtenido para DEMO002: $7000.00
+[2025-12-06 17:59:29] [INFO] 💰 Server1: Saldo obtenido para DEMO002: $7000.00
+[2025-12-06 17:59:51] [INFO] 💰 Server1: Iniciando depósito de $100.00 a cuenta DEMO001
+[2025-12-06 17:59:51] [SUCCESS] ✅ Server1: Depósito completado: $100.00 a cuenta DEMO001
+[2025-12-06 17:59:51] [INFO]    📊 Saldo anterior: $15,000.00 → Nuevo saldo: $15,100.00
+[2025-12-06 17:59:51] [INFO] 📄 Server1: Transacción registrada: DEPOSIT de $100.00 en DEMO001
+[2025-12-06 17:59:54] [WARNING] ⚠️ No se pudo conectar a Server2: cannot connect to ('192.168.100.110', 5002): timed out
+[2025-12-06 17:59:57] [WARNING] ⚠️ No se pudo conectar a Server3: cannot connect to ('192.168.100.111', 5003): timed out
+[2025-12-06 17:59:57] [INFO] 🔄 Server1: Replicando cuenta DEMO001 ($15100.00, v18) a 0 peers...
+[2025-12-06 17:59:57] [INFO] 📊 Server1: Replicación completada - Éxitos: 0, Fallos: 0
+[2025-12-06 18:00:11] [INFO] 💰 Server1: Saldo obtenido para DEMO001: $15100.00
+[2025-12-06 18:00:31] [INFO] 💰 Server1: Saldo obtenido para DEMO001: $15100.00
+[2025-12-06 18:00:31] [INFO] 💰 Server1: Saldo obtenido para DEMO002: $7000.00
+[2025-12-06 18:00:31] [INFO] 🔄 Server1: INICIANDO TRANSFERENCIA: $100.00 de DEMO001 a DEMO002
+[2025-12-06 18:00:31] [INFO]    📊 Saldos actuales:
+[2025-12-06 18:00:31] [INFO]       DEMO001: $15,100.00 (v18)
+[2025-12-06 18:00:31] [INFO]       DEMO002: $7,000.00 (v15)
+[2025-12-06 18:00:31] [SUCCESS] ✅ Server1: TRANSFERENCIA COMPLETADA EXITOSAMENTE!
+[2025-12-06 18:00:31] [INFO]    📤 DEMO001: $15,100.00 → $15,000.00
+[2025-12-06 18:00:31] [INFO]    📥 DEMO002: $7,000.00 → $7,100.00
+[2025-12-06 18:00:32] [INFO]    💰 Monto transferido: $100.00
+[2025-12-06 18:00:32] [INFO] 📄 Server1: Transacción registrada: TRANSFER_OUT de $100.00 en DEMO001
+[2025-12-06 18:00:32] [INFO] 📄 Server1: Transacción registrada: TRANSFER_IN de $100.00 en DEMO002
+[2025-12-06 18:00:35] [WARNING] ⚠️ No se pudo conectar a Server2: cannot connect to ('192.168.100.110', 5002): timed out
+[2025-12-06 18:00:38] [WARNING] ⚠️ No se pudo conectar a Server3: cannot connect to ('192.168.100.111', 5003): timed out
+[2025-12-06 18:00:38] [INFO] 🔄 Server1: Replicando cuenta DEMO001 ($15000.00, v19) a 0 peers...
+[2025-12-06 18:00:38] [INFO] 📊 Server1: Replicación completada - Éxitos: 0, Fallos: 0
+[2025-12-06 18:00:41] [WARNING] ⚠️ No se pudo conectar a Server2: cannot connect to ('192.168.100.110', 5002): timed out
+[2025-12-06 18:00:41] [INFO] 💰 Server1: Saldo obtenido para DEMO001: $15000.00
+[2025-12-06 18:00:44] [WARNING] ⚠️ No se pudo conectar a Server3: cannot connect to ('192.168.100.111', 5003): timed out
+[2025-12-06 18:00:44] [INFO] 🔄 Server1: Replicando cuenta DEMO002 ($7100.00, v16) a 0 peers...
+[2025-12-06 18:00:44] [INFO] 📊 Server1: Replicación completada - Éxitos: 0, Fallos: 0
+[2025-12-06 18:00:49] [INFO] 💰 Server1: Saldo obtenido para DEMO002: $7100.00
+[2025-12-06 18:03:17] [INFO] Middleware detenido

@@ -1,0 +1,190 @@
+[2025-12-03 09:54:15] [INFO] 🚀 Preparando servidor Server1...
+[2025-12-03 09:54:15] [INFO] 🚀 Iniciando Server1 en 192.168.137.232:5001
+[2025-12-03 09:54:15] [SUCCESS] ✅ Server1 conectado a MongoDB - Base de datos: bank1
+[2025-12-03 09:54:15] [SUCCESS] ✅ Índices creados en Server1
+[2025-12-03 09:54:15] [INFO] Server1: Backup automático programado para las 02:00 AM
+[2025-12-03 09:54:15] [SUCCESS] ✅ Server1 iniciado exitosamente en 192.168.137.232:5001
+[2025-12-03 09:54:15] [SUCCESS] ✅ Server1 registrado con URI: PYRO:bankserver_server1@192.168.137.232:5001
+[2025-12-03 09:54:15] [INFO] 📌 ID del objeto: bankserver_server1
+[2025-12-03 09:54:26] [INFO] 🚀 Preparando servidor Server2...
+[2025-12-03 09:54:26] [INFO] 🚀 Iniciando Server2 en 192.168.137.232:5002
+[2025-12-03 09:54:26] [SUCCESS] ✅ Server2 conectado a MongoDB - Base de datos: bank2
+[2025-12-03 09:54:26] [SUCCESS] ✅ Índices creados en Server2
+[2025-12-03 09:54:26] [INFO] Server2: Backup automático programado para las 02:00 AM
+[2025-12-03 09:54:26] [SUCCESS] ✅ Server2 iniciado exitosamente en 192.168.137.232:5002
+[2025-12-03 09:54:26] [SUCCESS] ✅ Server2 registrado con URI: PYRO:bankserver_server2@192.168.137.232:5002
+[2025-12-03 09:54:26] [INFO] 📌 ID del objeto: bankserver_server2
+[2025-12-03 09:54:26] [WARNING] ⚠️ Name server no disponible: Failed to locate the nameserver
+[2025-12-03 09:54:26] [INFO] 💡 Ejecuta: pyro5-ns (en otra terminal) para habilitar name server
+[2025-12-03 09:54:26] [SUCCESS] 🟢 Server1 listo y esperando conexiones en 192.168.137.232:5001
+[2025-12-03 09:54:26] [INFO] 📌 Presiona Ctrl+C para detener el servidor
+[2025-12-03 09:54:34] [INFO] 🚀 Preparando servidor Server3...
+[2025-12-03 09:54:34] [INFO] 🚀 Iniciando Server3 en 192.168.137.232:5003
+[2025-12-03 09:54:34] [SUCCESS] ✅ Server3 conectado a MongoDB - Base de datos: bank3
+[2025-12-03 09:54:34] [SUCCESS] ✅ Índices creados en Server3
+[2025-12-03 09:54:34] [INFO] Server3: Backup automático programado para las 02:00 AM
+[2025-12-03 09:54:34] [SUCCESS] ✅ Server3 iniciado exitosamente en 192.168.137.232:5003
+[2025-12-03 09:54:34] [SUCCESS] ✅ Server3 registrado con URI: PYRO:bankserver_server3@192.168.137.232:5003
+[2025-12-03 09:54:34] [INFO] 📌 ID del objeto: bankserver_server3
+[2025-12-03 09:54:37] [WARNING] ⚠️ Name server no disponible: Failed to locate the nameserver
+[2025-12-03 09:54:37] [INFO] 💡 Ejecuta: pyro5-ns (en otra terminal) para habilitar name server
+[2025-12-03 09:54:37] [SUCCESS] 🟢 Server2 listo y esperando conexiones en 192.168.137.232:5002
+[2025-12-03 09:54:37] [INFO] 📌 Presiona Ctrl+C para detener el servidor
+[2025-12-03 09:54:43] [INFO] 🚀 Iniciando Middleware Bancario SIMPLIFICADO...
+[2025-12-03 09:54:43] [INFO] 🔍 Verificando conectividad de servidores...
+[2025-12-03 09:54:43] [SUCCESS]   ✅ Server1 disponible
+[2025-12-03 09:54:43] [SUCCESS]   ✅ Server2 disponible
+[2025-12-03 09:54:45] [WARNING] ⚠️ Name server no disponible: Failed to locate the nameserver
+[2025-12-03 09:54:45] [INFO] 💡 Ejecuta: pyro5-ns (en otra terminal) para habilitar name server
+[2025-12-03 09:54:45] [SUCCESS] 🟢 Server3 listo y esperando conexiones en 192.168.137.232:5003
+[2025-12-03 09:54:45] [INFO] 📌 Presiona Ctrl+C para detener el servidor
+[2025-12-03 09:54:45] [SUCCESS]   ✅ Server3 disponible
+[2025-12-03 09:54:45] [SUCCESS] 🎯 Servidor primario: Server1
+[2025-12-03 09:54:45] [SUCCESS] ✅ Middleware iniciado exitosamente
+[2025-12-03 09:54:56] [INFO] 🌐 Conectando middleware...
+[2025-12-03 09:54:56] [INFO] 🚀 Iniciando Middleware Bancario SIMPLIFICADO...
+[2025-12-03 09:54:56] [INFO] 🔍 Verificando conectividad de servidores...
+[2025-12-03 09:54:56] [SUCCESS]   ✅ Server1 disponible
+[2025-12-03 09:54:56] [SUCCESS]   ✅ Server2 disponible
+[2025-12-03 09:54:56] [SUCCESS]   ✅ Server3 disponible
+[2025-12-03 09:54:56] [SUCCESS] 🎯 Servidor primario: Server1
+[2025-12-03 09:54:56] [SUCCESS] ✅ Middleware iniciado exitosamente
+[2025-12-03 09:54:56] [SUCCESS] ✅ Middleware conectado
+[2025-12-03 09:56:29] [INFO] 💰 Server1: Saldo obtenido para DEMO001: $14200.00
+[2025-12-03 09:56:29] [INFO] 💰 Server1: Saldo obtenido para DEMO002: $7500.00
+[2025-12-03 09:57:33] [INFO] 💰 Server1: Saldo obtenido para DEMO002: $7500.00
+[2025-12-03 09:57:33] [INFO] 💰 Server1: Saldo obtenido para DEMO002: $7500.00
+[2025-12-03 19:48:13] [INFO] 🚀 Preparando servidor Server1...
+[2025-12-03 19:48:13] [INFO] 🚀 Iniciando Server1 en 192.168.100.109:5001
+[2025-12-03 19:48:13] [SUCCESS] ✅ Server1 conectado a MongoDB - Base de datos: bank1
+[2025-12-03 19:48:13] [SUCCESS] ✅ Índices creados en Server1
+[2025-12-03 19:48:13] [INFO] Server1: Backup automático programado para las 02:00 AM
+[2025-12-03 19:48:13] [SUCCESS] ✅ Server1 iniciado exitosamente en 192.168.100.109:5001
+[2025-12-03 19:48:13] [SUCCESS] ✅ Server1 registrado con URI: PYRO:bankserver_server1@192.168.100.109:5001
+[2025-12-03 19:48:13] [INFO] 📌 ID del objeto: bankserver_server1
+[2025-12-03 19:48:23] [INFO] 🚀 Preparando servidor Server2...
+[2025-12-03 19:48:23] [INFO] 🚀 Iniciando Server2 en 192.168.100.109:5002
+[2025-12-03 19:48:23] [SUCCESS] ✅ Server2 conectado a MongoDB - Base de datos: bank2
+[2025-12-03 19:48:23] [SUCCESS] ✅ Índices creados en Server2
+[2025-12-03 19:48:23] [INFO] Server2: Backup automático programado para las 02:00 AM
+[2025-12-03 19:48:23] [SUCCESS] ✅ Server2 iniciado exitosamente en 192.168.100.109:5002
+[2025-12-03 19:48:23] [SUCCESS] ✅ Server2 registrado con URI: PYRO:bankserver_server2@192.168.100.109:5002
+[2025-12-03 19:48:23] [INFO] 📌 ID del objeto: bankserver_server2
+[2025-12-03 19:48:25] [WARNING] ⚠️ Name server no disponible: Failed to locate the nameserver
+[2025-12-03 19:48:25] [INFO] 💡 Ejecuta: pyro5-ns (en otra terminal) para habilitar name server
+[2025-12-03 19:48:25] [SUCCESS] 🟢 Server1 listo y esperando conexiones en 192.168.100.109:5001
+[2025-12-03 19:48:25] [INFO] 📌 Presiona Ctrl+C para detener el servidor
+[2025-12-03 19:48:32] [INFO] 🚀 Preparando servidor Server3...
+[2025-12-03 19:48:32] [INFO] 🚀 Iniciando Server3 en 192.168.100.109:5003
+[2025-12-03 19:48:32] [SUCCESS] ✅ Server3 conectado a MongoDB - Base de datos: bank3
+[2025-12-03 19:48:32] [SUCCESS] ✅ Índices creados en Server3
+[2025-12-03 19:48:32] [INFO] Server3: Backup automático programado para las 02:00 AM
+[2025-12-03 19:48:32] [SUCCESS] ✅ Server3 iniciado exitosamente en 192.168.100.109:5003
+[2025-12-03 19:48:32] [SUCCESS] ✅ Server3 registrado con URI: PYRO:bankserver_server3@192.168.100.109:5003
+[2025-12-03 19:48:32] [INFO] 📌 ID del objeto: bankserver_server3
+[2025-12-03 19:48:34] [WARNING] ⚠️ Name server no disponible: Failed to locate the nameserver
+[2025-12-03 19:48:34] [INFO] 💡 Ejecuta: pyro5-ns (en otra terminal) para habilitar name server
+[2025-12-03 19:48:34] [SUCCESS] 🟢 Server2 listo y esperando conexiones en 192.168.100.109:5002
+[2025-12-03 19:48:34] [INFO] 📌 Presiona Ctrl+C para detener el servidor
+[2025-12-03 19:48:40] [INFO] 🚀 Iniciando Middleware Bancario SIMPLIFICADO...
+[2025-12-03 19:48:40] [INFO] 🔍 Verificando conectividad de servidores...
+[2025-12-03 19:48:41] [SUCCESS]   ✅ Server1 disponible
+[2025-12-03 19:48:41] [SUCCESS]   ✅ Server2 disponible
+[2025-12-03 19:48:43] [WARNING] ⚠️ Name server no disponible: Failed to locate the nameserver
+[2025-12-03 19:48:43] [INFO] 💡 Ejecuta: pyro5-ns (en otra terminal) para habilitar name server
+[2025-12-03 19:48:43] [SUCCESS] 🟢 Server3 listo y esperando conexiones en 192.168.100.109:5003
+[2025-12-03 19:48:43] [INFO] 📌 Presiona Ctrl+C para detener el servidor
+[2025-12-03 19:48:43] [SUCCESS]   ✅ Server3 disponible
+[2025-12-03 19:48:43] [SUCCESS] 🎯 Servidor primario: Server1
+[2025-12-03 19:48:43] [SUCCESS] ✅ Middleware iniciado exitosamente
+[2025-12-03 19:48:53] [INFO] 🌐 Conectando middleware...
+[2025-12-03 19:48:53] [INFO] 🚀 Iniciando Middleware Bancario SIMPLIFICADO...
+[2025-12-03 19:48:53] [INFO] 🔍 Verificando conectividad de servidores...
+[2025-12-03 19:48:53] [SUCCESS]   ✅ Server1 disponible
+[2025-12-03 19:48:53] [SUCCESS]   ✅ Server2 disponible
+[2025-12-03 19:48:53] [SUCCESS]   ✅ Server3 disponible
+[2025-12-03 19:48:53] [SUCCESS] 🎯 Servidor primario: Server1
+[2025-12-03 19:48:53] [SUCCESS] ✅ Middleware iniciado exitosamente
+[2025-12-03 19:48:53] [SUCCESS] ✅ Middleware conectado
+[2025-12-03 19:49:22] [INFO] ℹ️ Server1: Información obtenida para cuenta DEMO001
+[2025-12-03 19:49:25] [INFO] ℹ️ Server1: Información obtenida para cuenta DEMO001
+[2025-12-03 19:49:28] [INFO] 💰 Server1: Saldo obtenido para DEMO001: $14200.00
+[2025-12-03 19:50:07] [WARNING] ❌ Server1: Cuenta DEMO02 no encontrada
+[2025-12-03 19:50:07] [INFO] 📋 Server1: Obteniendo 4 cuentas
+[2025-12-03 19:50:07] [INFO]    1. ADMIN: Administrador - $10,000.00
+[2025-12-03 19:50:07] [INFO]    2. DEMO001: Diego - $14,200.00
+[2025-12-03 19:50:07] [INFO]    3. DEMO002: Jorge - $7,500.00
+[2025-12-03 19:50:07] [INFO]    ... y 1 más
+[2025-12-03 19:50:12] [INFO] ℹ️ Server1: Información obtenida para cuenta DEMO003
+[2025-12-03 19:50:14] [INFO] ℹ️ Server1: Información obtenida para cuenta DEMO003
+[2025-12-03 19:51:16] [INFO] 💰 Server1: Saldo obtenido para DEMO003: $2500.00
+[2025-12-03 19:51:16] [INFO] ℹ️ Server1: Información obtenida para cuenta DEMO002
+[2025-12-03 19:51:18] [INFO] 💰 Server1: Saldo obtenido para DEMO002: $7500.00
+[2025-12-03 19:51:34] [INFO] 💰 Server1: Saldo obtenido para DEMO001: $14200.00
+[2025-12-03 19:51:34] [INFO] 💰 Server1: Saldo obtenido para DEMO003: $2500.00
+[2025-12-03 19:51:34] [INFO] 🔄 Server1: INICIANDO TRANSFERENCIA: $200.00 de DEMO001 a DEMO003
+[2025-12-03 19:51:34] [INFO]    📊 Saldos actuales:
+[2025-12-03 19:51:34] [INFO]       DEMO001: $14,200.00 (v8)
+[2025-12-03 19:51:34] [INFO]       DEMO003: $2,500.00 (v2)
+[2025-12-03 19:51:34] [SUCCESS] ✅ Server1: TRANSFERENCIA COMPLETADA EXITOSAMENTE!
+[2025-12-03 19:51:34] [INFO]    📤 DEMO001: $14,200.00 → $14,000.00
+[2025-12-03 19:51:34] [INFO]    📥 DEMO003: $2,500.00 → $2,700.00
+[2025-12-03 19:51:34] [INFO]    💰 Monto transferido: $200.00
+[2025-12-03 19:51:34] [INFO] 📄 Server1: Transacción registrada: TRANSFER_OUT de $200.00 en DEMO001
+[2025-12-03 19:51:34] [INFO] 📄 Server1: Transacción registrada: TRANSFER_IN de $200.00 en DEMO003
+[2025-12-03 19:51:34] [INFO] 🔄 Server1: Replicando cuenta DEMO001 ($14000.00, v9) a 2 peers...
+[2025-12-03 19:51:34] [INFO]    📊 Balance diferente detectado: $5,000.00 → $14,000.00
+[2025-12-03 19:51:34] [INFO]    🔄 Versión más nueva detectada: v1 → v9
+[2025-12-03 19:51:34] [ERROR] ❌ Server2: Error en replace_one para DEMO001: Plan executor error during update :: caused by :: After applying the update, the (immutable) field '_id' was found to have been altered to _id: { data: "aS9a4ufzecHGT2dh", encoding: "base64" }, full error: {'index': 0, 'code': 66, 'errmsg': 'Plan executor error during update :: caused by :: After applying the update, the (immutable) field \'_id\' was found to have been altered to _id: { data: "aS9a4ufzecHGT2dh", encoding: "base64" }'}
+[2025-12-03 19:51:34] [WARNING]    ⚠️ Server1: Error replicando a Server2: Error en replace_one: Plan executor error during update :: caused by :: After applying the update, the (immutable) field '_id' was found to have been altered to _id: { data: "aS9a4ufzecHGT2dh", encoding: "base64" }, full error: {'index': 0, 'code': 66, 'errmsg': 'Plan executor error during update :: caused by :: After applying the update, the (immutable) field \'_id\' was found to have been altered to _id: { data: "aS9a4ufzecHGT2dh", encoding: "base64" }'}
+[2025-12-03 19:51:34] [INFO]    📊 Balance diferente detectado: $5,000.00 → $14,000.00
+[2025-12-03 19:51:34] [INFO]    🔄 Versión más nueva detectada: v1 → v9
+[2025-12-03 19:51:34] [ERROR] ❌ Server3: Error en replace_one para DEMO001: Plan executor error during update :: caused by :: After applying the update, the (immutable) field '_id' was found to have been altered to _id: { data: "aS9a4ufzecHGT2dh", encoding: "base64" }, full error: {'index': 0, 'code': 66, 'errmsg': 'Plan executor error during update :: caused by :: After applying the update, the (immutable) field \'_id\' was found to have been altered to _id: { data: "aS9a4ufzecHGT2dh", encoding: "base64" }'}
+[2025-12-03 19:51:34] [WARNING]    ⚠️ Server1: Error replicando a Server3: Error en replace_one: Plan executor error during update :: caused by :: After applying the update, the (immutable) field '_id' was found to have been altered to _id: { data: "aS9a4ufzecHGT2dh", encoding: "base64" }, full error: {'index': 0, 'code': 66, 'errmsg': 'Plan executor error during update :: caused by :: After applying the update, the (immutable) field \'_id\' was found to have been altered to _id: { data: "aS9a4ufzecHGT2dh", encoding: "base64" }'}
+[2025-12-03 19:51:34] [INFO] 📊 Server1: Replicación completada - Éxitos: 0, Fallos: 2
+[2025-12-03 19:51:34] [INFO] 🔄 Server1: Replicando cuenta DEMO003 ($2700.00, v3) a 2 peers...
+[2025-12-03 19:51:34] [INFO]    📊 Balance diferente detectado: $7,000.00 → $2,700.00
+[2025-12-03 19:51:34] [INFO]    🔄 Versión más nueva detectada: v1 → v3
+[2025-12-03 19:51:34] [ERROR] ❌ Server2: Error en replace_one para DEMO003: Plan executor error during update :: caused by :: After applying the update, the (immutable) field '_id' was found to have been altered to _id: { data: "aS9a4ufzecHGT2dj", encoding: "base64" }, full error: {'index': 0, 'code': 66, 'errmsg': 'Plan executor error during update :: caused by :: After applying the update, the (immutable) field \'_id\' was found to have been altered to _id: { data: "aS9a4ufzecHGT2dj", encoding: "base64" }'}
+[2025-12-03 19:51:34] [WARNING]    ⚠️ Server1: Error replicando a Server2: Error en replace_one: Plan executor error during update :: caused by :: After applying the update, the (immutable) field '_id' was found to have been altered to _id: { data: "aS9a4ufzecHGT2dj", encoding: "base64" }, full error: {'index': 0, 'code': 66, 'errmsg': 'Plan executor error during update :: caused by :: After applying the update, the (immutable) field \'_id\' was found to have been altered to _id: { data: "aS9a4ufzecHGT2dj", encoding: "base64" }'}
+[2025-12-03 19:51:34] [INFO]    📊 Balance diferente detectado: $7,000.00 → $2,700.00
+[2025-12-03 19:51:34] [INFO]    🔄 Versión más nueva detectada: v1 → v3
+[2025-12-03 19:51:34] [ERROR] ❌ Server3: Error en replace_one para DEMO003: Plan executor error during update :: caused by :: After applying the update, the (immutable) field '_id' was found to have been altered to _id: { data: "aS9a4ufzecHGT2dj", encoding: "base64" }, full error: {'index': 0, 'code': 66, 'errmsg': 'Plan executor error during update :: caused by :: After applying the update, the (immutable) field \'_id\' was found to have been altered to _id: { data: "aS9a4ufzecHGT2dj", encoding: "base64" }'}
+[2025-12-03 19:51:34] [WARNING]    ⚠️ Server1: Error replicando a Server3: Error en replace_one: Plan executor error during update :: caused by :: After applying the update, the (immutable) field '_id' was found to have been altered to _id: { data: "aS9a4ufzecHGT2dj", encoding: "base64" }, full error: {'index': 0, 'code': 66, 'errmsg': 'Plan executor error during update :: caused by :: After applying the update, the (immutable) field \'_id\' was found to have been altered to _id: { data: "aS9a4ufzecHGT2dj", encoding: "base64" }'}
+[2025-12-03 19:51:34] [INFO] 📊 Server1: Replicación completada - Éxitos: 0, Fallos: 2
+[2025-12-03 19:51:34] [INFO]    📊 Balance diferente detectado: $5,000.00 → $14,000.00
+[2025-12-03 19:51:34] [INFO]    🔄 Versión más nueva detectada: v1 → v9
+[2025-12-03 19:51:34] [ERROR] ❌ Server2: Error en replace_one para DEMO001: Plan executor error during update :: caused by :: After applying the update, the (immutable) field '_id' was found to have been altered to _id: { data: "aS9a4ufzecHGT2dh", encoding: "base64" }, full error: {'index': 0, 'code': 66, 'errmsg': 'Plan executor error during update :: caused by :: After applying the update, the (immutable) field \'_id\' was found to have been altered to _id: { data: "aS9a4ufzecHGT2dh", encoding: "base64" }'}
+[2025-12-03 19:51:34] [INFO]    📊 Balance diferente detectado: $5,000.00 → $14,000.00
+[2025-12-03 19:51:34] [INFO]    🔄 Versión más nueva detectada: v1 → v9
+[2025-12-03 19:51:34] [ERROR] ❌ Server3: Error en replace_one para DEMO001: Plan executor error during update :: caused by :: After applying the update, the (immutable) field '_id' was found to have been altered to _id: { data: "aS9a4ufzecHGT2dh", encoding: "base64" }, full error: {'index': 0, 'code': 66, 'errmsg': 'Plan executor error during update :: caused by :: After applying the update, the (immutable) field \'_id\' was found to have been altered to _id: { data: "aS9a4ufzecHGT2dh", encoding: "base64" }'}
+[2025-12-03 19:51:34] [INFO]    📊 Balance diferente detectado: $7,000.00 → $2,700.00
+[2025-12-03 19:51:34] [INFO]    🔄 Versión más nueva detectada: v1 → v3
+[2025-12-03 19:51:34] [ERROR] ❌ Server2: Error en replace_one para DEMO003: Plan executor error during update :: caused by :: After applying the update, the (immutable) field '_id' was found to have been altered to _id: { data: "aS9a4ufzecHGT2dj", encoding: "base64" }, full error: {'index': 0, 'code': 66, 'errmsg': 'Plan executor error during update :: caused by :: After applying the update, the (immutable) field \'_id\' was found to have been altered to _id: { data: "aS9a4ufzecHGT2dj", encoding: "base64" }'}
+[2025-12-03 19:51:34] [INFO]    📊 Balance diferente detectado: $7,000.00 → $2,700.00
+[2025-12-03 19:51:34] [INFO]    🔄 Versión más nueva detectada: v1 → v3
+[2025-12-03 19:51:34] [ERROR] ❌ Server3: Error en replace_one para DEMO003: Plan executor error during update :: caused by :: After applying the update, the (immutable) field '_id' was found to have been altered to _id: { data: "aS9a4ufzecHGT2dj", encoding: "base64" }, full error: {'index': 0, 'code': 66, 'errmsg': 'Plan executor error during update :: caused by :: After applying the update, the (immutable) field \'_id\' was found to have been altered to _id: { data: "aS9a4ufzecHGT2dj", encoding: "base64" }'}
+[2025-12-03 19:51:37] [INFO] 💰 Server1: Saldo obtenido para DEMO001: $14000.00
+[2025-12-03 19:51:41] [INFO] 💰 Server1: Saldo obtenido para DEMO003: $2700.00
+[2025-12-03 19:51:56] [INFO] 💸 Server1: Iniciando retiro de $700.00 de cuenta DEMO003
+[2025-12-03 19:51:56] [SUCCESS] ✅ Server1: Retiro completado: $700.00 de cuenta DEMO003
+[2025-12-03 19:51:56] [INFO]    📊 Saldo anterior: $2,700.00 → Nuevo saldo: $2,000.00
+[2025-12-03 19:51:56] [INFO] 📄 Server1: Transacción registrada: WITHDRAWAL de $700.00 en DEMO003
+[2025-12-03 19:51:56] [INFO] 🔄 Server1: Replicando cuenta DEMO003 ($2000.00, v4) a 2 peers...
+[2025-12-03 19:51:56] [INFO]    📊 Balance diferente detectado: $7,000.00 → $2,000.00
+[2025-12-03 19:51:56] [INFO]    🔄 Versión más nueva detectada: v1 → v4
+[2025-12-03 19:51:56] [ERROR] ❌ Server2: Error en replace_one para DEMO003: Plan executor error during update :: caused by :: After applying the update, the (immutable) field '_id' was found to have been altered to _id: { data: "aS9a4ufzecHGT2dj", encoding: "base64" }, full error: {'index': 0, 'code': 66, 'errmsg': 'Plan executor error during update :: caused by :: After applying the update, the (immutable) field \'_id\' was found to have been altered to _id: { data: "aS9a4ufzecHGT2dj", encoding: "base64" }'}
+[2025-12-03 19:51:56] [WARNING]    ⚠️ Server1: Error replicando a Server2: Error en replace_one: Plan executor error during update :: caused by :: After applying the update, the (immutable) field '_id' was found to have been altered to _id: { data: "aS9a4ufzecHGT2dj", encoding: "base64" }, full error: {'index': 0, 'code': 66, 'errmsg': 'Plan executor error during update :: caused by :: After applying the update, the (immutable) field \'_id\' was found to have been altered to _id: { data: "aS9a4ufzecHGT2dj", encoding: "base64" }'}
+[2025-12-03 19:51:56] [INFO]    📊 Balance diferente detectado: $7,000.00 → $2,000.00
+[2025-12-03 19:51:56] [INFO]    🔄 Versión más nueva detectada: v1 → v4
+[2025-12-03 19:51:56] [ERROR] ❌ Server3: Error en replace_one para DEMO003: Plan executor error during update :: caused by :: After applying the update, the (immutable) field '_id' was found to have been altered to _id: { data: "aS9a4ufzecHGT2dj", encoding: "base64" }, full error: {'index': 0, 'code': 66, 'errmsg': 'Plan executor error during update :: caused by :: After applying the update, the (immutable) field \'_id\' was found to have been altered to _id: { data: "aS9a4ufzecHGT2dj", encoding: "base64" }'}
+[2025-12-03 19:51:56] [WARNING]    ⚠️ Server1: Error replicando a Server3: Error en replace_one: Plan executor error during update :: caused by :: After applying the update, the (immutable) field '_id' was found to have been altered to _id: { data: "aS9a4ufzecHGT2dj", encoding: "base64" }, full error: {'index': 0, 'code': 66, 'errmsg': 'Plan executor error during update :: caused by :: After applying the update, the (immutable) field \'_id\' was found to have been altered to _id: { data: "aS9a4ufzecHGT2dj", encoding: "base64" }'}
+[2025-12-03 19:51:56] [INFO] 📊 Server1: Replicación completada - Éxitos: 0, Fallos: 2
+[2025-12-03 19:51:56] [INFO]    📊 Balance diferente detectado: $7,000.00 → $2,000.00
+[2025-12-03 19:51:56] [INFO]    🔄 Versión más nueva detectada: v1 → v4
+[2025-12-03 19:51:56] [ERROR] ❌ Server2: Error en replace_one para DEMO003: Plan executor error during update :: caused by :: After applying the update, the (immutable) field '_id' was found to have been altered to _id: { data: "aS9a4ufzecHGT2dj", encoding: "base64" }, full error: {'index': 0, 'code': 66, 'errmsg': 'Plan executor error during update :: caused by :: After applying the update, the (immutable) field \'_id\' was found to have been altered to _id: { data: "aS9a4ufzecHGT2dj", encoding: "base64" }'}
+[2025-12-03 19:51:56] [INFO]    📊 Balance diferente detectado: $7,000.00 → $2,000.00
+[2025-12-03 19:51:56] [INFO]    🔄 Versión más nueva detectada: v1 → v4
+[2025-12-03 19:51:56] [ERROR] ❌ Server3: Error en replace_one para DEMO003: Plan executor error during update :: caused by :: After applying the update, the (immutable) field '_id' was found to have been altered to _id: { data: "aS9a4ufzecHGT2dj", encoding: "base64" }, full error: {'index': 0, 'code': 66, 'errmsg': 'Plan executor error during update :: caused by :: After applying the update, the (immutable) field \'_id\' was found to have been altered to _id: { data: "aS9a4ufzecHGT2dj", encoding: "base64" }'}
+[2025-12-03 19:51:56] [INFO] 💰 Server1: Saldo obtenido para DEMO003: $2000.00
+[2025-12-03 19:53:02] [INFO] Middleware detenido

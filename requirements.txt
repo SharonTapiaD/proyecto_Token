@@ -1,0 +1,4 @@
+# requirements.txt - Dependencias actualizadas
+Pyro5>=5.14
+pymongo>=4.6.0
+schedule>=1.2.0

@@ -1,0 +1,92 @@
+[2025-12-07 21:17:01] [INFO] 🚀 Preparando servidor Server1...
+[2025-12-07 21:17:01] [INFO] 🚀 Iniciando Server1 en 192.168.100.109:5001
+[2025-12-07 21:17:01] [SUCCESS] ✅ Server1 conectado a MongoDB - Base de datos: bank1
+[2025-12-07 21:17:01] [SUCCESS] ✅ Índices creados en Server1
+[2025-12-07 21:17:01] [INFO] Server1: Backup automático programado para las 02:00 AM
+[2025-12-07 21:17:01] [SUCCESS] ✅ Server1 iniciado exitosamente en 192.168.100.109:5001
+[2025-12-07 21:17:01] [SUCCESS] ✅ Server1 registrado con URI: PYRO:bankserver_server1@192.168.100.109:5001
+[2025-12-07 21:17:01] [INFO] 📌 ID del objeto: bankserver_server1
+[2025-12-07 21:17:08] [INFO] 🚀 Iniciando Middleware Bancario SIMPLIFICADO...
+[2025-12-07 21:17:08] [INFO] 🔍 Verificando conectividad de servidores...
+[2025-12-07 21:17:11] [ERROR]   ❌ Server1 no disponible: receiving: timeout
+[2025-12-07 21:17:12] [WARNING] ⚠️ Name server no disponible: Failed to locate the nameserver
+[2025-12-07 21:17:12] [INFO] 💡 Ejecuta: pyro5-ns (en otra terminal) para habilitar name server
+[2025-12-07 21:17:12] [SUCCESS] 🟢 Server1 listo y esperando conexiones en 192.168.100.109:5001
+[2025-12-07 21:17:12] [INFO] 📌 Presiona Ctrl+C para detener el servidor
+[2025-12-07 21:17:14] [ERROR]   ❌ Server2 no disponible: cannot connect to ('192.168.137.10', 5002): timed out
+[2025-12-07 21:17:17] [ERROR]   ❌ Server3 no disponible: cannot connect to ('192.168.137.141', 5003): timed out
+[2025-12-07 21:17:17] [ERROR] ⚠️ No hay servidores disponibles
+[2025-12-07 21:17:17] [SUCCESS] ✅ Middleware iniciado exitosamente
+[2025-12-07 21:17:20] [INFO] Middleware detenido
+[2025-12-07 21:17:21] [INFO] 🚀 Iniciando Middleware Bancario SIMPLIFICADO...
+[2025-12-07 21:17:21] [INFO] 🔍 Verificando conectividad de servidores...
+[2025-12-07 21:17:22] [SUCCESS]   ✅ Server1 disponible
+[2025-12-07 21:17:25] [ERROR]   ❌ Server2 no disponible: cannot connect to ('192.168.137.10', 5002): timed out
+[2025-12-07 21:17:28] [ERROR]   ❌ Server3 no disponible: cannot connect to ('192.168.137.141', 5003): timed out
+[2025-12-07 21:17:28] [SUCCESS] 🎯 Servidor primario: Server1
+[2025-12-07 21:17:28] [SUCCESS] ✅ Middleware iniciado exitosamente
+[2025-12-07 21:17:33] [INFO] 🌐 Conectando middleware...
+[2025-12-07 21:17:33] [INFO] 🚀 Iniciando Middleware Bancario SIMPLIFICADO...
+[2025-12-07 21:17:33] [INFO] 🔍 Verificando conectividad de servidores...
+[2025-12-07 21:17:33] [SUCCESS]   ✅ Server1 disponible
+[2025-12-07 21:17:36] [ERROR]   ❌ Server2 no disponible: cannot connect to ('192.168.137.10', 5002): timed out
+[2025-12-07 21:17:39] [ERROR]   ❌ Server3 no disponible: cannot connect to ('192.168.137.141', 5003): timed out
+[2025-12-07 21:17:39] [SUCCESS] 🎯 Servidor primario: Server1
+[2025-12-07 21:17:39] [SUCCESS] ✅ Middleware iniciado exitosamente
+[2025-12-07 21:17:39] [SUCCESS] ✅ Middleware conectado
+[2025-12-07 21:19:07] [INFO] Middleware detenido
+[2025-12-07 21:19:29] [INFO] 🚀 Preparando servidor Server1...
+[2025-12-07 21:19:29] [INFO] 🚀 Iniciando Server1 en 192.168.100.109:5001
+[2025-12-07 21:19:29] [SUCCESS] ✅ Server1 conectado a MongoDB - Base de datos: bank1
+[2025-12-07 21:19:29] [SUCCESS] ✅ Índices creados en Server1
+[2025-12-07 21:19:29] [INFO] Server1: Backup automático programado para las 02:00 AM
+[2025-12-07 21:19:29] [SUCCESS] ✅ Server1 iniciado exitosamente en 192.168.100.109:5001
+[2025-12-07 21:19:29] [SUCCESS] ✅ Server1 registrado con URI: PYRO:bankserver_server1@192.168.100.109:5001
+[2025-12-07 21:19:29] [INFO] 📌 ID del objeto: bankserver_server1
+[2025-12-07 21:19:32] [INFO] 🚀 Iniciando Middleware Bancario SIMPLIFICADO...
+[2025-12-07 21:19:32] [INFO] 🔍 Verificando conectividad de servidores...
+[2025-12-07 21:19:35] [ERROR]   ❌ Server1 no disponible: receiving: timeout
+[2025-12-07 21:19:38] [ERROR]   ❌ Server2 no disponible: cannot connect to ('192.168.137.10', 5002): timed out
+[2025-12-07 21:19:40] [WARNING] ⚠️ Name server no disponible: Failed to locate the nameserver
+[2025-12-07 21:19:40] [INFO] 💡 Ejecuta: pyro5-ns (en otra terminal) para habilitar name server
+[2025-12-07 21:19:40] [SUCCESS] 🟢 Server1 listo y esperando conexiones en 192.168.100.109:5001
+[2025-12-07 21:19:40] [INFO] 📌 Presiona Ctrl+C para detener el servidor
+[2025-12-07 21:19:41] [ERROR]   ❌ Server3 no disponible: cannot connect to ('192.168.137.141', 5003): timed out
+[2025-12-07 21:19:41] [ERROR] ⚠️ No hay servidores disponibles
+[2025-12-07 21:19:41] [SUCCESS] ✅ Middleware iniciado exitosamente
+[2025-12-07 21:19:42] [INFO] Middleware detenido
+[2025-12-07 21:19:44] [INFO] 🚀 Iniciando Middleware Bancario SIMPLIFICADO...
+[2025-12-07 21:19:44] [INFO] 🔍 Verificando conectividad de servidores...
+[2025-12-07 21:19:44] [SUCCESS]   ✅ Server1 disponible
+[2025-12-07 21:19:47] [ERROR]   ❌ Server2 no disponible: cannot connect to ('192.168.137.10', 5002): timed out
+[2025-12-07 21:19:50] [ERROR]   ❌ Server3 no disponible: cannot connect to ('192.168.137.141', 5003): timed out
+[2025-12-07 21:19:50] [SUCCESS] 🎯 Servidor primario: Server1
+[2025-12-07 21:19:50] [SUCCESS] ✅ Middleware iniciado exitosamente
+[2025-12-07 21:19:52] [INFO] 🌐 Conectando middleware...
+[2025-12-07 21:19:52] [INFO] 🚀 Iniciando Middleware Bancario SIMPLIFICADO...
+[2025-12-07 21:19:52] [INFO] 🔍 Verificando conectividad de servidores...
+[2025-12-07 21:19:52] [SUCCESS]   ✅ Server1 disponible
+[2025-12-07 21:19:55] [ERROR]   ❌ Server2 no disponible: cannot connect to ('192.168.137.10', 5002): timed out
+[2025-12-07 21:19:58] [ERROR]   ❌ Server3 no disponible: cannot connect to ('192.168.137.141', 5003): timed out
+[2025-12-07 21:19:58] [SUCCESS] 🎯 Servidor primario: Server1
+[2025-12-07 21:19:58] [SUCCESS] ✅ Middleware iniciado exitosamente
+[2025-12-07 21:19:58] [SUCCESS] ✅ Middleware conectado
+[2025-12-07 21:20:58] [INFO] ℹ️ Server1: Información obtenida para cuenta DEMO001
+[2025-12-07 21:20:59] [INFO] 💰 Server1: Saldo obtenido para DEMO001: $15000.00
+[2025-12-07 21:21:09] [INFO] ℹ️ Server1: Información obtenida para cuenta DEMO002
+[2025-12-07 21:21:11] [INFO] 💰 Server1: Saldo obtenido para DEMO002: $7100.00
+[2025-12-07 21:21:22] [INFO] 💰 Server1: Iniciando depósito de $100.00 a cuenta DEMO001
+[2025-12-07 21:21:22] [SUCCESS] ✅ Server1: Depósito completado: $100.00 a cuenta DEMO001
+[2025-12-07 21:21:22] [INFO]    📊 Saldo anterior: $15,000.00 → Nuevo saldo: $15,100.00
+[2025-12-07 21:21:22] [INFO] 📄 Server1: Transacción registrada: DEPOSIT de $100.00 en DEMO001
+[2025-12-07 21:21:25] [WARNING] ⚠️ No se pudo conectar a Server2: cannot connect to ('192.168.137.10', 5002): timed out
+[2025-12-07 21:21:28] [WARNING] ⚠️ No se pudo conectar a Server3: cannot connect to ('192.168.137.141', 5003): timed out
+[2025-12-07 21:21:28] [INFO] 🔄 Server1: Replicando cuenta DEMO001 ($15100.00, v20) a 0 peers...
+[2025-12-07 21:21:28] [INFO] 📊 Server1: Replicación completada - Éxitos: 0, Fallos: 0
+[2025-12-07 21:21:39] [INFO] 🚀 Preparando servidor Server2...
+[2025-12-07 21:21:39] [INFO] 🚀 Iniciando Server2 en 192.168.137.10:5002
+[2025-12-07 21:21:39] [SUCCESS] ✅ Server2 conectado a MongoDB - Base de datos: bank2
+[2025-12-07 21:21:39] [SUCCESS] ✅ Índices creados en Server2
+[2025-12-07 21:21:39] [INFO] Server2: Backup automático programado para las 02:00 AM
+[2025-12-07 21:21:39] [SUCCESS] ✅ Server2 iniciado exitosamente en 192.168.137.10:5002
+[2025-12-07 21:21:39] [ERROR] ❌ Error iniciando servidor Server2: [WinError 10049] La dirección solicitada no es válida en este contexto

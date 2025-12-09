@@ -1,0 +1,184 @@
+[2025-12-08 08:31:30] [INFO] 🔑 Intentando login para cuenta: DEMO003
+[2025-12-08 08:31:30] [INFO] 🔑 Login: web → DEMO003
+[2025-12-08 08:31:30] [WARNING] ❌ Login fallido para cuenta: DEMO003 - No hay servidores
+[2025-12-08 08:31:30] [INFO] 🔑 Intentando login para cuenta: DEMO001
+[2025-12-08 08:31:30] [INFO] 🔑 Login: web → DEMO001
+[2025-12-08 08:31:30] [WARNING] ❌ Login fallido para cuenta: DEMO001 - No hay servidores
+[2025-12-08 08:32:45] [INFO] 🔑 Intentando login para cuenta: DEMO003
+[2025-12-08 08:32:45] [INFO] 🔑 Login: web → DEMO003
+[2025-12-08 08:32:45] [INFO] 🔐 Validando contraseña para DEMO003...
+[2025-12-08 08:32:45] [SUCCESS] ✅ Login exitoso: DEMO003
+[2025-12-08 08:32:45] [SUCCESS] ✅ Login exitoso para cuenta: DEMO003
+[2025-12-08 08:32:47] [INFO] 🔑 Intentando login para cuenta: DEMO001
+[2025-12-08 08:32:47] [INFO] 🔑 Login: web → DEMO001
+[2025-12-08 08:32:47] [INFO] 🔐 Validando contraseña para DEMO001...
+[2025-12-08 08:32:47] [SUCCESS] ✅ Login exitoso: DEMO001
+[2025-12-08 08:32:47] [SUCCESS] ✅ Login exitoso para cuenta: DEMO001
+[2025-12-08 08:33:05] [INFO] 💰 Depósito: $10000000000.0 a DEMO001
+[2025-12-08 08:33:06] [SUCCESS] ✅ Depósito exitoso: $10000000000.0 a DEMO001
+[2025-12-08 08:33:06] [INFO] 🔄 Replicado a 0 servidores
+[2025-12-08 08:33:18] [INFO] 💰 Depósito: $3000.0 a DEMO003
+[2025-12-08 08:33:19] [SUCCESS] ✅ Depósito exitoso: $3000.0 a DEMO003
+[2025-12-08 08:33:19] [INFO] 🔄 Replicado a 0 servidores
+[2025-12-08 08:33:30] [INFO] 🔄 Transferencia: $5000000.0 de DEMO001 a DEMO003
+[2025-12-08 08:33:30] [SUCCESS] ✅ Transferencia exitosa!
+[2025-12-08 08:33:30] [INFO]    De DEMO001: $9995015100.0
+[2025-12-08 08:33:30] [INFO]    Para DEMO003: $5005000.0
+[2025-12-08 08:33:30] [INFO] 🔄 Replicado a 0 servidores
+[2025-12-08 08:33:30] [INFO] 🔄 Replicado a 0 servidores
+[2025-12-08 08:33:35] [INFO] 🔄 Transferencia: $2345.0 de DEMO003 a DEMO001
+[2025-12-08 08:33:35] [SUCCESS] ✅ Transferencia exitosa!
+[2025-12-08 08:33:35] [INFO]    De DEMO003: $5002655.0
+[2025-12-08 08:33:35] [INFO]    Para DEMO001: $9995017445.0
+[2025-12-08 08:33:35] [INFO] 🔄 Replicado a 0 servidores
+[2025-12-08 08:33:35] [INFO] 🔄 Replicado a 0 servidores
+[2025-12-08 08:33:57] [INFO] 💸 Retiro: $100.0 de DEMO003
+[2025-12-08 08:33:57] [SUCCESS] ✅ Retiro exitoso: $100.0 de DEMO003
+[2025-12-08 08:33:57] [INFO] 🔄 Replicado a 0 servidores
+[2025-12-08 08:33:58] [INFO] 💸 Retiro: $100.0 de DEMO003
+[2025-12-08 08:33:59] [SUCCESS] ✅ Retiro exitoso: $100.0 de DEMO003
+[2025-12-08 08:33:59] [INFO] 🔄 Replicado a 0 servidores
+[2025-12-08 08:34:04] [INFO] 💸 Retiro: $1000000.0 de DEMO001
+[2025-12-08 08:34:04] [SUCCESS] ✅ Retiro exitoso: $1000000.0 de DEMO001
+[2025-12-08 08:34:04] [INFO] 🔄 Replicado a 0 servidores
+[2025-12-08 08:34:04] [INFO] 💸 Retiro: $1000000.0 de DEMO001
+[2025-12-08 08:34:04] [SUCCESS] ✅ Retiro exitoso: $1000000.0 de DEMO001
+[2025-12-08 08:34:04] [INFO] 🔄 Replicado a 0 servidores
+[2025-12-08 08:34:06] [INFO] 💸 Retiro: $50000.0 de DEMO003
+[2025-12-08 08:34:06] [SUCCESS] ✅ Retiro exitoso: $50000.0 de DEMO003
+[2025-12-08 08:34:06] [INFO] 🔄 Replicado a 0 servidores
+[2025-12-08 08:34:40] [INFO] 💸 Retiro: $800000000.0 de DEMO001
+[2025-12-08 08:34:41] [SUCCESS] ✅ Retiro exitoso: $800000000.0 de DEMO001
+[2025-12-08 08:34:41] [INFO] 🔄 Replicado a 0 servidores
+[2025-12-08 08:34:52] [INFO] 💸 Retiro: $45000.0 de DEMO003
+[2025-12-08 08:34:52] [SUCCESS] ✅ Retiro exitoso: $45000.0 de DEMO003
+[2025-12-08 08:34:52] [INFO] 🔄 Replicado a 0 servidores
+[2025-12-08 08:35:03] [INFO] 💸 Retiro: $1515151.0 de DEMO003
+[2025-12-08 08:35:04] [SUCCESS] ✅ Retiro exitoso: $1515151.0 de DEMO003
+[2025-12-08 08:35:04] [INFO] 🔄 Replicado a 0 servidores
+[2025-12-08 08:35:04] [INFO] 💸 Retiro: $8998983981.0 de DEMO001
+[2025-12-08 08:35:04] [SUCCESS] ✅ Retiro exitoso: $8998983981.0 de DEMO001
+[2025-12-08 08:35:04] [INFO] 🔄 Replicado a 0 servidores
+[2025-12-08 08:35:26] [INFO] 🔄 Transferencia: $194033464.0 de DEMO001 a DEMO003
+[2025-12-08 08:35:26] [SUCCESS] ✅ Transferencia exitosa!
+[2025-12-08 08:35:26] [INFO]    De DEMO001: $0.0
+[2025-12-08 08:35:26] [INFO]    Para DEMO003: $197425768.0
+[2025-12-08 08:35:26] [INFO] 🔄 Replicado a 0 servidores
+[2025-12-08 08:35:26] [INFO] 🔄 Replicado a 0 servidores
+[2025-12-08 08:35:36] [INFO] 💰 Depósito: $1.0 a DEMO001
+[2025-12-08 08:35:36] [SUCCESS] ✅ Depósito exitoso: $1.0 a DEMO001
+[2025-12-08 08:35:36] [INFO] 🔄 Replicado a 0 servidores
+[2025-12-08 08:35:38] [INFO] 🔑 Intentando login para cuenta: DEMO002
+[2025-12-08 08:35:38] [INFO] 🔑 Login: web → DEMO002
+[2025-12-08 08:35:38] [INFO] 🔐 Validando contraseña para DEMO002...
+[2025-12-08 08:35:38] [SUCCESS] ✅ Login exitoso: DEMO002
+[2025-12-08 08:35:38] [SUCCESS] ✅ Login exitoso para cuenta: DEMO002
+[2025-12-08 08:35:45] [INFO] 💰 Depósito: $80000.0 a DEMO003
+[2025-12-08 08:35:45] [SUCCESS] ✅ Depósito exitoso: $80000.0 a DEMO003
+[2025-12-08 08:35:45] [INFO] 🔄 Replicado a 0 servidores
+[2025-12-08 08:36:14] [INFO] 🔄 Transferencia: $45.0 de DEMO003 a DEMO001
+[2025-12-08 08:36:14] [SUCCESS] ✅ Transferencia exitosa!
+[2025-12-08 08:36:14] [INFO]    De DEMO003: $197505723.0
+[2025-12-08 08:36:14] [INFO]    Para DEMO001: $46.0
+[2025-12-08 08:36:14] [INFO] 🔄 Replicado a 0 servidores
+[2025-12-08 08:36:14] [INFO] 🔄 Replicado a 0 servidores
+[2025-12-08 08:36:25] [INFO] 🔄 Transferencia: $350.0 de DEMO003 a DEMO001
+[2025-12-08 08:36:25] [SUCCESS] ✅ Transferencia exitosa!
+[2025-12-08 08:36:25] [INFO]    De DEMO003: $197505373.0
+[2025-12-08 08:36:25] [INFO]    Para DEMO001: $396.0
+[2025-12-08 08:36:26] [INFO] 🔄 Replicado a 0 servidores
+[2025-12-08 08:36:26] [INFO] 🔄 Replicado a 0 servidores
+[2025-12-08 09:23:17] [INFO] 🔑 Intentando login para cuenta: DEMO001
+[2025-12-08 09:23:17] [INFO] 🔑 Login: web → DEMO001
+[2025-12-08 09:23:17] [INFO] 🔐 Validando contraseña para DEMO001...
+[2025-12-08 09:23:17] [SUCCESS] ✅ Login exitoso: DEMO001
+[2025-12-08 09:23:17] [SUCCESS] ✅ Login exitoso para cuenta: DEMO001
+[2025-12-08 09:23:25] [INFO] 🔑 Intentando login para cuenta: DEMO001
+[2025-12-08 09:23:25] [INFO] 🔑 Login: web → DEMO001
+[2025-12-08 09:23:25] [WARNING] ❌ Login fallido para cuenta: DEMO001 - Cuenta en uso por web
+[2025-12-08 09:23:25] [INFO] 🔑 Intentando login para cuenta: DEMO003
+[2025-12-08 09:23:25] [INFO] 🔑 Login: web → DEMO003
+[2025-12-08 09:23:25] [INFO] 🔐 Validando contraseña para DEMO003...
+[2025-12-08 09:23:25] [SUCCESS] ✅ Login exitoso: DEMO003
+[2025-12-08 09:23:25] [SUCCESS] ✅ Login exitoso para cuenta: DEMO003
+[2025-12-08 09:23:52] [INFO] 🔑 Intentando login para cuenta: DEMO001
+[2025-12-08 09:23:52] [INFO] 🔑 Login: web → DEMO001
+[2025-12-08 09:23:52] [WARNING] ❌ Login fallido para cuenta: DEMO001 - Cuenta en uso por web
+[2025-12-08 09:24:33] [INFO] 🔑 Intentando login para cuenta: DEM002
+[2025-12-08 09:24:33] [INFO] 🔑 Login: web → DEM002
+[2025-12-08 09:24:33] [INFO] 🔐 Validando contraseña para DEM002...
+[2025-12-08 09:24:33] [WARNING] ⚠️ Método get_account_info no disponible, usando método alternativo
+[2025-12-08 09:24:33] [WARNING] ❌ Login fallido para cuenta: DEM002 - Cuenta no encontrada
+[2025-12-08 09:24:46] [INFO] 🔑 Intentando login para cuenta: DEMO002
+[2025-12-08 09:24:46] [INFO] 🔑 Login: web → DEMO002
+[2025-12-08 09:24:46] [INFO] 🔐 Validando contraseña para DEMO002...
+[2025-12-08 09:24:46] [SUCCESS] ✅ Login exitoso: DEMO002
+[2025-12-08 09:24:46] [SUCCESS] ✅ Login exitoso para cuenta: DEMO002
+[2025-12-08 09:25:52] [INFO] 🔑 Intentando login para cuenta: DEMO001
+[2025-12-08 09:25:52] [INFO] 🔑 Login: web → DEMO001
+[2025-12-08 09:25:52] [WARNING] ❌ Login fallido para cuenta: DEMO001 - Cuenta en uso por web
+[2025-12-08 09:25:52] [ERROR] ❌ Error en login: [WinError 10053] Se ha anulado una conexión establecida por el software en su equipo host
+[2025-12-08 09:33:13] [INFO] 🔄 Transferencia: $5000.0 de DEMO003 a DEMO002
+[2025-12-08 09:33:15] [SUCCESS] ✅ Transferencia exitosa!
+[2025-12-08 09:33:15] [INFO]    De DEMO003: $197500373.0
+[2025-12-08 09:33:15] [INFO]    Para DEMO002: $12100.0
+[2025-12-08 09:33:15] [INFO] 🔄 Replicado a 2 servidores
+[2025-12-08 09:33:15] [INFO] 🔄 Replicado a 2 servidores
+[2025-12-08 09:33:15] [INFO] 🔄 Transferencia: $5000.0 de DEMO003 a DEMO002
+[2025-12-08 09:33:17] [SUCCESS] ✅ Transferencia exitosa!
+[2025-12-08 09:33:17] [INFO]    De DEMO003: $197495373.0
+[2025-12-08 09:33:17] [INFO]    Para DEMO002: $17100.0
+[2025-12-08 09:33:18] [INFO] 🔄 Replicado a 2 servidores
+[2025-12-08 09:33:18] [INFO] 🔄 Replicado a 2 servidores
+[2025-12-08 09:33:52] [INFO] 🔑 Intentando login para cuenta: ADMIN
+[2025-12-08 09:33:52] [INFO] 🔑 Login: web → ADMIN
+[2025-12-08 09:33:52] [INFO] 🔐 Validando contraseña para ADMIN...
+[2025-12-08 09:33:52] [SUCCESS] ✅ Login exitoso: ADMIN
+[2025-12-08 09:33:52] [SUCCESS] ✅ Login exitoso para cuenta: ADMIN
+[2025-12-08 09:34:11] [INFO] 🔄 Transferencia: $50000.0 de DEMO003 a DEMO002
+[2025-12-08 09:34:12] [SUCCESS] ✅ Transferencia exitosa!
+[2025-12-08 09:34:12] [INFO]    De DEMO003: $197445373.0
+[2025-12-08 09:34:12] [INFO]    Para DEMO002: $67100.0
+[2025-12-08 09:34:12] [INFO] 🔄 Replicado a 2 servidores
+[2025-12-08 09:34:12] [INFO] 🔄 Replicado a 2 servidores
+[2025-12-08 09:34:21] [INFO] 💰 Depósito: $10000000.0 a ADMIN
+[2025-12-08 09:34:22] [SUCCESS] ✅ Depósito exitoso: $10000000.0 a ADMIN
+[2025-12-08 09:34:22] [INFO] 🔄 Replicado a 2 servidores
+[2025-12-08 09:34:30] [INFO] 🔄 Transferencia: $10000000.0 de ADMIN a DEMO002
+[2025-12-08 09:34:33] [SUCCESS] ✅ Transferencia exitosa!
+[2025-12-08 09:34:33] [INFO]    De ADMIN: $10000.0
+[2025-12-08 09:34:33] [INFO]    Para DEMO002: $10067100.0
+[2025-12-08 09:34:33] [INFO] 🔄 Replicado a 2 servidores
+[2025-12-08 09:34:33] [INFO] 🔄 Replicado a 2 servidores
+[2025-12-08 09:35:10] [INFO] 💰 Depósito: $1000000.0 a ADMIN
+[2025-12-08 09:35:12] [SUCCESS] ✅ Depósito exitoso: $1000000.0 a ADMIN
+[2025-12-08 09:35:13] [INFO] 🔄 Replicado a 2 servidores
+[2025-12-08 09:35:57] [INFO] 🔄 Transferencia: $1000000.0 de ADMIN a DEMO003
+[2025-12-08 09:35:58] [SUCCESS] ✅ Transferencia exitosa!
+[2025-12-08 09:35:58] [INFO]    De ADMIN: $10000.0
+[2025-12-08 09:35:58] [INFO]    Para DEMO003: $198445373.0
+[2025-12-08 09:35:58] [INFO] 🔄 Replicado a 2 servidores
+[2025-12-08 09:35:59] [INFO] 🔄 Replicado a 2 servidores
+[2025-12-08 09:35:59] [INFO] 🔄 Transferencia: $1000000.0 de ADMIN a DEMO003
+[2025-12-08 09:36:53] [INFO] 💸 Retiro: $100000.0 de DEMO003
+[2025-12-08 09:36:54] [SUCCESS] ✅ Retiro exitoso: $100000.0 de DEMO003
+[2025-12-08 09:36:54] [INFO] 🔄 Replicado a 2 servidores
+[2025-12-08 09:36:55] [SUCCESS] ✅ Logout: DEMO002
+[2025-12-08 16:16:43] [INFO] 🔑 Intentando login para cuenta: DEMO001
+[2025-12-08 16:16:43] [INFO] 🔑 Login: web → DEMO001
+[2025-12-08 16:16:43] [INFO] 🔐 Validando contraseña para DEMO001...
+[2025-12-08 16:16:43] [WARNING] ❌ Contraseña incorrecta para DEMO001
+[2025-12-08 16:16:43] [WARNING] ❌ Login fallido para cuenta: DEMO001 - Contraseña incorrecta
+[2025-12-08 16:17:03] [INFO] 🔑 Intentando login para cuenta: DEM001
+[2025-12-08 16:17:03] [INFO] 🔑 Login: web → DEM001
+[2025-12-08 16:17:03] [INFO] 🔐 Validando contraseña para DEM001...
+[2025-12-08 16:17:03] [WARNING] ⚠️ Método get_account_info no disponible, usando método alternativo
+[2025-12-08 16:17:03] [WARNING] ❌ Login fallido para cuenta: DEM001 - Cuenta no encontrada
+[2025-12-08 16:17:13] [INFO] 🔑 Intentando login para cuenta: DEMO001
+[2025-12-08 16:17:13] [INFO] 🔑 Login: web → DEMO001
+[2025-12-08 16:17:13] [INFO] 🔐 Validando contraseña para DEMO001...
+[2025-12-08 16:17:13] [SUCCESS] ✅ Login exitoso: DEMO001
+[2025-12-08 16:17:13] [SUCCESS] ✅ Login exitoso para cuenta: DEMO001
+[2025-12-08 16:17:45] [INFO] 🔑 Intentando login para cuenta: DEMO001
+[2025-12-08 16:17:45] [INFO] 🔑 Login: web → DEMO001
+[2025-12-08 16:17:45] [WARNING] ❌ Login fallido para cuenta: DEMO001 - Cuenta en uso por web

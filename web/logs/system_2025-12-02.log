@@ -1,0 +1,1032 @@
+[2025-12-02 09:51:21] [SUCCESS] Servidor web iniciado en puerto 8000
+[2025-12-02 09:56:12] [INFO] Servidor web detenido por el usuario
+[2025-12-02 11:10:28] [SUCCESS] Servidor web iniciado en puerto 8000
+[2025-12-02 11:11:35] [INFO] 🌐 "GET /api/ HTTP/1.1" 404 -
+[2025-12-02 11:12:08] [ERROR] ❌ Server1 no responde - sending: connection lost: [WinError 10054] Se ha forzado la interrupción de una conexión existente por el host remoto
+[2025-12-02 11:12:08] [WARNING] ⚠️ Servidor primario Server1 caído, buscando alternativo...
+[2025-12-02 11:12:08] [INFO] 🎯 Seleccionando servidor primario...
+[2025-12-02 11:12:08] [SUCCESS]   ✅ Servidor primario seleccionado: Server2
+[2025-12-02 11:12:15] [ERROR] ❌ Server2 no responde - sending: connection lost: [WinError 10054] Se ha forzado la interrupción de una conexión existente por el host remoto
+[2025-12-02 11:12:15] [WARNING] ⚠️ Servidor primario Server2 caído, buscando alternativo...
+[2025-12-02 11:12:15] [INFO] 🎯 Seleccionando servidor primario...
+[2025-12-02 11:12:15] [SUCCESS]   ✅ Servidor primario seleccionado: Server3
+[2025-12-02 11:12:15] [ERROR] ❌ Server3 no responde - sending: connection lost: [WinError 10054] Se ha forzado la interrupción de una conexión existente por el host remoto
+[2025-12-02 11:12:15] [WARNING] ⚠️ Servidor primario Server3 caído, buscando alternativo...
+[2025-12-02 11:12:15] [INFO] 🎯 Seleccionando servidor primario...
+[2025-12-02 11:12:15] [ERROR] ⚠️ ¡CRÍTICO! No hay servidores disponibles
+[2025-12-02 11:13:59] [SUCCESS] Servidor web iniciado en puerto 8000
+[2025-12-02 11:14:09] [INFO] 🌐 "GET /api/ HTTP/1.1" 404 -
+[2025-12-02 11:44:30] [INFO] 📊 Estado del sistema: 3/3 servidores, 0 sesiones
+[2025-12-02 11:45:00] [INFO] 📊 Estado del sistema: 3/3 servidores, 0 sesiones
+[2025-12-02 11:45:19] [INFO] 🧹 Proxy removido para servidor 0
+[2025-12-02 11:45:19] [INFO] 🧹 Proxy removido para servidor 1
+[2025-12-02 11:45:19] [INFO] 🧹 Proxy removido para servidor 2
+[2025-12-02 11:45:19] [INFO] 📊 Estado del sistema: 3/3 servidores, 0 sesiones
+[2025-12-02 11:45:30] [INFO] 📊 Estado del sistema: 3/3 servidores, 0 sesiones
+[2025-12-02 11:46:00] [INFO] 📊 Estado del sistema: 3/3 servidores, 0 sesiones
+[2025-12-02 11:46:30] [INFO] 📊 Estado del sistema: 3/3 servidores, 0 sesiones
+[2025-12-02 11:47:00] [INFO] 📊 Estado del sistema: 3/3 servidores, 0 sesiones
+[2025-12-02 11:47:10] [ERROR] ❌ Server1 no responde - sending: connection lost: [WinError 10054] Se ha forzado la interrupción de una conexión existente por el host remoto
+[2025-12-02 11:47:10] [WARNING] ⚠️ Servidor primario Server1 caído, buscando alternativo...
+[2025-12-02 11:47:10] [INFO] 🎯 Seleccionando servidor primario...
+[2025-12-02 11:47:10] [SUCCESS]   ✅ Servidor primario seleccionado: Server2
+[2025-12-02 11:47:17] [ERROR] ❌ Server2 no responde - sending: connection lost: [WinError 10054] Se ha forzado la interrupción de una conexión existente por el host remoto
+[2025-12-02 11:47:17] [WARNING] ⚠️ Servidor primario Server2 caído, buscando alternativo...
+[2025-12-02 11:47:17] [INFO] 🎯 Seleccionando servidor primario...
+[2025-12-02 11:47:17] [SUCCESS]   ✅ Servidor primario seleccionado: Server3
+[2025-12-02 11:47:17] [ERROR] ❌ Server3 no responde - sending: connection lost: [WinError 10054] Se ha forzado la interrupción de una conexión existente por el host remoto
+[2025-12-02 11:47:17] [WARNING] ⚠️ Servidor primario Server3 caído, buscando alternativo...
+[2025-12-02 11:47:17] [INFO] 🎯 Seleccionando servidor primario...
+[2025-12-02 11:47:17] [ERROR] ⚠️ ¡CRÍTICO! No hay servidores disponibles
+[2025-12-02 11:47:23] [INFO] Servidor web detenido por el usuario
+[2025-12-02 11:48:06] [SUCCESS] Servidor web iniciado en puerto 8000
+[2025-12-02 11:53:06] [INFO] 🧹 Proxy removido para servidor 0
+[2025-12-02 11:53:06] [INFO] 🧹 Proxy removido para servidor 1
+[2025-12-02 11:53:06] [INFO] 🧹 Proxy removido para servidor 2
+[2025-12-02 11:53:06] [INFO] 📊 Estado del sistema: 3/3 servidores, 0 sesiones
+[2025-12-02 12:20:30] [INFO] 📊 Estado del sistema: 3/3 servidores, 0 sesiones
+[2025-12-02 12:21:00] [INFO] 📊 Estado del sistema: 3/3 servidores, 0 sesiones
+[2025-12-02 12:21:05] [ERROR] ❌ Server1 no responde - sending: connection lost: [WinError 10054] Se ha forzado la interrupción de una conexión existente por el host remoto
+[2025-12-02 12:21:05] [WARNING] ⚠️ Servidor primario Server1 caído, buscando alternativo...
+[2025-12-02 12:21:05] [INFO] 🎯 Seleccionando servidor primario...
+[2025-12-02 12:21:05] [SUCCESS]   ✅ Servidor primario seleccionado: Server2
+[2025-12-02 12:21:05] [ERROR] ❌ Server2 no responde - sending: connection lost: [WinError 10054] Se ha forzado la interrupción de una conexión existente por el host remoto
+[2025-12-02 12:21:05] [WARNING] ⚠️ Servidor primario Server2 caído, buscando alternativo...
+[2025-12-02 12:21:05] [INFO] 🎯 Seleccionando servidor primario...
+[2025-12-02 12:21:05] [SUCCESS]   ✅ Servidor primario seleccionado: Server3
+[2025-12-02 12:21:05] [ERROR] ❌ Server3 no responde - sending: connection lost: [WinError 10054] Se ha forzado la interrupción de una conexión existente por el host remoto
+[2025-12-02 12:21:05] [WARNING] ⚠️ Servidor primario Server3 caído, buscando alternativo...
+[2025-12-02 12:21:05] [INFO] 🎯 Seleccionando servidor primario...
+[2025-12-02 12:21:05] [ERROR] ⚠️ ¡CRÍTICO! No hay servidores disponibles
+[2025-12-02 12:23:02] [INFO] 📊 Estado del sistema: 0/3 servidores, 0 sesiones
+[2025-12-02 12:25:47] [SUCCESS] Servidor web iniciado en puerto 8000
+[2025-12-02 12:27:00] [INFO] 📊 Estado del sistema: 0/3 servidores, 0 sesiones
+[2025-12-02 12:28:51] [INFO] Servidor web detenido por el usuario
+[2025-12-02 13:03:02] [SUCCESS] Servidor web iniciado en puerto 8000
+[2025-12-02 13:35:19] [INFO] 🧹 Proxy removido para servidor 0
+[2025-12-02 13:35:19] [INFO] 🧹 Proxy removido para servidor 1
+[2025-12-02 13:35:19] [INFO] 🧹 Proxy removido para servidor 2
+[2025-12-02 13:35:20] [INFO] 📊 Estado del sistema: 3/3 servidores, 0 sesiones
+[2025-12-02 14:09:37] [ERROR] ❌ Server1 no responde - sending: connection lost: [WinError 10054] Se ha forzado la interrupción de una conexión existente por el host remoto
+[2025-12-02 14:09:38] [WARNING] ⚠️ Servidor primario Server1 caído, buscando alternativo...
+[2025-12-02 14:09:38] [INFO] 🎯 Seleccionando servidor primario...
+[2025-12-02 14:09:38] [SUCCESS]   ✅ Servidor primario seleccionado: Server2
+[2025-12-02 14:09:38] [ERROR] ❌ Server2 no responde - sending: connection lost: [WinError 10054] Se ha forzado la interrupción de una conexión existente por el host remoto
+[2025-12-02 14:09:38] [WARNING] ⚠️ Servidor primario Server2 caído, buscando alternativo...
+[2025-12-02 14:09:38] [INFO] 🎯 Seleccionando servidor primario...
+[2025-12-02 14:09:38] [SUCCESS]   ✅ Servidor primario seleccionado: Server3
+[2025-12-02 14:09:38] [ERROR] ❌ Server3 no responde - sending: connection lost: [WinError 10054] Se ha forzado la interrupción de una conexión existente por el host remoto
+[2025-12-02 14:09:38] [WARNING] ⚠️ Servidor primario Server3 caído, buscando alternativo...
+[2025-12-02 14:09:39] [INFO] 🎯 Seleccionando servidor primario...
+[2025-12-02 14:09:39] [ERROR] ⚠️ ¡CRÍTICO! No hay servidores disponibles
+[2025-12-02 14:20:00] [INFO] 📊 Estado del sistema: 0/3 servidores, 0 sesiones
+[2025-12-02 14:21:42] [INFO] 📊 Estado del sistema: 0/3 servidores, 0 sesiones
+[2025-12-02 14:22:49] [INFO] Servidor web detenido por el usuario
+[2025-12-02 14:37:49] [SUCCESS] Servidor web iniciado en puerto 8000
+[2025-12-02 14:39:05] [INFO] 🌐 "OPTIONS /api/login HTTP/1.1" 200 -
+[2025-12-02 14:39:05] [INFO] 🌐 Login web: DEMO001 (cliente: web_user_1764707944775)
+[2025-12-02 14:39:05] [INFO] 🔑 Intento de login: Cliente web_user_1764707944775 → Cuenta DEMO001
+[2025-12-02 14:39:05] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 14:39:16] [INFO] 🌐 "OPTIONS /api/login HTTP/1.1" 200 -
+[2025-12-02 14:39:16] [INFO] 🌐 Login web: DEMO002 (cliente: web_user_1764707956004)
+[2025-12-02 14:39:16] [INFO] 🔑 Intento de login: Cliente web_user_1764707956004 → Cuenta DEMO002
+[2025-12-02 14:39:16] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 14:39:26] [INFO] 🌐 "OPTIONS /api/login HTTP/1.1" 200 -
+[2025-12-02 14:39:26] [INFO] 🌐 Login web: ADMIN (cliente: web_user_1764707966523)
+[2025-12-02 14:39:26] [INFO] 🔑 Intento de login: Cliente web_user_1764707966523 → Cuenta ADMIN
+[2025-12-02 14:39:26] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 14:41:29] [ERROR] ❌ Server1 no responde - sending: connection lost: [WinError 10054] Se ha forzado la interrupción de una conexión existente por el host remoto
+[2025-12-02 14:41:29] [WARNING] ⚠️ Servidor primario Server1 caído, buscando alternativo...
+[2025-12-02 14:41:29] [INFO] 🎯 Seleccionando servidor primario...
+[2025-12-02 14:41:29] [SUCCESS]   ✅ Servidor primario seleccionado: Server2
+[2025-12-02 14:41:36] [ERROR] ❌ Server2 no responde - sending: connection lost: [WinError 10054] Se ha forzado la interrupción de una conexión existente por el host remoto
+[2025-12-02 14:41:36] [WARNING] ⚠️ Servidor primario Server2 caído, buscando alternativo...
+[2025-12-02 14:41:36] [INFO] 🎯 Seleccionando servidor primario...
+[2025-12-02 14:41:36] [SUCCESS]   ✅ Servidor primario seleccionado: Server3
+[2025-12-02 14:41:46] [ERROR] ❌ Server3 no responde - sending: connection lost: [WinError 10054] Se ha forzado la interrupción de una conexión existente por el host remoto
+[2025-12-02 14:41:46] [WARNING] ⚠️ Servidor primario Server3 caído, buscando alternativo...
+[2025-12-02 14:41:46] [INFO] 🎯 Seleccionando servidor primario...
+[2025-12-02 14:41:46] [ERROR] ⚠️ ¡CRÍTICO! No hay servidores disponibles
+[2025-12-02 14:41:47] [INFO] Servidor web detenido por el usuario
+[2025-12-02 14:44:06] [SUCCESS] Servidor web iniciado en puerto 8000
+[2025-12-02 14:44:19] [INFO] 🌐 "OPTIONS /api/login HTTP/1.1" 200 -
+[2025-12-02 14:44:19] [INFO] 🌐 Login web: DEMO001 (cliente: web_user_1764708258971)
+[2025-12-02 14:44:19] [INFO] 🔑 Intento de login: Cliente web_user_1764708258971 → Cuenta DEMO001
+[2025-12-02 14:44:19] [SUCCESS] ✅ Cliente web_user_1764708258971 conectado a cuenta DEMO001
+[2025-12-02 14:44:19] [INFO]    💰 Saldo inicial: $5,000.00
+[2025-12-02 14:44:19] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 14:44:43] [INFO] 🌐 "OPTIONS /api/login HTTP/1.1" 200 -
+[2025-12-02 14:44:44] [INFO] 🌐 Login web: DEMO002 (cliente: web_user_1764708283990)
+[2025-12-02 14:44:44] [INFO] 🔑 Intento de login: Cliente web_user_1764708283990 → Cuenta DEMO002
+[2025-12-02 14:44:44] [SUCCESS] ✅ Cliente web_user_1764708283990 conectado a cuenta DEMO002
+[2025-12-02 14:44:44] [INFO]    💰 Saldo inicial: $3,000.00
+[2025-12-02 14:44:44] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 14:44:44] [INFO] 🌐 "OPTIONS /api/balance?account_id=DEMO001&client_id=web_user HTTP/1.1" 200 -
+[2025-12-02 14:44:44] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 14:44:44] [INFO] 🌐 "GET /api/balance?account_id=DEMO001&client_id=web_user HTTP/1.1" 200 -
+[2025-12-02 14:44:44] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 14:45:21] [INFO] 🌐 "OPTIONS /api/balance?account_id=DEMO002&client_id=web_user HTTP/1.1" 200 -
+[2025-12-02 14:45:21] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 14:45:21] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 500 -
+[2025-12-02 14:45:21] [ERROR] ❌ Error en API GET: [WinError 10053] Se ha anulado una conexión establecida por el software en su equipo host
+[2025-12-02 14:45:21] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 500 -
+[2025-12-02 14:45:21] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 14:45:21] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 14:45:23] [INFO] 🌐 "GET /api/balance?account_id=DEMO002&client_id=web_user HTTP/1.1" 200 -
+[2025-12-02 14:45:23] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 14:45:23] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 14:45:26] [INFO] 🌐 "GET /api/balance?account_id=DEMO002&client_id=web_user HTTP/1.1" 200 -
+[2025-12-02 14:45:26] [INFO] 🌐 "GET /api/balance?account_id=DEMO002&client_id=web_user HTTP/1.1" 500 -
+[2025-12-02 14:45:26] [ERROR] ❌ Error en API GET: [WinError 10053] Se ha anulado una conexión establecida por el software en su equipo host
+[2025-12-02 14:45:26] [INFO] 🌐 "GET /api/balance?account_id=DEMO002&client_id=web_user HTTP/1.1" 500 -
+[2025-12-02 14:45:26] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 14:45:26] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 500 -
+[2025-12-02 14:45:26] [ERROR] ❌ Error en API GET: [WinError 10053] Se ha anulado una conexión establecida por el software en su equipo host
+[2025-12-02 14:45:26] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 500 -
+[2025-12-02 14:45:55] [INFO] 🌐 "GET /api/balance?account_id=DEMO002&client_id=web_user HTTP/1.1" 200 -
+[2025-12-02 14:45:55] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 14:46:15] [INFO] 🌐 "OPTIONS /api/logout HTTP/1.1" 200 -
+[2025-12-02 14:46:15] [INFO] 🌐 "OPTIONS /api/logout HTTP/1.1" 200 -
+[2025-12-02 14:47:01] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 14:47:01] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 14:47:01] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 14:47:01] [INFO] 🌐 "OPTIONS /api/logout HTTP/1.1" 200 -
+[2025-12-02 14:47:01] [INFO] 🌐 "OPTIONS /api/logout HTTP/1.1" 200 -
+[2025-12-02 14:47:02] [INFO] Servidor web detenido por el usuario
+[2025-12-02 14:47:17] [SUCCESS] Servidor web iniciado en puerto 8000
+[2025-12-02 14:48:22] [INFO] 🌐 "OPTIONS /api/login HTTP/1.1" 200 -
+[2025-12-02 14:48:22] [INFO] 🌐 Login web: DEMO001 (cliente: web_user_1764708448419)
+[2025-12-02 14:48:22] [INFO] 🔑 Intento de login: Cliente web_user_1764708448419 → Cuenta DEMO001
+[2025-12-02 14:48:22] [SUCCESS] ✅ Cliente web_user_1764708448419 conectado a cuenta DEMO001
+[2025-12-02 14:48:22] [INFO]    💰 Saldo inicial: $5,000.00
+[2025-12-02 14:48:22] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 14:49:25] [INFO] 🌐 "OPTIONS /api/balance?account_id=DEMO001&client_id=web_user HTTP/1.1" 200 -
+[2025-12-02 14:49:25] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 14:49:25] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 14:49:25] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 14:49:25] [INFO] 🌐 "OPTIONS /api/login HTTP/1.1" 200 -
+[2025-12-02 14:49:26] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 14:49:26] [INFO] 🌐 "GET /api/balance?account_id=DEMO001&client_id=web_user HTTP/1.1" 200 -
+[2025-12-02 14:49:26] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 14:49:26] [INFO] 🌐 Login web: DEMO002 (cliente: web_user_1764708526473)
+[2025-12-02 14:49:26] [INFO] 🔑 Intento de login: Cliente web_user_1764708526473 → Cuenta DEMO002
+[2025-12-02 14:49:26] [SUCCESS] ✅ Cliente web_user_1764708526473 conectado a cuenta DEMO002
+[2025-12-02 14:49:26] [INFO]    💰 Saldo inicial: $3,000.00
+[2025-12-02 14:49:26] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 14:49:26] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 14:49:26] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 14:49:26] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 14:49:27] [INFO] 🌐 "OPTIONS /api/balance?account_id=DEMO002&client_id=web_user HTTP/1.1" 200 -
+[2025-12-02 14:49:52] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 14:49:52] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 500 -
+[2025-12-02 14:49:53] [ERROR] ❌ Error en API GET: [WinError 10053] Se ha anulado una conexión establecida por el software en su equipo host
+[2025-12-02 14:49:53] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 500 -
+[2025-12-02 14:49:53] [INFO] 🌐 "GET /api/balance?account_id=DEMO002&client_id=web_user HTTP/1.1" 200 -
+[2025-12-02 14:49:53] [INFO] 🌐 "GET /api/balance?account_id=DEMO002&client_id=web_user HTTP/1.1" 500 -
+[2025-12-02 14:49:53] [ERROR] ❌ Error en API GET: [WinError 10053] Se ha anulado una conexión establecida por el software en su equipo host
+[2025-12-02 14:49:53] [INFO] 🌐 "GET /api/balance?account_id=DEMO002&client_id=web_user HTTP/1.1" 500 -
+[2025-12-02 14:49:53] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 14:49:53] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 14:50:37] [INFO] 🌐 "OPTIONS /api/balance?account_id=DEMO002&client_id=web_user HTTP/1.1" 200 -
+[2025-12-02 14:50:37] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 14:50:37] [INFO] 🌐 "OPTIONS /api/balance?account_id=DEMO002&client_id=web_user HTTP/1.1" 200 -
+[2025-12-02 14:50:37] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 14:50:37] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 14:51:39] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 14:51:39] [INFO] 🌐 "GET /api/balance?account_id=DEMO002&client_id=web_user HTTP/1.1" 200 -
+[2025-12-02 14:51:39] [INFO] 🌐 "GET /api/balance?account_id=DEMO002&client_id=web_user HTTP/1.1" 500 -
+[2025-12-02 14:51:39] [ERROR] ❌ Error en API GET: [WinError 10053] Se ha anulado una conexión establecida por el software en su equipo host
+[2025-12-02 14:51:40] [INFO] 🌐 "GET /api/balance?account_id=DEMO002&client_id=web_user HTTP/1.1" 500 -
+[2025-12-02 14:51:40] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 14:51:40] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 500 -
+[2025-12-02 14:51:40] [ERROR] ❌ Error en API GET: [WinError 10053] Se ha anulado una conexión establecida por el software en su equipo host
+[2025-12-02 14:51:40] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 500 -
+[2025-12-02 14:51:40] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 14:52:09] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 14:52:09] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 14:52:09] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 14:52:09] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 14:52:09] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 14:52:10] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 14:52:10] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 14:52:10] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 14:52:10] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 14:52:10] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 14:52:11] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 14:52:14] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 14:52:17] [INFO] 🧹 Proxy removido para servidor 0
+[2025-12-02 14:52:17] [INFO] 🧹 Proxy removido para servidor 1
+[2025-12-02 14:52:17] [INFO] 🧹 Proxy removido para servidor 2
+[2025-12-02 14:52:17] [INFO] 📊 Estado del sistema: 3/3 servidores, 2 sesiones
+[2025-12-02 14:52:21] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 14:52:21] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 14:52:25] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 14:52:30] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 14:52:30] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 14:52:35] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 14:52:36] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 14:52:39] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 14:52:46] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 14:52:46] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 14:52:49] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 14:52:54] [INFO] 🌐 "OPTIONS /api/logout HTTP/1.1" 200 -
+[2025-12-02 14:52:54] [INFO] 🌐 "OPTIONS /api/logout HTTP/1.1" 200 -
+[2025-12-02 14:52:54] [INFO] 🌐 Logout web: DEMO002 (cliente: web_user)
+[2025-12-02 14:52:54] [INFO] 🚪 Intento de logout: Cliente web_user → Cuenta DEMO002
+[2025-12-02 14:52:54] [WARNING] ❌ Cliente web_user no tiene permisos para cerrar sesión de DEMO002
+[2025-12-02 14:52:54] [INFO] 🌐 "POST /api/logout HTTP/1.1" 200 -
+[2025-12-02 14:52:54] [INFO] 🌐 Logout web: DEMO002 (cliente: web_user)
+[2025-12-02 14:52:54] [INFO] 🚪 Intento de logout: Cliente web_user → Cuenta DEMO002
+[2025-12-02 14:52:54] [WARNING] ❌ Cliente web_user no tiene permisos para cerrar sesión de DEMO002
+[2025-12-02 14:52:54] [INFO] 🌐 "POST /api/logout HTTP/1.1" 200 -
+[2025-12-02 14:52:55] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 14:53:08] [ERROR] ❌ Server1 no responde - sending: connection lost: [WinError 10054] Se ha forzado la interrupción de una conexión existente por el host remoto
+[2025-12-02 14:53:08] [WARNING] ⚠️ Servidor primario Server1 caído, buscando alternativo...
+[2025-12-02 14:53:08] [INFO] 🎯 Seleccionando servidor primario...
+[2025-12-02 14:53:08] [SUCCESS]   ✅ Servidor primario seleccionado: Server2
+[2025-12-02 14:53:15] [ERROR] ❌ Server2 no responde - sending: connection lost: [WinError 10054] Se ha forzado la interrupción de una conexión existente por el host remoto
+[2025-12-02 14:53:15] [WARNING] ⚠️ Servidor primario Server2 caído, buscando alternativo...
+[2025-12-02 14:53:15] [INFO] 🎯 Seleccionando servidor primario...
+[2025-12-02 14:53:15] [SUCCESS]   ✅ Servidor primario seleccionado: Server3
+[2025-12-02 14:53:15] [ERROR] ❌ Server3 no responde - sending: connection lost: [WinError 10054] Se ha forzado la interrupción de una conexión existente por el host remoto
+[2025-12-02 14:53:15] [WARNING] ⚠️ Servidor primario Server3 caído, buscando alternativo...
+[2025-12-02 14:53:15] [INFO] 🎯 Seleccionando servidor primario...
+[2025-12-02 14:53:15] [ERROR] ⚠️ ¡CRÍTICO! No hay servidores disponibles
+[2025-12-02 14:59:51] [SUCCESS] Servidor web iniciado en puerto 8000
+[2025-12-02 15:01:36] [INFO] 🌐 "OPTIONS /api/login HTTP/1.1" 200 -
+[2025-12-02 15:01:36] [INFO] 🌐 Login web: DEMO001 (cliente: web_user_1764709203971)
+[2025-12-02 15:01:36] [INFO] 🔑 Intento de login: Cliente web_user_1764709203971 → Cuenta DEMO001
+[2025-12-02 15:01:36] [SUCCESS] ✅ Cliente web_user_1764709203971 conectado a cuenta DEMO001
+[2025-12-02 15:01:36] [INFO]    💰 Saldo inicial: $5,000.00
+[2025-12-02 15:01:36] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 15:01:38] [INFO] 🌐 "OPTIONS /api/balance?account_id=DEMO001&client_id=web_user HTTP/1.1" 200 -
+[2025-12-02 15:02:39] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:02:39] [INFO] 🌐 "GET /api/balance?account_id=DEMO001&client_id=web_user HTTP/1.1" 200 -
+[2025-12-02 15:02:39] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:02:39] [INFO] 🌐 "OPTIONS /api/login HTTP/1.1" 200 -
+[2025-12-02 15:02:40] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:02:40] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:02:40] [INFO] 🌐 Login web: DEMO002 (cliente: web_user_1764709315504)
+[2025-12-02 15:02:40] [INFO] 🔑 Intento de login: Cliente web_user_1764709315504 → Cuenta DEMO002
+[2025-12-02 15:02:40] [SUCCESS] ✅ Cliente web_user_1764709315504 conectado a cuenta DEMO002
+[2025-12-02 15:02:40] [INFO]    💰 Saldo inicial: $3,000.00
+[2025-12-02 15:02:40] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 15:02:40] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:02:40] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:02:48] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:03:48] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:03:48] [INFO] 🌐 "OPTIONS /api/balance?account_id=DEMO002&client_id=web_user HTTP/1.1" 200 -
+[2025-12-02 15:03:48] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:03:48] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:03:48] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:03:49] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:03:49] [INFO] 🌐 "GET /api/balance?account_id=DEMO002&client_id=web_user HTTP/1.1" 200 -
+[2025-12-02 15:03:49] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:03:49] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:03:49] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:03:49] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:03:50] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:03:58] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:03:59] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:03:59] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:04:09] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:04:09] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:04:09] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:04:19] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:04:19] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:04:19] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:04:30] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:04:30] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:04:30] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:04:30] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:04:39] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:04:40] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:04:40] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:04:40] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:04:49] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:04:50] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:04:50] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:04:50] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:04:51] [INFO] 🧹 Proxy removido para servidor 0
+[2025-12-02 15:04:51] [INFO] 🧹 Proxy removido para servidor 1
+[2025-12-02 15:04:51] [INFO] 🧹 Proxy removido para servidor 2
+[2025-12-02 15:04:51] [INFO] 📊 Estado del sistema: 3/3 servidores, 2 sesiones
+[2025-12-02 15:04:59] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:05:00] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:05:00] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:05:00] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:05:09] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:05:10] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:05:10] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:05:10] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:05:19] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:05:20] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:05:29] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:05:30] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:06:06] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:06:07] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:06:07] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:06:07] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:07:06] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:07:07] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:07:07] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:07:07] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:08:06] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:08:07] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:08:07] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:08:07] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:09:06] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:09:07] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:09:07] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:09:07] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:09:10] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:09:13] [INFO] 🌐 "OPTIONS /api/logout HTTP/1.1" 200 -
+[2025-12-02 15:09:13] [INFO] 🌐 "OPTIONS /api/logout HTTP/1.1" 200 -
+[2025-12-02 15:09:13] [INFO] 🌐 Logout web: DEMO002 (cliente: web_user)
+[2025-12-02 15:09:13] [INFO] 🚪 Intento de logout: Cliente web_user → Cuenta DEMO002
+[2025-12-02 15:09:13] [WARNING] ❌ Cliente web_user no tiene permisos para cerrar sesión de DEMO002
+[2025-12-02 15:09:13] [INFO] 🌐 "POST /api/logout HTTP/1.1" 200 -
+[2025-12-02 15:09:13] [INFO] 🌐 Logout web: DEMO002 (cliente: web_user)
+[2025-12-02 15:09:13] [INFO] 🚪 Intento de logout: Cliente web_user → Cuenta DEMO002
+[2025-12-02 15:09:13] [WARNING] ❌ Cliente web_user no tiene permisos para cerrar sesión de DEMO002
+[2025-12-02 15:09:13] [INFO] 🌐 "POST /api/logout HTTP/1.1" 200 -
+[2025-12-02 15:09:14] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:09:23] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:09:23] [INFO] 🌐 Logout web: DEMO001 (cliente: web_user)
+[2025-12-02 15:09:23] [INFO] 🚪 Intento de logout: Cliente web_user → Cuenta DEMO001
+[2025-12-02 15:09:23] [WARNING] ❌ Cliente web_user no tiene permisos para cerrar sesión de DEMO001
+[2025-12-02 15:09:23] [INFO] 🌐 "POST /api/logout HTTP/1.1" 200 -
+[2025-12-02 15:09:23] [INFO] 🌐 Logout web: DEMO001 (cliente: web_user)
+[2025-12-02 15:09:23] [INFO] 🚪 Intento de logout: Cliente web_user → Cuenta DEMO001
+[2025-12-02 15:09:23] [WARNING] ❌ Cliente web_user no tiene permisos para cerrar sesión de DEMO001
+[2025-12-02 15:09:23] [INFO] 🌐 "POST /api/logout HTTP/1.1" 200 -
+[2025-12-02 15:09:23] [INFO] 🌐 Logout web: DEMO001 (cliente: web_user)
+[2025-12-02 15:09:23] [INFO] 🚪 Intento de logout: Cliente web_user → Cuenta DEMO001
+[2025-12-02 15:09:23] [WARNING] ❌ Cliente web_user no tiene permisos para cerrar sesión de DEMO001
+[2025-12-02 15:09:23] [INFO] 🌐 "POST /api/logout HTTP/1.1" 200 -
+[2025-12-02 15:09:23] [INFO] 🌐 Logout web: DEMO001 (cliente: web_user)
+[2025-12-02 15:09:23] [INFO] 🚪 Intento de logout: Cliente web_user → Cuenta DEMO001
+[2025-12-02 15:09:23] [WARNING] ❌ Cliente web_user no tiene permisos para cerrar sesión de DEMO001
+[2025-12-02 15:09:23] [INFO] 🌐 "POST /api/logout HTTP/1.1" 200 -
+[2025-12-02 15:09:51] [INFO] 📊 Estado del sistema: 3/3 servidores, 2 sesiones
+[2025-12-02 15:10:36] [INFO] 🌐 "OPTIONS /api/logout HTTP/1.1" 200 -
+[2025-12-02 15:10:36] [INFO] 🌐 "OPTIONS /api/logout HTTP/1.1" 200 -
+[2025-12-02 15:10:36] [INFO] 🌐 "OPTIONS /api/logout HTTP/1.1" 200 -
+[2025-12-02 15:10:36] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:10:36] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 500 -
+[2025-12-02 15:10:36] [ERROR] ❌ Error en API GET: [WinError 10053] Se ha anulado una conexión establecida por el software en su equipo host
+[2025-12-02 15:10:36] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 500 -
+[2025-12-02 15:14:51] [INFO] 📊 Estado del sistema: 3/3 servidores, 2 sesiones
+[2025-12-02 15:19:29] [ERROR] ❌ Server1 no responde - sending: connection lost: [WinError 10054] Se ha forzado la interrupción de una conexión existente por el host remoto
+[2025-12-02 15:19:29] [WARNING] ⚠️ Servidor primario Server1 caído, buscando alternativo...
+[2025-12-02 15:19:29] [INFO] 🎯 Seleccionando servidor primario...
+[2025-12-02 15:19:29] [SUCCESS]   ✅ Servidor primario seleccionado: Server2
+[2025-12-02 15:19:36] [ERROR] ❌ Server2 no responde - sending: connection lost: [WinError 10054] Se ha forzado la interrupción de una conexión existente por el host remoto
+[2025-12-02 15:19:36] [WARNING] ⚠️ Servidor primario Server2 caído, buscando alternativo...
+[2025-12-02 15:19:36] [INFO] 🎯 Seleccionando servidor primario...
+[2025-12-02 15:19:36] [SUCCESS]   ✅ Servidor primario seleccionado: Server3
+[2025-12-02 15:19:36] [ERROR] ❌ Server3 no responde - sending: connection lost: [WinError 10054] Se ha forzado la interrupción de una conexión existente por el host remoto
+[2025-12-02 15:19:36] [WARNING] ⚠️ Servidor primario Server3 caído, buscando alternativo...
+[2025-12-02 15:19:36] [INFO] 🎯 Seleccionando servidor primario...
+[2025-12-02 15:19:36] [ERROR] ⚠️ ¡CRÍTICO! No hay servidores disponibles
+[2025-12-02 15:19:51] [INFO] 📊 Estado del sistema: 0/3 servidores, 2 sesiones
+[2025-12-02 15:20:12] [INFO] Servidor web detenido por el usuario
+[2025-12-02 15:33:02] [SUCCESS] Servidor web iniciado en puerto 8000
+[2025-12-02 15:34:48] [INFO] 🌐 "OPTIONS /api/login HTTP/1.1" 200 -
+[2025-12-02 15:34:48] [INFO] 🌐 "OPTIONS /api/login HTTP/1.1" 200 -
+[2025-12-02 15:34:49] [INFO] 🌐 Login web: DEMO001 (cliente: web_user_1764711201879)
+[2025-12-02 15:34:49] [INFO] 🔑 Intento de login: Cliente web_user_1764711201879 → Cuenta DEMO001
+[2025-12-02 15:34:49] [SUCCESS] ✅ Cliente web_user_1764711201879 conectado a cuenta DEMO001
+[2025-12-02 15:34:49] [INFO]    💰 Saldo inicial: $5,000.00
+[2025-12-02 15:34:49] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 15:34:49] [INFO] 🌐 Login web: DEMO002 (cliente: web_user_1764711227424)
+[2025-12-02 15:34:49] [INFO] 🔑 Intento de login: Cliente web_user_1764711227424 → Cuenta DEMO002
+[2025-12-02 15:34:49] [SUCCESS] ✅ Cliente web_user_1764711227424 conectado a cuenta DEMO002
+[2025-12-02 15:34:49] [INFO]    💰 Saldo inicial: $3,000.00
+[2025-12-02 15:34:49] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 15:35:51] [INFO] 🌐 "OPTIONS /api/balance?account_id=DEMO002&client_id=web_user HTTP/1.1" 200 -
+[2025-12-02 15:35:51] [INFO] 🌐 "OPTIONS /api/balance?account_id=DEMO002&client_id=web_user HTTP/1.1" 200 -
+[2025-12-02 15:35:51] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:35:51] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:35:51] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:35:51] [INFO] 🌐 "GET /api/balance?account_id=DEMO002&client_id=web_user HTTP/1.1" 200 -
+[2025-12-02 15:35:51] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:35:52] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:36:01] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:36:02] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:36:08] [INFO] 🌐 "OPTIONS /api/login HTTP/1.1" 200 -
+[2025-12-02 15:37:11] [INFO] 🌐 Login web: DEMO001 (cliente: web_user_1764711368950)
+[2025-12-02 15:37:11] [INFO] 🔑 Intento de login: Cliente web_user_1764711368950 → Cuenta DEMO001
+[2025-12-02 15:37:11] [WARNING] ❌ Intento de acceso concurrente a cuenta DEMO001
+[2025-12-02 15:37:11] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 15:37:11] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:37:11] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:37:11] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:37:12] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:37:12] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:37:12] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:37:12] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:37:12] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:37:17] [INFO] 🌐 "OPTIONS /api/logout HTTP/1.1" 200 -
+[2025-12-02 15:37:18] [INFO] 🌐 "OPTIONS /api/logout HTTP/1.1" 200 -
+[2025-12-02 15:37:18] [INFO] 🌐 Logout web: DEMO002 (cliente: web_user)
+[2025-12-02 15:37:18] [INFO] 🚪 Intento de logout: Cliente web_user → Cuenta DEMO002
+[2025-12-02 15:37:18] [WARNING] ❌ Cliente web_user no tiene permisos para cerrar sesión de DEMO002
+[2025-12-02 15:37:18] [INFO] 🌐 "POST /api/logout HTTP/1.1" 200 -
+[2025-12-02 15:38:02] [INFO] 🧹 Proxy removido para servidor 0
+[2025-12-02 15:38:02] [INFO] 🧹 Proxy removido para servidor 1
+[2025-12-02 15:38:02] [INFO] 🧹 Proxy removido para servidor 2
+[2025-12-02 15:38:02] [INFO] 📊 Estado del sistema: 3/3 servidores, 2 sesiones
+[2025-12-02 15:38:49] [INFO] 🌐 Logout web: DEMO002 (cliente: web_user)
+[2025-12-02 15:38:49] [INFO] 🚪 Intento de logout: Cliente web_user → Cuenta DEMO002
+[2025-12-02 15:38:49] [WARNING] ❌ Cliente web_user no tiene permisos para cerrar sesión de DEMO002
+[2025-12-02 15:38:49] [INFO] 🌐 "POST /api/logout HTTP/1.1" 200 -
+[2025-12-02 15:38:49] [ERROR] ❌ Error en logout web: [WinError 10053] Se ha anulado una conexión establecida por el software en su equipo host
+[2025-12-02 15:38:49] [INFO] 🌐 "POST /api/logout HTTP/1.1" 500 -
+[2025-12-02 15:38:49] [ERROR] ❌ Error en API POST: [WinError 10053] Se ha anulado una conexión establecida por el software en su equipo host
+[2025-12-02 15:38:49] [INFO] 🌐 "POST /api/logout HTTP/1.1" 500 -
+[2025-12-02 15:38:49] [INFO] 🌐 "OPTIONS /api/login HTTP/1.1" 200 -
+[2025-12-02 15:38:49] [INFO] 🌐 "OPTIONS /api/login HTTP/1.1" 200 -
+[2025-12-02 15:38:49] [INFO] 🌐 Login web: DEMO001 (cliente: web_user_1764711440839)
+[2025-12-02 15:38:49] [INFO] 🔑 Intento de login: Cliente web_user_1764711440839 → Cuenta DEMO001
+[2025-12-02 15:38:49] [WARNING] ❌ Intento de acceso concurrente a cuenta DEMO001
+[2025-12-02 15:38:49] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 15:38:49] [INFO] 🌐 Login web: DEMO002 (cliente: web_user_1764711452493)
+[2025-12-02 15:38:49] [INFO] 🔑 Intento de login: Cliente web_user_1764711452493 → Cuenta DEMO002
+[2025-12-02 15:38:49] [WARNING] ❌ Intento de acceso concurrente a cuenta DEMO002
+[2025-12-02 15:38:49] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 15:39:03] [ERROR] ❌ Server1 no responde - sending: connection lost: [WinError 10054] Se ha forzado la interrupción de una conexión existente por el host remoto
+[2025-12-02 15:39:03] [WARNING] ⚠️ Servidor primario Server1 caído, buscando alternativo...
+[2025-12-02 15:39:03] [INFO] 🎯 Seleccionando servidor primario...
+[2025-12-02 15:39:03] [SUCCESS]   ✅ Servidor primario seleccionado: Server2
+[2025-12-02 15:39:10] [ERROR] ❌ Server2 no responde - sending: connection lost: [WinError 10054] Se ha forzado la interrupción de una conexión existente por el host remoto
+[2025-12-02 15:39:10] [WARNING] ⚠️ Servidor primario Server2 caído, buscando alternativo...
+[2025-12-02 15:39:10] [INFO] 🎯 Seleccionando servidor primario...
+[2025-12-02 15:39:10] [SUCCESS]   ✅ Servidor primario seleccionado: Server3
+[2025-12-02 15:39:11] [INFO] Servidor web detenido por el usuario
+[2025-12-02 15:41:30] [INFO] 📊 Estado del sistema: 3/3 servidores, 0 sesiones
+[2025-12-02 15:41:30] [SUCCESS] Servidor web iniciado en puerto 8000
+[2025-12-02 15:42:00] [INFO] 📊 Estado del sistema: 3/3 servidores, 0 sesiones
+[2025-12-02 15:42:30] [INFO] 📊 Estado del sistema: 3/3 servidores, 0 sesiones
+[2025-12-02 15:43:00] [INFO] 📊 Estado del sistema: 3/3 servidores, 0 sesiones
+[2025-12-02 15:43:30] [INFO] 📊 Estado del sistema: 3/3 servidores, 0 sesiones
+[2025-12-02 15:43:49] [INFO] 🌐 "OPTIONS /api/login HTTP/1.1" 200 -
+[2025-12-02 15:43:49] [INFO] 🌐 Login web: DEMO001 (cliente: web_user_1764711710566)
+[2025-12-02 15:43:49] [INFO] 🔑 Intento de login: Cliente web_user_1764711710566 → Cuenta DEMO001
+[2025-12-02 15:43:49] [SUCCESS] ✅ Cliente web_user_1764711710566 conectado a cuenta DEMO001
+[2025-12-02 15:43:49] [INFO]    💰 Saldo inicial: $5,000.00
+[2025-12-02 15:43:49] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 15:43:51] [INFO] 🌐 "OPTIONS /api/balance?account_id=DEMO001&client_id=web_user HTTP/1.1" 200 -
+[2025-12-02 15:44:00] [INFO] 📊 Estado del sistema: 3/3 servidores, 1 sesiones
+[2025-12-02 15:44:30] [INFO] 📊 Estado del sistema: 3/3 servidores, 1 sesiones
+[2025-12-02 15:44:51] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:44:51] [INFO] 🌐 "GET /api/balance?account_id=DEMO001&client_id=web_user HTTP/1.1" 200 -
+[2025-12-02 15:44:51] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:44:51] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:45:00] [INFO] 📊 Estado del sistema: 3/3 servidores, 1 sesiones
+[2025-12-02 15:45:30] [INFO] 📊 Estado del sistema: 3/3 servidores, 1 sesiones
+[2025-12-02 15:45:39] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:45:39] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:45:39] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:45:39] [INFO] 🌐 "OPTIONS /api/logout HTTP/1.1" 200 -
+[2025-12-02 15:45:39] [INFO] 🌐 "OPTIONS /api/logout HTTP/1.1" 200 -
+[2025-12-02 15:45:39] [INFO] 🌐 "OPTIONS /api/login HTTP/1.1" 200 -
+[2025-12-02 15:45:39] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:45:39] [INFO] 🌐 Logout web: DEMO001 (cliente: web_user)
+[2025-12-02 15:45:39] [INFO] 🚪 Intento de logout: Cliente web_user → Cuenta DEMO001
+[2025-12-02 15:45:39] [WARNING] ❌ Cliente web_user no tiene permisos para cerrar sesión de DEMO001
+[2025-12-02 15:45:39] [INFO] 🌐 "POST /api/logout HTTP/1.1" 200 -
+[2025-12-02 15:45:39] [INFO] 🌐 Logout web: DEMO001 (cliente: web_user)
+[2025-12-02 15:45:39] [INFO] 🚪 Intento de logout: Cliente web_user → Cuenta DEMO001
+[2025-12-02 15:45:39] [WARNING] ❌ Cliente web_user no tiene permisos para cerrar sesión de DEMO001
+[2025-12-02 15:45:39] [INFO] 🌐 "POST /api/logout HTTP/1.1" 200 -
+[2025-12-02 15:45:40] [INFO] 🌐 Login web: DEMO002 (cliente: web_user_1764711939613)
+[2025-12-02 15:45:40] [INFO] 🔑 Intento de login: Cliente web_user_1764711939613 → Cuenta DEMO002
+[2025-12-02 15:45:40] [SUCCESS] ✅ Cliente web_user_1764711939613 conectado a cuenta DEMO002
+[2025-12-02 15:45:40] [INFO]    💰 Saldo inicial: $3,000.00
+[2025-12-02 15:45:40] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 15:45:40] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:46:00] [INFO] 📊 Estado del sistema: 3/3 servidores, 2 sesiones
+[2025-12-02 15:46:30] [INFO] 🧹 Proxy removido para servidor 0
+[2025-12-02 15:46:30] [INFO] 🧹 Proxy removido para servidor 1
+[2025-12-02 15:46:30] [INFO] 🧹 Proxy removido para servidor 2
+[2025-12-02 15:46:30] [INFO] 📊 Estado del sistema: 3/3 servidores, 2 sesiones
+[2025-12-02 15:46:30] [INFO] 📊 Estado del sistema: 3/3 servidores, 2 sesiones
+[2025-12-02 15:46:41] [INFO] 🌐 "OPTIONS /api/balance?account_id=DEMO002&client_id=web_user HTTP/1.1" 200 -
+[2025-12-02 15:46:41] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:46:41] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:46:41] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:46:42] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:46:42] [INFO] 🌐 "GET /api/balance?account_id=DEMO002&client_id=web_user HTTP/1.1" 200 -
+[2025-12-02 15:46:42] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:46:42] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:46:42] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:46:51] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:46:52] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:47:00] [INFO] 📊 Estado del sistema: 3/3 servidores, 2 sesiones
+[2025-12-02 15:47:02] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:48:00] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:48:00] [INFO] 🌐 "OPTIONS /api/login HTTP/1.1" 200 -
+[2025-12-02 15:48:00] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:48:00] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:48:01] [INFO] 🌐 Login web: DEMO001 (cliente: web_user_1764712024513)
+[2025-12-02 15:48:01] [INFO] 🔑 Intento de login: Cliente web_user_1764712024513 → Cuenta DEMO001
+[2025-12-02 15:48:01] [WARNING] ❌ Intento de acceso concurrente a cuenta DEMO001
+[2025-12-02 15:48:01] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 15:48:01] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:48:01] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:48:01] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:48:12] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:48:12] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:48:18] [INFO] 🌐 "OPTIONS /api/login HTTP/1.1" 200 -
+[2025-12-02 15:48:18] [INFO] 🌐 Login web: DEMO001 (cliente: web_user_1764712098676)
+[2025-12-02 15:48:18] [INFO] 🔑 Intento de login: Cliente web_user_1764712098676 → Cuenta DEMO001
+[2025-12-02 15:48:18] [WARNING] ❌ Intento de acceso concurrente a cuenta DEMO001
+[2025-12-02 15:48:18] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 15:48:19] [INFO] 🌐 Login web: DEMO001 (cliente: web_user_1764712099931)
+[2025-12-02 15:48:19] [INFO] 🔑 Intento de login: Cliente web_user_1764712099931 → Cuenta DEMO001
+[2025-12-02 15:48:19] [WARNING] ❌ Intento de acceso concurrente a cuenta DEMO001
+[2025-12-02 15:48:19] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 15:48:20] [INFO] 🌐 Login web: DEMO001 (cliente: web_user_1764712100379)
+[2025-12-02 15:48:20] [INFO] 🔑 Intento de login: Cliente web_user_1764712100379 → Cuenta DEMO001
+[2025-12-02 15:48:20] [WARNING] ❌ Intento de acceso concurrente a cuenta DEMO001
+[2025-12-02 15:48:20] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 15:48:20] [INFO] 🌐 Login web: DEMO001 (cliente: web_user_1764712100722)
+[2025-12-02 15:48:20] [INFO] 🔑 Intento de login: Cliente web_user_1764712100722 → Cuenta DEMO001
+[2025-12-02 15:48:20] [WARNING] ❌ Intento de acceso concurrente a cuenta DEMO001
+[2025-12-02 15:48:20] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 15:48:22] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:48:23] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 15:48:24] [INFO] 🌐 "OPTIONS /api/logout HTTP/1.1" 200 -
+[2025-12-02 15:48:24] [INFO] 🌐 "OPTIONS /api/logout HTTP/1.1" 200 -
+[2025-12-02 15:48:24] [INFO] 🌐 Logout web: DEMO002 (cliente: web_user)
+[2025-12-02 15:48:24] [INFO] 🚪 Intento de logout: Cliente web_user → Cuenta DEMO002
+[2025-12-02 15:48:24] [WARNING] ❌ Cliente web_user no tiene permisos para cerrar sesión de DEMO002
+[2025-12-02 15:48:24] [INFO] 🌐 "POST /api/logout HTTP/1.1" 200 -
+[2025-12-02 15:49:33] [INFO] 🌐 Logout web: DEMO002 (cliente: web_user)
+[2025-12-02 15:49:33] [INFO] 🚪 Intento de logout: Cliente web_user → Cuenta DEMO002
+[2025-12-02 15:49:33] [WARNING] ❌ Cliente web_user no tiene permisos para cerrar sesión de DEMO002
+[2025-12-02 15:49:33] [INFO] 🌐 "POST /api/logout HTTP/1.1" 200 -
+[2025-12-02 15:49:33] [ERROR] ❌ Error en logout web: [WinError 10053] Se ha anulado una conexión establecida por el software en su equipo host
+[2025-12-02 15:49:33] [INFO] 🌐 "POST /api/logout HTTP/1.1" 500 -
+[2025-12-02 15:49:33] [ERROR] ❌ Error en API POST: [WinError 10053] Se ha anulado una conexión establecida por el software en su equipo host
+[2025-12-02 15:49:33] [INFO] 🌐 "POST /api/logout HTTP/1.1" 500 -
+[2025-12-02 15:49:33] [INFO] 🌐 "OPTIONS /api/login HTTP/1.1" 200 -
+[2025-12-02 15:49:34] [INFO] 🌐 Login web: DEMO001 (cliente: web_user_1764712110532)
+[2025-12-02 15:49:34] [INFO] 🔑 Intento de login: Cliente web_user_1764712110532 → Cuenta DEMO001
+[2025-12-02 15:49:34] [WARNING] ❌ Intento de acceso concurrente a cuenta DEMO001
+[2025-12-02 15:49:34] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 15:49:56] [ERROR] ❌ Server1 no responde - sending: connection lost: [WinError 10054] Se ha forzado la interrupción de una conexión existente por el host remoto
+[2025-12-02 15:49:56] [WARNING] ⚠️ Servidor primario Server1 caído, buscando alternativo...
+[2025-12-02 15:49:56] [INFO] 🎯 Seleccionando servidor primario...
+[2025-12-02 15:49:56] [SUCCESS]   ✅ Servidor primario seleccionado: Server2
+[2025-12-02 15:50:03] [ERROR] ❌ Server2 no responde - sending: connection lost: [WinError 10054] Se ha forzado la interrupción de una conexión existente por el host remoto
+[2025-12-02 15:50:03] [WARNING] ⚠️ Servidor primario Server2 caído, buscando alternativo...
+[2025-12-02 15:50:03] [INFO] 🎯 Seleccionando servidor primario...
+[2025-12-02 15:50:03] [SUCCESS]   ✅ Servidor primario seleccionado: Server3
+[2025-12-02 15:50:03] [ERROR] ❌ Server3 no responde - sending: connection lost: [WinError 10054] Se ha forzado la interrupción de una conexión existente por el host remoto
+[2025-12-02 15:50:03] [WARNING] ⚠️ Servidor primario Server3 caído, buscando alternativo...
+[2025-12-02 15:50:03] [INFO] 🎯 Seleccionando servidor primario...
+[2025-12-02 15:50:03] [ERROR] ⚠️ ¡CRÍTICO! No hay servidores disponibles
+[2025-12-02 16:40:30] [SUCCESS] Servidor web iniciado en puerto 8000
+[2025-12-02 16:40:40] [INFO] 🌐 "OPTIONS /api/login HTTP/1.1" 200 -
+[2025-12-02 16:40:40] [INFO] 🌐 Login web: DEMO001 (cliente: web_user_1764715239988)
+[2025-12-02 16:40:40] [INFO] 🔑 Intento de login: Cliente web_user_1764715239988 → Cuenta DEMO001
+[2025-12-02 16:40:40] [SUCCESS] ✅ Cliente web_user_1764715239988 conectado a cuenta DEMO001
+[2025-12-02 16:40:40] [INFO]    💰 Saldo inicial: $5,000.00
+[2025-12-02 16:40:40] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 16:40:58] [INFO] 🌐 "OPTIONS /api/login HTTP/1.1" 200 -
+[2025-12-02 16:40:58] [INFO] 🌐 Login web: DEMO002 (cliente: web_user_1764715258218)
+[2025-12-02 16:40:58] [INFO] 🔑 Intento de login: Cliente web_user_1764715258218 → Cuenta DEMO002
+[2025-12-02 16:40:58] [SUCCESS] ✅ Cliente web_user_1764715258218 conectado a cuenta DEMO002
+[2025-12-02 16:40:58] [INFO]    💰 Saldo inicial: $3,000.00
+[2025-12-02 16:40:58] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 16:40:58] [INFO] 🌐 "OPTIONS /api/balance?account_id=DEMO001&client_id=web_user HTTP/1.1" 200 -
+[2025-12-02 16:40:58] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:40:58] [INFO] 🌐 "GET /api/balance?account_id=DEMO001&client_id=web_user HTTP/1.1" 200 -
+[2025-12-02 16:40:58] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:41:00] [INFO] 🌐 "OPTIONS /api/balance?account_id=DEMO002&client_id=web_user HTTP/1.1" 200 -
+[2025-12-02 16:41:00] [INFO] 📊 Estado del sistema: 3/3 servidores, 2 sesiones
+[2025-12-02 16:41:30] [INFO] 📊 Estado del sistema: 3/3 servidores, 2 sesiones
+[2025-12-02 16:42:00] [INFO] 📊 Estado del sistema: 3/3 servidores, 2 sesiones
+[2025-12-02 16:42:04] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:42:04] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 500 -
+[2025-12-02 16:42:04] [ERROR] ❌ Error en API GET: [WinError 10053] Se ha anulado una conexión establecida por el software en su equipo host
+[2025-12-02 16:42:04] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 500 -
+[2025-12-02 16:42:04] [INFO] 🌐 "GET /api/balance?account_id=DEMO002&client_id=web_user HTTP/1.1" 200 -
+[2025-12-02 16:42:04] [INFO] 🌐 "GET /api/balance?account_id=DEMO002&client_id=web_user HTTP/1.1" 500 -
+[2025-12-02 16:42:04] [ERROR] ❌ Error en API GET: [WinError 10053] Se ha anulado una conexión establecida por el software en su equipo host
+[2025-12-02 16:42:04] [INFO] 🌐 "GET /api/balance?account_id=DEMO002&client_id=web_user HTTP/1.1" 500 -
+[2025-12-02 16:42:04] [INFO] 🌐 "OPTIONS /api/logout HTTP/1.1" 200 -
+[2025-12-02 16:42:04] [INFO] 🌐 "OPTIONS /api/logout HTTP/1.1" 200 -
+[2025-12-02 16:43:20] [SUCCESS] Servidor web iniciado en puerto 8000
+[2025-12-02 16:43:30] [INFO] 📊 Estado del sistema: 3/3 servidores, 0 sesiones
+[2025-12-02 16:44:00] [INFO] 📊 Estado del sistema: 3/3 servidores, 0 sesiones
+[2025-12-02 16:44:30] [INFO] 📊 Estado del sistema: 3/3 servidores, 0 sesiones
+[2025-12-02 16:44:35] [INFO] 🌐 "OPTIONS /api/login HTTP/1.1" 200 -
+[2025-12-02 16:44:35] [INFO] 🌐 "OPTIONS /api/login HTTP/1.1" 200 -
+[2025-12-02 16:44:35] [INFO] 🌐 Login web: DEMO001 (cliente: web_user_1764715475534)
+[2025-12-02 16:44:35] [INFO] 🔑 Intento de login: Cliente web_user_1764715475534 → Cuenta DEMO001
+[2025-12-02 16:44:35] [SUCCESS] ✅ Cliente web_user_1764715475534 conectado a cuenta DEMO001
+[2025-12-02 16:44:35] [INFO]    💰 Saldo inicial: $5,000.00
+[2025-12-02 16:44:35] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 16:44:37] [INFO] 🌐 "OPTIONS /api/balance?account_id=DEMO001&client_id=web_user HTTP/1.1" 200 -
+[2025-12-02 16:45:00] [INFO] 📊 Estado del sistema: 3/3 servidores, 1 sesiones
+[2025-12-02 16:45:30] [INFO] 📊 Estado del sistema: 3/3 servidores, 1 sesiones
+[2025-12-02 16:45:37] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:45:37] [INFO] 🌐 "GET /api/balance?account_id=DEMO001&client_id=web_user HTTP/1.1" 200 -
+[2025-12-02 16:45:37] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:45:37] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:45:37] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:45:37] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:45:38] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:45:38] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:45:38] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:45:41] [INFO] 🌐 "OPTIONS /api/login HTTP/1.1" 200 -
+[2025-12-02 16:45:41] [INFO] 🌐 Login web: DEMO002 (cliente: web_user_1764715541054)
+[2025-12-02 16:45:41] [INFO] 🔑 Intento de login: Cliente web_user_1764715541054 → Cuenta DEMO002
+[2025-12-02 16:45:41] [SUCCESS] ✅ Cliente web_user_1764715541054 conectado a cuenta DEMO002
+[2025-12-02 16:45:41] [INFO]    💰 Saldo inicial: $3,000.00
+[2025-12-02 16:45:41] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 16:46:00] [INFO] 📊 Estado del sistema: 3/3 servidores, 2 sesiones
+[2025-12-02 16:46:30] [INFO] 📊 Estado del sistema: 3/3 servidores, 2 sesiones
+[2025-12-02 16:46:43] [INFO] 🌐 "OPTIONS /api/balance?account_id=DEMO002&client_id=web_user HTTP/1.1" 200 -
+[2025-12-02 16:46:43] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:46:43] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:46:43] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:46:44] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:46:44] [INFO] 🌐 "GET /api/balance?account_id=DEMO002&client_id=web_user HTTP/1.1" 200 -
+[2025-12-02 16:46:44] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:46:44] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:46:44] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:46:44] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:46:47] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:46:54] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:46:54] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:46:57] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:47:00] [INFO] 📊 Estado del sistema: 3/3 servidores, 2 sesiones
+[2025-12-02 16:47:04] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:47:04] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:47:07] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:47:13] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:47:13] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:47:17] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:47:23] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:47:23] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:47:27] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:47:30] [INFO] 📊 Estado del sistema: 3/3 servidores, 2 sesiones
+[2025-12-02 16:47:33] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:47:33] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:47:37] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:47:40] [INFO] 🌐 "OPTIONS /api/logout HTTP/1.1" 200 -
+[2025-12-02 16:47:40] [INFO] 🌐 "OPTIONS /api/logout HTTP/1.1" 200 -
+[2025-12-02 16:47:40] [INFO] 🌐 Logout web: DEMO002 (cliente: web_user)
+[2025-12-02 16:47:40] [INFO] 🚪 Intento de logout: Cliente web_user → Cuenta DEMO002
+[2025-12-02 16:47:40] [WARNING] ❌ Cliente web_user no tiene permisos para cerrar sesión de DEMO002
+[2025-12-02 16:47:40] [INFO] 🌐 "POST /api/logout HTTP/1.1" 200 -
+[2025-12-02 16:47:40] [INFO] 🌐 Logout web: DEMO002 (cliente: web_user)
+[2025-12-02 16:47:40] [INFO] 🚪 Intento de logout: Cliente web_user → Cuenta DEMO002
+[2025-12-02 16:47:40] [WARNING] ❌ Cliente web_user no tiene permisos para cerrar sesión de DEMO002
+[2025-12-02 16:47:40] [INFO] 🌐 "POST /api/logout HTTP/1.1" 200 -
+[2025-12-02 16:47:47] [INFO] 🌐 "OPTIONS /api/login HTTP/1.1" 200 -
+[2025-12-02 16:48:20] [INFO] 🧹 Proxy removido para servidor 0
+[2025-12-02 16:48:20] [INFO] 🧹 Proxy removido para servidor 1
+[2025-12-02 16:48:20] [INFO] 🧹 Proxy removido para servidor 2
+[2025-12-02 16:48:20] [INFO] 📊 Estado del sistema: 3/3 servidores, 2 sesiones
+[2025-12-02 16:48:47] [INFO] 🌐 Login web: DEMO002 (cliente: web_user_1764715667174)
+[2025-12-02 16:48:47] [INFO] 🔑 Intento de login: Cliente web_user_1764715667174 → Cuenta DEMO002
+[2025-12-02 16:48:47] [WARNING] ❌ Intento de acceso concurrente a cuenta DEMO002
+[2025-12-02 16:48:47] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 16:48:47] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:48:47] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:48:47] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:48:47] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:48:47] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:48:48] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:48:48] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:48:48] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:48:55] [INFO] 🌐 "OPTIONS /api/login HTTP/1.1" 200 -
+[2025-12-02 16:48:55] [INFO] 🌐 Login web: DEMO002 (cliente: web_user_1764715735088)
+[2025-12-02 16:48:55] [INFO] 🔑 Intento de login: Cliente web_user_1764715735088 → Cuenta DEMO002
+[2025-12-02 16:48:55] [WARNING] ❌ Intento de acceso concurrente a cuenta DEMO002
+[2025-12-02 16:48:55] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 16:48:56] [INFO] 🌐 Login web: DEMO002 (cliente: web_user_1764715736197)
+[2025-12-02 16:48:56] [INFO] 🔑 Intento de login: Cliente web_user_1764715736197 → Cuenta DEMO002
+[2025-12-02 16:48:56] [WARNING] ❌ Intento de acceso concurrente a cuenta DEMO002
+[2025-12-02 16:48:56] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 16:48:57] [INFO] 🌐 Login web: DEMO002 (cliente: web_user_1764715736798)
+[2025-12-02 16:48:57] [INFO] 🔑 Intento de login: Cliente web_user_1764715736798 → Cuenta DEMO002
+[2025-12-02 16:48:57] [WARNING] ❌ Intento de acceso concurrente a cuenta DEMO002
+[2025-12-02 16:48:57] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 16:48:57] [INFO] 🌐 Login web: DEMO002 (cliente: web_user_1764715737613)
+[2025-12-02 16:48:57] [INFO] 🔑 Intento de login: Cliente web_user_1764715737613 → Cuenta DEMO002
+[2025-12-02 16:48:57] [WARNING] ❌ Intento de acceso concurrente a cuenta DEMO002
+[2025-12-02 16:48:57] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 16:48:58] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:48:58] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:48:58] [INFO] 🌐 Login web: DEMO002 (cliente: web_user_1764715738329)
+[2025-12-02 16:48:58] [INFO] 🔑 Intento de login: Cliente web_user_1764715738329 → Cuenta DEMO002
+[2025-12-02 16:48:58] [WARNING] ❌ Intento de acceso concurrente a cuenta DEMO002
+[2025-12-02 16:48:58] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 16:48:58] [INFO] 🌐 Login web: DEMO002 (cliente: web_user_1764715738938)
+[2025-12-02 16:48:58] [INFO] 🔑 Intento de login: Cliente web_user_1764715738938 → Cuenta DEMO002
+[2025-12-02 16:48:58] [WARNING] ❌ Intento de acceso concurrente a cuenta DEMO002
+[2025-12-02 16:48:58] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 16:48:59] [INFO] 🌐 Login web: DEMO002 (cliente: web_user_1764715739457)
+[2025-12-02 16:48:59] [INFO] 🔑 Intento de login: Cliente web_user_1764715739457 → Cuenta DEMO002
+[2025-12-02 16:48:59] [WARNING] ❌ Intento de acceso concurrente a cuenta DEMO002
+[2025-12-02 16:48:59] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 16:49:00] [INFO] 🌐 Login web: DEMO002 (cliente: web_user_1764715740002)
+[2025-12-02 16:49:00] [INFO] 🔑 Intento de login: Cliente web_user_1764715740002 → Cuenta DEMO002
+[2025-12-02 16:49:00] [WARNING] ❌ Intento de acceso concurrente a cuenta DEMO002
+[2025-12-02 16:49:00] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 16:49:00] [INFO] 🌐 "OPTIONS /api/login HTTP/1.1" 200 -
+[2025-12-02 16:49:00] [INFO] 🌐 Login web: DEMO002 (cliente: web_user_1764715740648)
+[2025-12-02 16:49:00] [INFO] 🔑 Intento de login: Cliente web_user_1764715740648 → Cuenta DEMO002
+[2025-12-02 16:49:00] [WARNING] ❌ Intento de acceso concurrente a cuenta DEMO002
+[2025-12-02 16:49:00] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 16:49:01] [INFO] 🌐 Login web: DEMO002 (cliente: web_user_1764715741605)
+[2025-12-02 16:49:01] [INFO] 🔑 Intento de login: Cliente web_user_1764715741605 → Cuenta DEMO002
+[2025-12-02 16:49:01] [WARNING] ❌ Intento de acceso concurrente a cuenta DEMO002
+[2025-12-02 16:49:01] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 16:49:02] [INFO] 🌐 Login web: DEMO002 (cliente: web_user_1764715742367)
+[2025-12-02 16:49:02] [INFO] 🔑 Intento de login: Cliente web_user_1764715742367 → Cuenta DEMO002
+[2025-12-02 16:49:02] [WARNING] ❌ Intento de acceso concurrente a cuenta DEMO002
+[2025-12-02 16:49:02] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 16:49:03] [INFO] 🌐 Login web: DEMO002 (cliente: web_user_1764715743101)
+[2025-12-02 16:49:03] [INFO] 🔑 Intento de login: Cliente web_user_1764715743101 → Cuenta DEMO002
+[2025-12-02 16:49:03] [WARNING] ❌ Intento de acceso concurrente a cuenta DEMO002
+[2025-12-02 16:49:03] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 16:50:06] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:50:06] [INFO] 🌐 "OPTIONS /api/login HTTP/1.1" 200 -
+[2025-12-02 16:50:06] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:50:06] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:50:07] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:50:07] [INFO] 🌐 Login web: DEMO002 (cliente: web_user_1764715753345)
+[2025-12-02 16:50:07] [INFO] 🔑 Intento de login: Cliente web_user_1764715753345 → Cuenta DEMO002
+[2025-12-02 16:50:07] [WARNING] ❌ Intento de acceso concurrente a cuenta DEMO002
+[2025-12-02 16:50:07] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 16:50:07] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:50:07] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:50:08] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:50:08] [INFO] 🌐 Login web: DEMO002 (cliente: web_user_1764715808177)
+[2025-12-02 16:50:08] [INFO] 🔑 Intento de login: Cliente web_user_1764715808177 → Cuenta DEMO002
+[2025-12-02 16:50:08] [WARNING] ❌ Intento de acceso concurrente a cuenta DEMO002
+[2025-12-02 16:50:08] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 16:50:09] [INFO] 🌐 Login web: DEMO002 (cliente: web_user_1764715808697)
+[2025-12-02 16:50:09] [INFO] 🔑 Intento de login: Cliente web_user_1764715808697 → Cuenta DEMO002
+[2025-12-02 16:50:09] [WARNING] ❌ Intento de acceso concurrente a cuenta DEMO002
+[2025-12-02 16:50:09] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 16:50:09] [INFO] 🌐 Login web: DEMO002 (cliente: web_user_1764715809042)
+[2025-12-02 16:50:09] [INFO] 🔑 Intento de login: Cliente web_user_1764715809042 → Cuenta DEMO002
+[2025-12-02 16:50:09] [WARNING] ❌ Intento de acceso concurrente a cuenta DEMO002
+[2025-12-02 16:50:09] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 16:50:09] [INFO] 🌐 Login web: DEMO002 (cliente: web_user_1764715809712)
+[2025-12-02 16:50:09] [INFO] 🔑 Intento de login: Cliente web_user_1764715809712 → Cuenta DEMO002
+[2025-12-02 16:50:09] [WARNING] ❌ Intento de acceso concurrente a cuenta DEMO002
+[2025-12-02 16:50:09] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 16:50:10] [INFO] 🌐 Login web: DEMO002 (cliente: web_user_1764715810195)
+[2025-12-02 16:50:10] [INFO] 🔑 Intento de login: Cliente web_user_1764715810195 → Cuenta DEMO002
+[2025-12-02 16:50:10] [WARNING] ❌ Intento de acceso concurrente a cuenta DEMO002
+[2025-12-02 16:50:10] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 16:50:10] [INFO] 🌐 Login web: DEMO002 (cliente: web_user_1764715810579)
+[2025-12-02 16:50:10] [INFO] 🔑 Intento de login: Cliente web_user_1764715810579 → Cuenta DEMO002
+[2025-12-02 16:50:10] [WARNING] ❌ Intento de acceso concurrente a cuenta DEMO002
+[2025-12-02 16:50:10] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 16:50:10] [INFO] 🌐 Login web: DEMO002 (cliente: web_user_1764715810988)
+[2025-12-02 16:50:10] [INFO] 🔑 Intento de login: Cliente web_user_1764715810988 → Cuenta DEMO002
+[2025-12-02 16:50:10] [WARNING] ❌ Intento de acceso concurrente a cuenta DEMO002
+[2025-12-02 16:50:10] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 16:50:11] [INFO] 🌐 Login web: DEMO002 (cliente: web_user_1764715811340)
+[2025-12-02 16:50:11] [INFO] 🔑 Intento de login: Cliente web_user_1764715811340 → Cuenta DEMO002
+[2025-12-02 16:50:11] [WARNING] ❌ Intento de acceso concurrente a cuenta DEMO002
+[2025-12-02 16:50:11] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 16:50:11] [INFO] 🌐 Login web: DEMO002 (cliente: web_user_1764715811707)
+[2025-12-02 16:50:11] [INFO] 🔑 Intento de login: Cliente web_user_1764715811707 → Cuenta DEMO002
+[2025-12-02 16:50:11] [WARNING] ❌ Intento de acceso concurrente a cuenta DEMO002
+[2025-12-02 16:50:11] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 16:50:12] [INFO] 🌐 "OPTIONS /api/login HTTP/1.1" 200 -
+[2025-12-02 16:50:12] [INFO] 🌐 Login web: DEMO002 (cliente: web_user_1764715812052)
+[2025-12-02 16:50:12] [INFO] 🔑 Intento de login: Cliente web_user_1764715812052 → Cuenta DEMO002
+[2025-12-02 16:50:12] [WARNING] ❌ Intento de acceso concurrente a cuenta DEMO002
+[2025-12-02 16:50:12] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 16:50:12] [INFO] 🌐 Login web: DEMO002 (cliente: web_user_1764715812806)
+[2025-12-02 16:50:12] [INFO] 🔑 Intento de login: Cliente web_user_1764715812806 → Cuenta DEMO002
+[2025-12-02 16:50:12] [WARNING] ❌ Intento de acceso concurrente a cuenta DEMO002
+[2025-12-02 16:50:12] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 16:50:13] [INFO] 🌐 Login web: DEMO002 (cliente: web_user_1764715813184)
+[2025-12-02 16:50:13] [INFO] 🔑 Intento de login: Cliente web_user_1764715813184 → Cuenta DEMO002
+[2025-12-02 16:50:13] [WARNING] ❌ Intento de acceso concurrente a cuenta DEMO002
+[2025-12-02 16:50:13] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 16:50:13] [INFO] 🌐 Login web: DEMO002 (cliente: web_user_1764715813879)
+[2025-12-02 16:50:13] [INFO] 🔑 Intento de login: Cliente web_user_1764715813879 → Cuenta DEMO002
+[2025-12-02 16:50:13] [WARNING] ❌ Intento de acceso concurrente a cuenta DEMO002
+[2025-12-02 16:50:13] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 16:50:14] [INFO] 🌐 Login web: DEMO002 (cliente: web_user_1764715814216)
+[2025-12-02 16:50:14] [INFO] 🔑 Intento de login: Cliente web_user_1764715814216 → Cuenta DEMO002
+[2025-12-02 16:50:14] [WARNING] ❌ Intento de acceso concurrente a cuenta DEMO002
+[2025-12-02 16:50:14] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 16:50:14] [INFO] 🌐 Login web: DEMO002 (cliente: web_user_1764715814649)
+[2025-12-02 16:50:14] [INFO] 🔑 Intento de login: Cliente web_user_1764715814649 → Cuenta DEMO002
+[2025-12-02 16:50:14] [WARNING] ❌ Intento de acceso concurrente a cuenta DEMO002
+[2025-12-02 16:50:14] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 16:50:15] [INFO] 🌐 Login web: DEMO002 (cliente: web_user_1764715815007)
+[2025-12-02 16:50:15] [INFO] 🔑 Intento de login: Cliente web_user_1764715815007 → Cuenta DEMO002
+[2025-12-02 16:50:15] [WARNING] ❌ Intento de acceso concurrente a cuenta DEMO002
+[2025-12-02 16:50:15] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 16:50:15] [INFO] 🌐 Login web: DEMO002 (cliente: web_user_1764715815280)
+[2025-12-02 16:50:15] [INFO] 🔑 Intento de login: Cliente web_user_1764715815280 → Cuenta DEMO002
+[2025-12-02 16:50:15] [WARNING] ❌ Intento de acceso concurrente a cuenta DEMO002
+[2025-12-02 16:50:15] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 16:50:16] [INFO] 🌐 Login web: DEMO002 (cliente: web_user_1764715816048)
+[2025-12-02 16:50:16] [INFO] 🔑 Intento de login: Cliente web_user_1764715816048 → Cuenta DEMO002
+[2025-12-02 16:50:16] [WARNING] ❌ Intento de acceso concurrente a cuenta DEMO002
+[2025-12-02 16:50:16] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 16:50:16] [INFO] 🌐 Login web: DEMO002 (cliente: web_user_1764715816467)
+[2025-12-02 16:50:16] [INFO] 🔑 Intento de login: Cliente web_user_1764715816467 → Cuenta DEMO002
+[2025-12-02 16:50:16] [WARNING] ❌ Intento de acceso concurrente a cuenta DEMO002
+[2025-12-02 16:50:16] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 16:50:17] [INFO] 🌐 Login web: DEMO002 (cliente: web_user_1764715817020)
+[2025-12-02 16:50:17] [INFO] 🔑 Intento de login: Cliente web_user_1764715817020 → Cuenta DEMO002
+[2025-12-02 16:50:17] [WARNING] ❌ Intento de acceso concurrente a cuenta DEMO002
+[2025-12-02 16:50:17] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 16:50:17] [INFO] 🌐 "OPTIONS /api/login HTTP/1.1" 200 -
+[2025-12-02 16:50:17] [INFO] 🌐 Login web: DEMO002 (cliente: web_user_1764715817557)
+[2025-12-02 16:50:17] [INFO] 🔑 Intento de login: Cliente web_user_1764715817557 → Cuenta DEMO002
+[2025-12-02 16:50:17] [WARNING] ❌ Intento de acceso concurrente a cuenta DEMO002
+[2025-12-02 16:50:17] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 16:50:18] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:50:18] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:50:18] [INFO] 🌐 Login web: DEMO002 (cliente: web_user_1764715818363)
+[2025-12-02 16:50:18] [INFO] 🔑 Intento de login: Cliente web_user_1764715818363 → Cuenta DEMO002
+[2025-12-02 16:50:18] [WARNING] ❌ Intento de acceso concurrente a cuenta DEMO002
+[2025-12-02 16:50:18] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 16:50:19] [INFO] 🌐 Login web: DEMO002 (cliente: web_user_1764715819047)
+[2025-12-02 16:50:19] [INFO] 🔑 Intento de login: Cliente web_user_1764715819047 → Cuenta DEMO002
+[2025-12-02 16:50:19] [WARNING] ❌ Intento de acceso concurrente a cuenta DEMO002
+[2025-12-02 16:50:19] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 16:50:19] [INFO] 🌐 Login web: DEMO002 (cliente: web_user_1764715819649)
+[2025-12-02 16:50:19] [INFO] 🔑 Intento de login: Cliente web_user_1764715819649 → Cuenta DEMO002
+[2025-12-02 16:50:19] [WARNING] ❌ Intento de acceso concurrente a cuenta DEMO002
+[2025-12-02 16:50:19] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 16:50:20] [INFO] 🌐 Login web: DEMO002 (cliente: web_user_1764715820359)
+[2025-12-02 16:50:20] [INFO] 🔑 Intento de login: Cliente web_user_1764715820359 → Cuenta DEMO002
+[2025-12-02 16:50:20] [WARNING] ❌ Intento de acceso concurrente a cuenta DEMO002
+[2025-12-02 16:50:20] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 16:50:21] [INFO] 🌐 Login web: DEMO002 (cliente: web_user_1764715820848)
+[2025-12-02 16:50:21] [INFO] 🔑 Intento de login: Cliente web_user_1764715820848 → Cuenta DEMO002
+[2025-12-02 16:50:21] [WARNING] ❌ Intento de acceso concurrente a cuenta DEMO002
+[2025-12-02 16:50:21] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 16:50:26] [INFO] 🌐 "OPTIONS /api/logout HTTP/1.1" 200 -
+[2025-12-02 16:50:26] [INFO] 🌐 "OPTIONS /api/logout HTTP/1.1" 200 -
+[2025-12-02 16:50:26] [INFO] 🌐 Logout web: DEMO001 (cliente: web_user)
+[2025-12-02 16:50:26] [INFO] 🚪 Intento de logout: Cliente web_user → Cuenta DEMO001
+[2025-12-02 16:50:26] [WARNING] ❌ Cliente web_user no tiene permisos para cerrar sesión de DEMO001
+[2025-12-02 16:50:26] [INFO] 🌐 "POST /api/logout HTTP/1.1" 200 -
+[2025-12-02 16:51:30] [INFO] 🌐 Logout web: DEMO001 (cliente: web_user)
+[2025-12-02 16:51:30] [INFO] 🚪 Intento de logout: Cliente web_user → Cuenta DEMO001
+[2025-12-02 16:51:30] [WARNING] ❌ Cliente web_user no tiene permisos para cerrar sesión de DEMO001
+[2025-12-02 16:51:30] [INFO] 🌐 "POST /api/logout HTTP/1.1" 200 -
+[2025-12-02 16:51:30] [ERROR] ❌ Error en logout web: [WinError 10053] Se ha anulado una conexión establecida por el software en su equipo host
+[2025-12-02 16:51:30] [INFO] 🌐 "POST /api/logout HTTP/1.1" 500 -
+[2025-12-02 16:51:30] [ERROR] ❌ Error en API POST: [WinError 10053] Se ha anulado una conexión establecida por el software en su equipo host
+[2025-12-02 16:51:30] [INFO] 🌐 "POST /api/logout HTTP/1.1" 500 -
+[2025-12-02 16:51:30] [INFO] 🌐 "OPTIONS /api/login HTTP/1.1" 200 -
+[2025-12-02 16:51:30] [INFO] 🌐 Login web: DEMO001 (cliente: web_user_1764715831993)
+[2025-12-02 16:51:30] [INFO] 🔑 Intento de login: Cliente web_user_1764715831993 → Cuenta DEMO001
+[2025-12-02 16:51:30] [WARNING] ❌ Intento de acceso concurrente a cuenta DEMO001
+[2025-12-02 16:51:30] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 16:51:38] [INFO] 🌐 "OPTIONS /api/login HTTP/1.1" 200 -
+[2025-12-02 16:52:47] [INFO] 🌐 Login web: DEMO001 (cliente: web_user_1764715898611)
+[2025-12-02 16:52:47] [INFO] 🔑 Intento de login: Cliente web_user_1764715898611 → Cuenta DEMO001
+[2025-12-02 16:52:47] [WARNING] ❌ Intento de acceso concurrente a cuenta DEMO001
+[2025-12-02 16:52:47] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 16:52:47] [ERROR] ❌ Error en login web: [WinError 10053] Se ha anulado una conexión establecida por el software en su equipo host
+[2025-12-02 16:52:47] [INFO] 🌐 "POST /api/login HTTP/1.1" 500 -
+[2025-12-02 16:52:47] [ERROR] ❌ Error en API POST: [WinError 10053] Se ha anulado una conexión establecida por el software en su equipo host
+[2025-12-02 16:52:47] [INFO] 🌐 "POST /api/login HTTP/1.1" 500 -
+[2025-12-02 16:52:47] [INFO] 🌐 "OPTIONS /api/login HTTP/1.1" 200 -
+[2025-12-02 16:52:50] [INFO] Servidor web detenido por el usuario
+[2025-12-02 16:54:19] [SUCCESS] Servidor web iniciado en puerto 8000
+[2025-12-02 16:55:30] [INFO] 📊 Estado del sistema: 3/3 servidores, 0 sesiones
+[2025-12-02 16:55:47] [INFO] 🌐 "OPTIONS /api/login HTTP/1.1" 200 -
+[2025-12-02 16:55:48] [INFO] 🌐 Login web: DEMO001 (cliente: web_user_1764716073816)
+[2025-12-02 16:55:48] [INFO] 🔑 Intento de login: Cliente web_user_1764716073816 → Cuenta DEMO001
+[2025-12-02 16:55:48] [SUCCESS] ✅ Cliente web_user_1764716073816 conectado a cuenta DEMO001
+[2025-12-02 16:55:48] [INFO]    💰 Saldo inicial: $5,000.00
+[2025-12-02 16:55:48] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 16:55:49] [INFO] 🌐 "OPTIONS /api/balance?account_id=DEMO001&client_id=web_user HTTP/1.1" 200 -
+[2025-12-02 16:56:00] [INFO] 📊 Estado del sistema: 3/3 servidores, 1 sesiones
+[2025-12-02 16:56:30] [INFO] 📊 Estado del sistema: 3/3 servidores, 1 sesiones
+[2025-12-02 16:56:50] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:56:50] [INFO] 🌐 "GET /api/balance?account_id=DEMO001&client_id=web_user HTTP/1.1" 200 -
+[2025-12-02 16:56:50] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:56:50] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:56:51] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:56:51] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:56:51] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:56:51] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:56:51] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:57:00] [INFO] 📊 Estado del sistema: 3/3 servidores, 1 sesiones
+[2025-12-02 16:57:00] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:57:01] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:57:10] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:57:11] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:57:19] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:57:20] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:57:29] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:57:30] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:57:30] [INFO] 📊 Estado del sistema: 3/3 servidores, 1 sesiones
+[2025-12-02 16:57:40] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:57:41] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:57:49] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:57:50] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:58:00] [INFO] 📊 Estado del sistema: 3/3 servidores, 1 sesiones
+[2025-12-02 16:58:00] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:58:30] [INFO] 📊 Estado del sistema: 3/3 servidores, 1 sesiones
+[2025-12-02 16:59:00] [INFO] 📊 Estado del sistema: 3/3 servidores, 1 sesiones
+[2025-12-02 16:59:00] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:59:00] [INFO] 🌐 "OPTIONS /api/login HTTP/1.1" 200 -
+[2025-12-02 16:59:00] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:59:00] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:59:01] [INFO] 🌐 "OPTIONS /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:59:01] [INFO] 🌐 Login web: ADMIN (cliente: web_user_1764716287759)
+[2025-12-02 16:59:01] [INFO] 🔑 Intento de login: Cliente web_user_1764716287759 → Cuenta ADMIN
+[2025-12-02 16:59:01] [SUCCESS] ✅ Cliente web_user_1764716287759 conectado a cuenta ADMIN
+[2025-12-02 16:59:01] [INFO]    💰 Saldo inicial: $10,000.00
+[2025-12-02 16:59:01] [INFO] 🌐 "POST /api/login HTTP/1.1" 200 -
+[2025-12-02 16:59:01] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:59:01] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:59:01] [INFO] 🌐 "GET /api/system-status HTTP/1.1" 200 -
+[2025-12-02 16:59:02] [INFO] 🌐 "OPTIONS /api/balance?account_id=ADMIN&client_id=web_user HTTP/1.1" 200 -
+[2025-12-02 16:59:19] [INFO] 🧹 Proxy removido para servidor 0
+[2025-12-02 16:59:19] [INFO] 🧹 Proxy removido para servidor 1
+[2025-12-02 16:59:19] [INFO] 🧹 Proxy removido para servidor 2
+[2025-12-02 16:59:19] [INFO] 📊 Estado del sistema: 3/3 servidores, 2 sesiones
+[2025-12-02 16:59:30] [INFO] 📊 Estado del sistema: 3/3 servidores, 2 sesiones
+[2025-12-02 17:00:00] [INFO] 📊 Estado del sistema: 3/3 servidores, 2 sesiones
+[2025-12-02 17:00:13] [INFO] Servidor web detenido por el usuario
+[2025-12-02 17:08:41] [INFO] 🔑 Login: web → DEMO001
+[2025-12-02 17:08:41] [SUCCESS] ✅ Login exitoso: DEMO001
+[2025-12-02 17:11:02] [INFO] 🔑 Login: web → DEMO002
+[2025-12-02 17:11:02] [SUCCESS] ✅ Login exitoso: DEMO002
+[2025-12-02 17:14:13] [INFO] 🔑 Login: web → DEMO003
+[2025-12-02 17:14:13] [SUCCESS] ✅ Login exitoso: DEMO003
+[2025-12-02 17:16:35] [SUCCESS] ✅ Logout: DEMO001
+[2025-12-02 17:17:45] [INFO] 🔑 Login: web → DEMO001
+[2025-12-02 17:17:45] [SUCCESS] ✅ Login exitoso: DEMO001
+[2025-12-02 18:59:21] [INFO] 🔑 Login: web → DEMO001
+[2025-12-02 18:59:21] [SUCCESS] ✅ Login exitoso: DEMO001
+[2025-12-02 19:02:20] [INFO] 🔑 Login: web → DEMO002
+[2025-12-02 19:02:20] [SUCCESS] ✅ Login exitoso: DEMO002
+[2025-12-02 19:03:42] [INFO] 🔄 Transferencia: $100.0 de DEMO001 a DEMO002
+[2025-12-02 19:03:48] [INFO] 🔄 Transferencia: $100.0 de DEMO001 a DEMO002
+[2025-12-02 19:03:55] [INFO] 🔄 Transferencia: $100.0 de DEMO001 a DEMO002
+[2025-12-02 19:24:17] [INFO] 🔑 Login: web → DEMO001
+[2025-12-02 19:24:17] [SUCCESS] ✅ Login exitoso: DEMO001
+[2025-12-02 19:25:21] [INFO] 🔑 Login: web → DEMO002
+[2025-12-02 19:25:21] [SUCCESS] ✅ Login exitoso: DEMO002
+[2025-12-02 19:26:41] [INFO] 🔄 Transferencia: $100.0 de DEMO002 a DEMO001
+[2025-12-02 19:26:41] [SUCCESS] ✅ Transferencia exitosa!
+[2025-12-02 19:26:41] [INFO]    De DEMO002: $3000.0
+[2025-12-02 19:26:41] [INFO]    Para DEMO001: $5000.0
+[2025-12-02 19:26:41] [INFO] 🔄 Replicado a 0 servidores
+[2025-12-02 19:26:41] [INFO] 🔄 Replicado a 0 servidores
+[2025-12-02 19:27:06] [INFO] 💰 Depósito: $100.0 a DEMO002
+[2025-12-02 19:27:06] [SUCCESS] ✅ Depósito exitoso: $100.0 a DEMO002
+[2025-12-02 19:27:06] [INFO] 🔄 Replicado a 0 servidores
+[2025-12-02 19:27:12] [INFO] 💰 Depósito: $100.0 a DEMO001
+[2025-12-02 19:27:12] [SUCCESS] ✅ Depósito exitoso: $100.0 a DEMO001
+[2025-12-02 19:27:12] [INFO] 🔄 Replicado a 0 servidores
+[2025-12-02 19:27:33] [INFO] 💰 Depósito: $10000.0 a DEMO001
+[2025-12-02 19:27:33] [SUCCESS] ✅ Depósito exitoso: $10000.0 a DEMO001
+[2025-12-02 19:27:33] [INFO] 🔄 Replicado a 0 servidores
+[2025-12-02 19:27:52] [INFO] 🔄 Transferencia: $100.0 de DEMO001 a DEMO002
+[2025-12-02 19:27:52] [SUCCESS] ✅ Transferencia exitosa!
+[2025-12-02 19:27:52] [INFO]    De DEMO001: $15000.0
+[2025-12-02 19:27:52] [INFO]    Para DEMO002: $3200.0
+[2025-12-02 19:27:52] [INFO] 🔄 Replicado a 0 servidores
+[2025-12-02 19:27:52] [INFO] 🔄 Replicado a 0 servidores
+[2025-12-02 19:28:31] [INFO] 💸 Retiro: $1000.0 de DEMO001
+[2025-12-02 19:28:31] [SUCCESS] ✅ Retiro exitoso: $1000.0 de DEMO001
+[2025-12-02 19:28:31] [INFO] 🔄 Replicado a 0 servidores
+[2025-12-02 19:28:37] [SUCCESS] ✅ Logout: DEMO001
+[2025-12-02 19:28:45] [INFO] 🔑 Login: web → DEMO001
+[2025-12-02 19:28:45] [SUCCESS] ✅ Login exitoso: DEMO001
+[2025-12-02 19:31:04] [INFO] 🔑 Login: web → DEMO003
+[2025-12-02 19:31:04] [SUCCESS] ✅ Login exitoso: DEMO003
+[2025-12-02 19:32:20] [INFO] 🔄 Transferencia: $4500.0 de DEMO003 a DEMO002
+[2025-12-02 19:32:20] [SUCCESS] ✅ Transferencia exitosa!
+[2025-12-02 19:32:20] [INFO]    De DEMO003: $2500.0
+[2025-12-02 19:32:20] [INFO]    Para DEMO002: $7700.0
+[2025-12-02 19:32:20] [INFO] 🔄 Replicado a 0 servidores
+[2025-12-02 19:32:20] [INFO] 🔄 Replicado a 0 servidores
+[2025-12-02 19:33:16] [SUCCESS] ✅ Logout: DEMO003
+[2025-12-02 19:34:19] [INFO] 🔑 Login: web → DEMO003
+[2025-12-02 19:34:19] [SUCCESS] ✅ Login exitoso: DEMO003
+[2025-12-02 19:35:21] [INFO] 🔄 Transferencia: $200.0 de DEMO002 a DEMO001
+[2025-12-02 19:35:21] [SUCCESS] ✅ Transferencia exitosa!
+[2025-12-02 19:35:21] [INFO]    De DEMO002: $7500.0
+[2025-12-02 19:35:21] [INFO]    Para DEMO001: $14200.0
+[2025-12-02 19:35:21] [INFO] 🔄 Replicado a 0 servidores
+[2025-12-02 19:35:21] [INFO] 🔄 Replicado a 0 servidores

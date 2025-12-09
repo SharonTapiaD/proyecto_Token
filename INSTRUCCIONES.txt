@@ -1,0 +1,54 @@
+Instalar:
+pip install pymongo Pyro5 schedule
+
+# Verificar instalación:
+python -c "import pymongo, Pyro5, schedule; print('✅ Todas las librerías instaladas')"
+
+--------------------------------------------------------------------------------------------
+
+SOLO LOS SERVIDORES Y LA PERSONA MIDDLEWARE en config.py cambiar las IP:
+
+SERVERS = [
+    {"name": "Server1", "host": "192.168.100.XXX", "port": 5001, "db_name": "bank1"},  # Sharon
+    {"name": "Server2", "host": "192.168.100.YYY", "port": 5002, "db_name": "bank2"},  # Fanny (su propia IP)
+    {"name": "Server3", "host": "192.168.100.ZZZ", "port": 5003, "db_name": "bank3"}   # Kike
+]
+
+---------------------------------------------------------------------------------------------
+
+Comandos para la persona Middleware:
+# Terminal 1: MongoDB
+mongod --port 27017
+
+# Terminal 2: Server 1 (Primario)
+python server.py 1
+
+# Terminal 3: Middleware (ESPERAR 30 segundos después de que todos los servidores estén listos)
+python middleware.py
+
+# Terminal 4: Web Server
+python web_server.py
+
+---------------------------------------------------------------------------------------------
+
+Comandos para servidor 2:
+# Terminal 1: MongoDB
+mongod --port 27017
+
+# Terminal 2: Server 2
+python server.py 2
+
+---------------------------------------------------------------------------------------------
+
+Comandos para servidor 3:
+# Terminal 1: MongoDB
+mongod --port 27017
+
+# Terminal 2: Server 3
+python server.py 3
+
+---------------------------------------------------------------------------------------------
+
+Clientes:
+1. Abrir navegador
+2. Ir a: http://192.168.100.XXX:8000  (IP de la persona Middleware)

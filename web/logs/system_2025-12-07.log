@@ -1,0 +1,12 @@
+[2025-12-07 21:20:57] [INFO] 🔑 Intentando login para cuenta: DEMO001
+[2025-12-07 21:20:58] [INFO] 🔑 Login: web → DEMO001
+[2025-12-07 21:20:58] [INFO] 🔐 Validando contraseña para DEMO001...
+[2025-12-07 21:20:58] [SUCCESS] ✅ Login exitoso: DEMO001
+[2025-12-07 21:20:58] [SUCCESS] ✅ Login exitoso para cuenta: DEMO001
+[2025-12-07 21:21:09] [INFO] 🔑 Intentando login para cuenta: DEMO002
+[2025-12-07 21:21:09] [INFO] 🔑 Login: web → DEMO002
+[2025-12-07 21:21:09] [INFO] 🔐 Validando contraseña para DEMO002...
+[2025-12-07 21:21:09] [SUCCESS] ✅ Login exitoso: DEMO002
+[2025-12-07 21:21:09] [SUCCESS] ✅ Login exitoso para cuenta: DEMO002
+[2025-12-07 21:21:22] [INFO] 💰 Depósito: $100.0 a DEMO001
+[2025-12-07 21:21:25] [ERROR] ❌ Error en depósito: receiving: timeout
